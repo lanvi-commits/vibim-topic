@@ -90,10 +90,25 @@ table.matrix{font-size:12px;min-width:860px}
 [data-tip]{cursor:help} .node:focus{outline:none} .node:focus-visible circle,.node:focus-visible rect{stroke:var(--brand-secondary);stroke-width:3}
 @media (max-width:640px){ .lbl{font-size:15px} }
 @media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} }
+
+:root{--plan:#8250DF;--plan-soft:rgba(130,80,223,.12);--plan-text:#6E40C9}
+.pc-e-plan{stroke:var(--plan);stroke-width:2;stroke-dasharray:6 5}
+.pc-new{fill:var(--plan-soft);stroke:var(--plan);stroke-width:2;stroke-dasharray:3 2}
+.pc-opt{fill:var(--brand-bg);stroke:var(--plan);stroke-width:1.6;stroke-dasharray:2 3}
+.pc-split-ring{fill:none;stroke:var(--st-bad);stroke-width:2;stroke-dasharray:5 3}
+.pc-lbl-new{font:700 13px var(--brand-heading);fill:var(--plan-text)}
+.pc-lbl-split{font:600 12.5px var(--brand-heading);fill:var(--st-bad)}
+.pc-role{font:11.5px var(--brand-heading);fill:var(--brand-muted)}
+.pc-pl-v{font:600 10.5px var(--brand-heading);fill:var(--brand-on-accent)}
+.pc-chip-new{color:var(--plan-text);border-color:var(--plan)}
+.pc-h3{font-size:17px;margin:26px 0 4px}
+.pc-steps li{margin:6px 0}
+.pc-st{font-weight:600} .pc-st-both{color:var(--st-good)} .pc-st-up,.pc-st-down{color:var(--st-warn)} .pc-st-none{color:var(--st-bad)}
+
 </style>
 </head>
 <body>
-<nav class="topbar" aria-label="Mục lục"><div class="wrap"><a href="#tong">Tổng quan</a><a href="#ma-tran">Ma trận</a><a href="#c-home">1. Trang chủ &amp; thương hiệu</a><a href="#c-svc">2. Dịch vụ Scan to BIM</a><a href="#c-proj">3. Dự án (case study)</a><a href="#c-scan">4. Scan to BIM: quy trình, chi phí, phần mềm</a><a href="#c-pc">5. Point cloud: dữ liệu &amp; xử lý</a><a href="#c-laser">6. Quét laser &amp; thiết bị</a><a href="#c-draw">7. Bản vẽ as-built &amp; bản vẽ xây dựng</a><a href="#c-bim">8. BIM nền tảng: khái niệm, chiều, LOD</a><a href="#c-std">9. Chuẩn, quy trình &amp; phối hợp BIM</a><a href="#c-sw">10. Phần mềm Revit &amp; BIM</a><a href="#c-disc">11. BIM theo bộ môn &amp; ứng dụng</a></div></nav>
+<nav class="topbar" aria-label="Mục lục"><div class="wrap"><a href="#tong">Tổng quan</a><a href="#ma-tran">Ma trận</a><a href="#c-home">1. Trang chủ &amp; thương hiệu</a><a href="#c-svc">2. Dịch vụ Scan to BIM</a><a href="#c-proj">3. Dự án (case study)</a><a href="#c-scan">4. Scan to BIM: quy trình, chi phí, phần mềm</a><a href="#c-pc">5. Point cloud: dữ liệu &amp; xử lý</a><a href="#pcr-plan">↳ Kế hoạch Point cloud → Revit</a><a href="#c-laser">6. Quét laser &amp; thiết bị</a><a href="#c-draw">7. Bản vẽ as-built &amp; bản vẽ xây dựng</a><a href="#c-bim">8. BIM nền tảng: khái niệm, chiều, LOD</a><a href="#c-std">9. Chuẩn, quy trình &amp; phối hợp BIM</a><a href="#c-sw">10. Phần mềm Revit &amp; BIM</a><a href="#c-disc">11. BIM theo bộ môn &amp; ứng dụng</a></div></nav>
 <header class="hero"><div class="wrap">
   <p class="eyebrow">ViBIM · Topic cluster map</p>
   <h1>Sơ đồ 11 cụm chủ đề của vibimglobal.com</h1>
@@ -121,8 +136,8 @@ table.matrix{font-size:12px;min-width:860px}
 <line class="ov-edge" style="stroke-width:2.0" x1="150" y1="400" x2="990" y2="345"><title>Scan to BIM: quy trình, chi phí, phần mềm ↔ Phần mềm Revit &amp; BIM: 8 link</title></line>
 <line class="ov-edge" style="stroke-width:2.1" x1="200" y1="120" x2="990" y2="345"><title>Trang chủ &amp; thương hiệu ↔ Phần mềm Revit &amp; BIM: 9 link</title></line>
 <line class="ov-edge" style="stroke-width:2.2" x1="200" y1="120" x2="955" y2="485"><title>Trang chủ &amp; thương hiệu ↔ Chuẩn, quy trình &amp; phối hợp BIM: 10 link</title></line>
-<line class="ov-edge" style="stroke-width:2.2" x1="775" y1="560" x2="955" y2="485"><title>BIM theo bộ môn &amp; ứng dụng ↔ Chuẩn, quy trình &amp; phối hợp BIM: 10 link</title></line>
 <line class="ov-edge" style="stroke-width:2.2" x1="955" y1="485" x2="990" y2="345"><title>Chuẩn, quy trình &amp; phối hợp BIM ↔ Phần mềm Revit &amp; BIM: 10 link</title></line>
+<line class="ov-edge" style="stroke-width:2.2" x1="775" y1="560" x2="955" y2="485"><title>BIM theo bộ môn &amp; ứng dụng ↔ Chuẩn, quy trình &amp; phối hợp BIM: 10 link</title></line>
 <line class="ov-edge" style="stroke-width:2.2" x1="775" y1="560" x2="990" y2="345"><title>BIM theo bộ môn &amp; ứng dụng ↔ Phần mềm Revit &amp; BIM: 10 link</title></line>
 <line class="ov-edge" style="stroke-width:2.4" x1="550" y1="175" x2="990" y2="345"><title>Dịch vụ Scan to BIM ↔ Phần mềm Revit &amp; BIM: 11 link</title></line>
 <line class="ov-edge" style="stroke-width:2.4" x1="565" y1="545" x2="550" y2="175"><title>Bản vẽ as-built &amp; bản vẽ xây dựng ↔ Dịch vụ Scan to BIM: 11 link</title></line>
@@ -196,9 +211,9 @@ table.matrix{font-size:12px;min-width:860px}
   <p class="sec-sub">Intent: <b>BIM outsourcing / Revit modeling services — thực thể ViBIM</b></p>
   <div class="meta-row"><span class="chip"><b>7</b> URL</span><span class="chip"><b>19.592</b> chữ</span><span class="chip"><b>1/6</b> con nối hai chiều với trụ</span><span class="chip chip-bad"><b>1</b> URL không có link vào</span></div>
   <div class="diagram"><svg viewBox="0 0 1100 370" role="img" aria-label="Sơ đồ cụm Trang chủ &amp; thương hiệu">
+<line class="e-peer" x1="550" y1="55" x2="550" y2="315"/>
 <line class="e-peer" x1="550" y1="55" x2="663" y2="250"/>
 <line class="e-peer" x1="550" y1="55" x2="663" y2="120"/>
-<line class="e-peer" x1="550" y1="55" x2="550" y2="315"/>
 <line class="e-peer" x1="663" y1="120" x2="663" y2="250"/>
 <line class="e-down" x1="550" y1="185" x2="550" y2="55"/>
 <line class="e-up" x1="550" y1="185" x2="663" y2="120"/>
@@ -237,108 +252,108 @@ Contact Us
   <p class="sec-sub">Intent: <b>scan to bim services / point cloud to bim — trang dịch vụ</b></p>
   <div class="meta-row"><span class="chip"><b>12</b> URL</span><span class="chip"><b>83.846</b> chữ</span><span class="chip"><b>11/11</b> con nối hai chiều với trụ</span><span class="chip chip-seo"><b>7</b> trang đang SEO · 53 key</span></div>
   <div class="diagram"><svg viewBox="0 0 1100 428" role="img" aria-label="Sơ đồ cụm Dịch vụ Scan to BIM">
-<line class="e-peer" x1="550" y1="55" x2="505" y2="367"/>
-<line class="e-peer" x1="550" y1="55" x2="636" y2="80"/>
-<line class="e-peer" x1="550" y1="55" x2="595" y2="367"/>
 <line class="e-peer" x1="550" y1="55" x2="464" y2="80"/>
-<line class="e-peer" x1="550" y1="55" x2="670" y2="318"/>
-<line class="e-peer" x1="550" y1="55" x2="405" y2="148"/>
-<line class="e-peer" x1="550" y1="55" x2="430" y2="318"/>
-<line class="e-peer" x1="550" y1="55" x2="393" y2="237"/>
 <line class="e-peer" x1="550" y1="55" x2="707" y2="237"/>
 <line class="e-peer" x1="550" y1="55" x2="695" y2="148"/>
-<line class="e-peer" x1="636" y1="80" x2="505" y2="367"/>
-<line class="e-peer" x1="636" y1="80" x2="595" y2="367"/>
+<line class="e-peer" x1="550" y1="55" x2="393" y2="237"/>
+<line class="e-peer" x1="550" y1="55" x2="636" y2="80"/>
+<line class="e-peer" x1="550" y1="55" x2="405" y2="148"/>
+<line class="e-peer" x1="550" y1="55" x2="595" y2="367"/>
+<line class="e-peer" x1="550" y1="55" x2="505" y2="367"/>
+<line class="e-peer" x1="550" y1="55" x2="670" y2="318"/>
+<line class="e-peer" x1="550" y1="55" x2="430" y2="318"/>
 <line class="e-peer" x1="636" y1="80" x2="464" y2="80"/>
-<line class="e-peer" x1="636" y1="80" x2="670" y2="318"/>
-<line class="e-peer" x1="636" y1="80" x2="405" y2="148"/>
-<line class="e-peer" x1="636" y1="80" x2="430" y2="318"/>
-<line class="e-peer" x1="636" y1="80" x2="550" y2="55"/>
 <line class="e-peer" x1="636" y1="80" x2="707" y2="237"/>
 <line class="e-peer" x1="636" y1="80" x2="695" y2="148"/>
-<line class="e-peer" x1="695" y1="148" x2="505" y2="367"/>
-<line class="e-peer" x1="695" y1="148" x2="636" y2="80"/>
-<line class="e-peer" x1="695" y1="148" x2="595" y2="367"/>
+<line class="e-peer" x1="636" y1="80" x2="405" y2="148"/>
+<line class="e-peer" x1="636" y1="80" x2="595" y2="367"/>
+<line class="e-peer" x1="636" y1="80" x2="505" y2="367"/>
+<line class="e-peer" x1="636" y1="80" x2="550" y2="55"/>
+<line class="e-peer" x1="636" y1="80" x2="670" y2="318"/>
+<line class="e-peer" x1="636" y1="80" x2="430" y2="318"/>
 <line class="e-peer" x1="695" y1="148" x2="464" y2="80"/>
-<line class="e-peer" x1="695" y1="148" x2="670" y2="318"/>
-<line class="e-peer" x1="695" y1="148" x2="405" y2="148"/>
-<line class="e-peer" x1="695" y1="148" x2="430" y2="318"/>
-<line class="e-peer" x1="695" y1="148" x2="550" y2="55"/>
-<line class="e-peer" x1="695" y1="148" x2="393" y2="237"/>
 <line class="e-peer" x1="695" y1="148" x2="707" y2="237"/>
-<line class="e-peer" x1="707" y1="237" x2="505" y2="367"/>
-<line class="e-peer" x1="707" y1="237" x2="636" y2="80"/>
-<line class="e-peer" x1="707" y1="237" x2="595" y2="367"/>
+<line class="e-peer" x1="695" y1="148" x2="393" y2="237"/>
+<line class="e-peer" x1="695" y1="148" x2="636" y2="80"/>
+<line class="e-peer" x1="695" y1="148" x2="405" y2="148"/>
+<line class="e-peer" x1="695" y1="148" x2="595" y2="367"/>
+<line class="e-peer" x1="695" y1="148" x2="505" y2="367"/>
+<line class="e-peer" x1="695" y1="148" x2="550" y2="55"/>
+<line class="e-peer" x1="695" y1="148" x2="670" y2="318"/>
+<line class="e-peer" x1="695" y1="148" x2="430" y2="318"/>
 <line class="e-peer" x1="707" y1="237" x2="464" y2="80"/>
-<line class="e-peer" x1="707" y1="237" x2="670" y2="318"/>
-<line class="e-peer" x1="707" y1="237" x2="405" y2="148"/>
-<line class="e-peer" x1="707" y1="237" x2="430" y2="318"/>
-<line class="e-peer" x1="707" y1="237" x2="550" y2="55"/>
 <line class="e-peer" x1="707" y1="237" x2="695" y2="148"/>
-<line class="e-peer" x1="670" y1="318" x2="505" y2="367"/>
-<line class="e-peer" x1="670" y1="318" x2="636" y2="80"/>
-<line class="e-peer" x1="670" y1="318" x2="595" y2="367"/>
+<line class="e-peer" x1="707" y1="237" x2="636" y2="80"/>
+<line class="e-peer" x1="707" y1="237" x2="405" y2="148"/>
+<line class="e-peer" x1="707" y1="237" x2="595" y2="367"/>
+<line class="e-peer" x1="707" y1="237" x2="505" y2="367"/>
+<line class="e-peer" x1="707" y1="237" x2="550" y2="55"/>
+<line class="e-peer" x1="707" y1="237" x2="670" y2="318"/>
+<line class="e-peer" x1="707" y1="237" x2="430" y2="318"/>
 <line class="e-peer" x1="670" y1="318" x2="464" y2="80"/>
-<line class="e-peer" x1="670" y1="318" x2="405" y2="148"/>
-<line class="e-peer" x1="670" y1="318" x2="430" y2="318"/>
-<line class="e-peer" x1="670" y1="318" x2="550" y2="55"/>
 <line class="e-peer" x1="670" y1="318" x2="707" y2="237"/>
 <line class="e-peer" x1="670" y1="318" x2="695" y2="148"/>
-<line class="e-peer" x1="595" y1="367" x2="505" y2="367"/>
-<line class="e-peer" x1="595" y1="367" x2="636" y2="80"/>
+<line class="e-peer" x1="670" y1="318" x2="636" y2="80"/>
+<line class="e-peer" x1="670" y1="318" x2="405" y2="148"/>
+<line class="e-peer" x1="670" y1="318" x2="595" y2="367"/>
+<line class="e-peer" x1="670" y1="318" x2="505" y2="367"/>
+<line class="e-peer" x1="670" y1="318" x2="550" y2="55"/>
+<line class="e-peer" x1="670" y1="318" x2="430" y2="318"/>
 <line class="e-peer" x1="595" y1="367" x2="464" y2="80"/>
-<line class="e-peer" x1="595" y1="367" x2="670" y2="318"/>
-<line class="e-peer" x1="595" y1="367" x2="405" y2="148"/>
-<line class="e-peer" x1="595" y1="367" x2="430" y2="318"/>
-<line class="e-peer" x1="595" y1="367" x2="550" y2="55"/>
 <line class="e-peer" x1="595" y1="367" x2="707" y2="237"/>
 <line class="e-peer" x1="595" y1="367" x2="695" y2="148"/>
-<line class="e-peer" x1="505" y1="367" x2="636" y2="80"/>
-<line class="e-peer" x1="505" y1="367" x2="595" y2="367"/>
+<line class="e-peer" x1="595" y1="367" x2="636" y2="80"/>
+<line class="e-peer" x1="595" y1="367" x2="405" y2="148"/>
+<line class="e-peer" x1="595" y1="367" x2="505" y2="367"/>
+<line class="e-peer" x1="595" y1="367" x2="550" y2="55"/>
+<line class="e-peer" x1="595" y1="367" x2="670" y2="318"/>
+<line class="e-peer" x1="595" y1="367" x2="430" y2="318"/>
 <line class="e-peer" x1="505" y1="367" x2="464" y2="80"/>
-<line class="e-peer" x1="505" y1="367" x2="670" y2="318"/>
-<line class="e-peer" x1="505" y1="367" x2="405" y2="148"/>
-<line class="e-peer" x1="505" y1="367" x2="430" y2="318"/>
-<line class="e-peer" x1="505" y1="367" x2="550" y2="55"/>
 <line class="e-peer" x1="505" y1="367" x2="707" y2="237"/>
 <line class="e-peer" x1="505" y1="367" x2="695" y2="148"/>
-<line class="e-peer" x1="430" y1="318" x2="505" y2="367"/>
-<line class="e-peer" x1="430" y1="318" x2="636" y2="80"/>
-<line class="e-peer" x1="430" y1="318" x2="595" y2="367"/>
+<line class="e-peer" x1="505" y1="367" x2="636" y2="80"/>
+<line class="e-peer" x1="505" y1="367" x2="405" y2="148"/>
+<line class="e-peer" x1="505" y1="367" x2="595" y2="367"/>
+<line class="e-peer" x1="505" y1="367" x2="550" y2="55"/>
+<line class="e-peer" x1="505" y1="367" x2="670" y2="318"/>
+<line class="e-peer" x1="505" y1="367" x2="430" y2="318"/>
 <line class="e-peer" x1="430" y1="318" x2="464" y2="80"/>
-<line class="e-peer" x1="430" y1="318" x2="670" y2="318"/>
-<line class="e-peer" x1="430" y1="318" x2="405" y2="148"/>
-<line class="e-peer" x1="430" y1="318" x2="550" y2="55"/>
 <line class="e-peer" x1="430" y1="318" x2="707" y2="237"/>
 <line class="e-peer" x1="430" y1="318" x2="695" y2="148"/>
-<line class="e-peer" x1="393" y1="237" x2="505" y2="367"/>
-<line class="e-peer" x1="393" y1="237" x2="636" y2="80"/>
-<line class="e-peer" x1="393" y1="237" x2="595" y2="367"/>
+<line class="e-peer" x1="430" y1="318" x2="636" y2="80"/>
+<line class="e-peer" x1="430" y1="318" x2="405" y2="148"/>
+<line class="e-peer" x1="430" y1="318" x2="595" y2="367"/>
+<line class="e-peer" x1="430" y1="318" x2="505" y2="367"/>
+<line class="e-peer" x1="430" y1="318" x2="670" y2="318"/>
+<line class="e-peer" x1="430" y1="318" x2="550" y2="55"/>
 <line class="e-peer" x1="393" y1="237" x2="464" y2="80"/>
-<line class="e-peer" x1="393" y1="237" x2="670" y2="318"/>
-<line class="e-peer" x1="393" y1="237" x2="405" y2="148"/>
-<line class="e-peer" x1="393" y1="237" x2="430" y2="318"/>
-<line class="e-peer" x1="393" y1="237" x2="550" y2="55"/>
 <line class="e-peer" x1="393" y1="237" x2="707" y2="237"/>
 <line class="e-peer" x1="393" y1="237" x2="695" y2="148"/>
-<line class="e-peer" x1="405" y1="148" x2="505" y2="367"/>
-<line class="e-peer" x1="405" y1="148" x2="636" y2="80"/>
-<line class="e-peer" x1="405" y1="148" x2="595" y2="367"/>
+<line class="e-peer" x1="393" y1="237" x2="636" y2="80"/>
+<line class="e-peer" x1="393" y1="237" x2="405" y2="148"/>
+<line class="e-peer" x1="393" y1="237" x2="595" y2="367"/>
+<line class="e-peer" x1="393" y1="237" x2="505" y2="367"/>
+<line class="e-peer" x1="393" y1="237" x2="550" y2="55"/>
+<line class="e-peer" x1="393" y1="237" x2="670" y2="318"/>
+<line class="e-peer" x1="393" y1="237" x2="430" y2="318"/>
 <line class="e-peer" x1="405" y1="148" x2="464" y2="80"/>
-<line class="e-peer" x1="405" y1="148" x2="670" y2="318"/>
-<line class="e-peer" x1="405" y1="148" x2="430" y2="318"/>
-<line class="e-peer" x1="405" y1="148" x2="550" y2="55"/>
 <line class="e-peer" x1="405" y1="148" x2="707" y2="237"/>
 <line class="e-peer" x1="405" y1="148" x2="695" y2="148"/>
-<line class="e-peer" x1="464" y1="80" x2="505" y2="367"/>
-<line class="e-peer" x1="464" y1="80" x2="636" y2="80"/>
-<line class="e-peer" x1="464" y1="80" x2="595" y2="367"/>
-<line class="e-peer" x1="464" y1="80" x2="670" y2="318"/>
-<line class="e-peer" x1="464" y1="80" x2="405" y2="148"/>
-<line class="e-peer" x1="464" y1="80" x2="430" y2="318"/>
-<line class="e-peer" x1="464" y1="80" x2="550" y2="55"/>
+<line class="e-peer" x1="405" y1="148" x2="636" y2="80"/>
+<line class="e-peer" x1="405" y1="148" x2="595" y2="367"/>
+<line class="e-peer" x1="405" y1="148" x2="505" y2="367"/>
+<line class="e-peer" x1="405" y1="148" x2="550" y2="55"/>
+<line class="e-peer" x1="405" y1="148" x2="670" y2="318"/>
+<line class="e-peer" x1="405" y1="148" x2="430" y2="318"/>
 <line class="e-peer" x1="464" y1="80" x2="707" y2="237"/>
 <line class="e-peer" x1="464" y1="80" x2="695" y2="148"/>
+<line class="e-peer" x1="464" y1="80" x2="636" y2="80"/>
+<line class="e-peer" x1="464" y1="80" x2="405" y2="148"/>
+<line class="e-peer" x1="464" y1="80" x2="595" y2="367"/>
+<line class="e-peer" x1="464" y1="80" x2="505" y2="367"/>
+<line class="e-peer" x1="464" y1="80" x2="550" y2="55"/>
+<line class="e-peer" x1="464" y1="80" x2="670" y2="318"/>
+<line class="e-peer" x1="464" y1="80" x2="430" y2="318"/>
 <line class="e-both" x1="550" y1="214" x2="550" y2="55"/>
 <line class="e-both" x1="550" y1="214" x2="636" y2="80"/>
 <line class="e-both" x1="550" y1="214" x2="695" y2="148"/>
@@ -404,89 +419,89 @@ Scan to BIM Services: Point Cloud to BIM and Revit Conversion
   <p class="sec-sub">Intent: <b>bằng chứng kinh nghiệm — Revit/Scan to BIM theo loại công trình &amp; quốc gia</b></p>
   <div class="meta-row"><span class="chip"><b>31</b> URL</span><span class="chip"><b>45.155</b> chữ</span><span class="chip"><b>0/30</b> con nối hai chiều với trụ</span></div>
   <div class="diagram"><svg viewBox="0 0 1100 650" role="img" aria-label="Sơ đồ cụm Dự án (case study)">
-<line class="e-peer" x1="550" y1="55" x2="316" y2="460"/>
-<line class="e-peer" x1="550" y1="55" x2="293" y2="408"/>
-<line class="e-peer" x1="550" y1="55" x2="494" y2="589"/>
+<line class="e-peer" x1="550" y1="55" x2="391" y2="107"/>
 <line class="e-peer" x1="550" y1="55" x2="660" y2="572"/>
 <line class="e-peer" x1="550" y1="55" x2="391" y2="543"/>
-<line class="e-peer" x1="550" y1="55" x2="391" y2="107"/>
+<line class="e-peer" x1="550" y1="55" x2="494" y2="589"/>
+<line class="e-peer" x1="550" y1="55" x2="293" y2="408"/>
+<line class="e-peer" x1="550" y1="55" x2="316" y2="460"/>
 <line class="e-peer" x1="550" y1="55" x2="494" y2="61"/>
-<line class="e-peer" x1="606" y1="61" x2="293" y2="408"/>
-<line class="e-peer" x1="606" y1="61" x2="494" y2="589"/>
-<line class="e-peer" x1="606" y1="61" x2="751" y2="506"/>
-<line class="e-peer" x1="606" y1="61" x2="660" y2="572"/>
 <line class="e-peer" x1="606" y1="61" x2="709" y2="543"/>
 <line class="e-peer" x1="606" y1="61" x2="819" y2="353"/>
+<line class="e-peer" x1="606" y1="61" x2="660" y2="572"/>
 <line class="e-peer" x1="606" y1="61" x2="391" y2="543"/>
-<line class="e-peer" x1="660" y1="78" x2="281" y2="297"/>
-<line class="e-peer" x1="660" y1="78" x2="293" y2="408"/>
-<line class="e-peer" x1="660" y1="78" x2="494" y2="589"/>
-<line class="e-peer" x1="660" y1="78" x2="660" y2="572"/>
-<line class="e-peer" x1="660" y1="78" x2="606" y2="589"/>
-<line class="e-peer" x1="660" y1="78" x2="391" y2="543"/>
+<line class="e-peer" x1="606" y1="61" x2="494" y2="589"/>
+<line class="e-peer" x1="606" y1="61" x2="751" y2="506"/>
+<line class="e-peer" x1="606" y1="61" x2="293" y2="408"/>
 <line class="e-peer" x1="660" y1="78" x2="391" y2="107"/>
-<line class="e-peer" x1="709" y1="107" x2="293" y2="408"/>
-<line class="e-peer" x1="709" y1="107" x2="494" y2="589"/>
-<line class="e-peer" x1="709" y1="107" x2="660" y2="572"/>
-<line class="e-peer" x1="709" y1="107" x2="819" y2="353"/>
-<line class="e-peer" x1="709" y1="107" x2="391" y2="543"/>
+<line class="e-peer" x1="660" y1="78" x2="660" y2="572"/>
+<line class="e-peer" x1="660" y1="78" x2="391" y2="543"/>
+<line class="e-peer" x1="660" y1="78" x2="494" y2="589"/>
+<line class="e-peer" x1="660" y1="78" x2="293" y2="408"/>
+<line class="e-peer" x1="660" y1="78" x2="281" y2="297"/>
+<line class="e-peer" x1="660" y1="78" x2="606" y2="589"/>
 <line class="e-peer" x1="709" y1="107" x2="391" y2="107"/>
+<line class="e-peer" x1="709" y1="107" x2="819" y2="353"/>
+<line class="e-peer" x1="709" y1="107" x2="660" y2="572"/>
+<line class="e-peer" x1="709" y1="107" x2="391" y2="543"/>
+<line class="e-peer" x1="709" y1="107" x2="494" y2="589"/>
+<line class="e-peer" x1="709" y1="107" x2="293" y2="408"/>
 <line class="e-peer" x1="709" y1="107" x2="494" y2="61"/>
-<line class="e-peer" x1="751" y1="144" x2="316" y2="460"/>
-<line class="e-peer" x1="751" y1="144" x2="494" y2="589"/>
+<line class="e-peer" x1="751" y1="144" x2="391" y2="107"/>
 <line class="e-peer" x1="751" y1="144" x2="784" y2="190"/>
 <line class="e-peer" x1="751" y1="144" x2="819" y2="353"/>
 <line class="e-peer" x1="751" y1="144" x2="391" y2="543"/>
-<line class="e-peer" x1="751" y1="144" x2="391" y2="107"/>
+<line class="e-peer" x1="751" y1="144" x2="494" y2="589"/>
+<line class="e-peer" x1="751" y1="144" x2="316" y2="460"/>
 <line class="e-peer" x1="751" y1="144" x2="316" y2="190"/>
-<line class="e-peer" x1="784" y1="190" x2="550" y2="595"/>
+<line class="e-peer" x1="784" y1="190" x2="709" y2="543"/>
+<line class="e-peer" x1="784" y1="190" x2="819" y2="353"/>
 <line class="e-peer" x1="784" y1="190" x2="751" y2="506"/>
 <line class="e-peer" x1="784" y1="190" x2="660" y2="572"/>
 <line class="e-peer" x1="784" y1="190" x2="349" y2="506"/>
 <line class="e-peer" x1="784" y1="190" x2="606" y2="589"/>
-<line class="e-peer" x1="784" y1="190" x2="709" y2="543"/>
-<line class="e-peer" x1="784" y1="190" x2="819" y2="353"/>
-<line class="e-peer" x1="807" y1="242" x2="316" y2="460"/>
-<line class="e-peer" x1="807" y1="242" x2="293" y2="408"/>
-<line class="e-peer" x1="807" y1="242" x2="751" y2="506"/>
+<line class="e-peer" x1="784" y1="190" x2="550" y2="595"/>
 <line class="e-peer" x1="807" y1="242" x2="660" y2="572"/>
-<line class="e-peer" x1="807" y1="242" x2="349" y2="506"/>
 <line class="e-peer" x1="807" y1="242" x2="391" y2="543"/>
+<line class="e-peer" x1="807" y1="242" x2="751" y2="506"/>
+<line class="e-peer" x1="807" y1="242" x2="293" y2="408"/>
+<line class="e-peer" x1="807" y1="242" x2="316" y2="460"/>
+<line class="e-peer" x1="807" y1="242" x2="349" y2="506"/>
 <line class="e-peer" x1="807" y1="242" x2="316" y2="190"/>
-<line class="e-peer" x1="819" y1="297" x2="316" y2="460"/>
-<line class="e-peer" x1="819" y1="297" x2="293" y2="408"/>
-<line class="e-peer" x1="819" y1="297" x2="751" y2="506"/>
-<line class="e-peer" x1="819" y1="297" x2="660" y2="572"/>
-<line class="e-peer" x1="819" y1="297" x2="349" y2="506"/>
 <line class="e-peer" x1="819" y1="297" x2="819" y2="353"/>
+<line class="e-peer" x1="819" y1="297" x2="660" y2="572"/>
 <line class="e-peer" x1="819" y1="297" x2="391" y2="543"/>
+<line class="e-peer" x1="819" y1="297" x2="751" y2="506"/>
+<line class="e-peer" x1="819" y1="297" x2="293" y2="408"/>
+<line class="e-peer" x1="819" y1="297" x2="316" y2="460"/>
+<line class="e-peer" x1="819" y1="297" x2="349" y2="506"/>
 <line class="e-peer" x1="819" y1="353" x2="709" y2="543"/>
-<line class="e-peer" x1="819" y1="353" x2="550" y2="595"/>
 <line class="e-peer" x1="819" y1="353" x2="660" y2="572"/>
-<line class="e-peer" x1="807" y1="408" x2="293" y2="408"/>
-<line class="e-peer" x1="807" y1="408" x2="494" y2="589"/>
-<line class="e-peer" x1="807" y1="408" x2="660" y2="572"/>
-<line class="e-peer" x1="807" y1="408" x2="606" y2="589"/>
-<line class="e-peer" x1="807" y1="408" x2="819" y2="353"/>
-<line class="e-peer" x1="807" y1="408" x2="391" y2="543"/>
+<line class="e-peer" x1="819" y1="353" x2="550" y2="595"/>
 <line class="e-peer" x1="807" y1="408" x2="391" y2="107"/>
-<line class="e-peer" x1="784" y1="460" x2="316" y2="460"/>
+<line class="e-peer" x1="807" y1="408" x2="819" y2="353"/>
+<line class="e-peer" x1="807" y1="408" x2="660" y2="572"/>
+<line class="e-peer" x1="807" y1="408" x2="391" y2="543"/>
+<line class="e-peer" x1="807" y1="408" x2="494" y2="589"/>
+<line class="e-peer" x1="807" y1="408" x2="293" y2="408"/>
+<line class="e-peer" x1="807" y1="408" x2="606" y2="589"/>
+<line class="e-peer" x1="784" y1="460" x2="391" y2="543"/>
 <line class="e-peer" x1="784" y1="460" x2="494" y2="589"/>
 <line class="e-peer" x1="784" y1="460" x2="751" y2="506"/>
+<line class="e-peer" x1="784" y1="460" x2="316" y2="460"/>
 <line class="e-peer" x1="784" y1="460" x2="349" y2="506"/>
-<line class="e-peer" x1="784" y1="460" x2="391" y2="543"/>
-<line class="e-peer" x1="784" y1="460" x2="293" y2="242"/>
 <line class="e-peer" x1="784" y1="460" x2="316" y2="190"/>
-<line class="e-peer" x1="751" y1="506" x2="316" y2="460"/>
-<line class="e-peer" x1="751" y1="506" x2="494" y2="589"/>
-<line class="e-peer" x1="751" y1="506" x2="349" y2="506"/>
+<line class="e-peer" x1="784" y1="460" x2="293" y2="242"/>
 <line class="e-peer" x1="751" y1="506" x2="391" y2="543"/>
-<line class="e-peer" x1="751" y1="506" x2="293" y2="242"/>
+<line class="e-peer" x1="751" y1="506" x2="494" y2="589"/>
+<line class="e-peer" x1="751" y1="506" x2="316" y2="460"/>
+<line class="e-peer" x1="751" y1="506" x2="349" y2="506"/>
 <line class="e-peer" x1="751" y1="506" x2="316" y2="190"/>
 <line class="e-peer" x1="751" y1="506" x2="784" y2="460"/>
+<line class="e-peer" x1="751" y1="506" x2="293" y2="242"/>
 <line class="e-peer" x1="709" y1="543" x2="819" y2="353"/>
-<line class="e-peer" x1="709" y1="543" x2="550" y2="595"/>
 <line class="e-peer" x1="709" y1="543" x2="660" y2="572"/>
+<line class="e-peer" x1="709" y1="543" x2="550" y2="595"/>
 <line class="e-peer" x1="660" y1="572" x2="819" y2="353"/>
 <line class="e-peer" x1="660" y1="572" x2="709" y2="543"/>
 <line class="e-peer" x1="660" y1="572" x2="550" y2="595"/>
@@ -494,60 +509,60 @@ Scan to BIM Services: Point Cloud to BIM and Revit Conversion
 <line class="e-peer" x1="550" y1="595" x2="819" y2="353"/>
 <line class="e-peer" x1="550" y1="595" x2="709" y2="543"/>
 <line class="e-peer" x1="550" y1="595" x2="660" y2="572"/>
-<line class="e-peer" x1="494" y1="589" x2="316" y2="460"/>
-<line class="e-peer" x1="494" y1="589" x2="751" y2="506"/>
-<line class="e-peer" x1="494" y1="589" x2="349" y2="506"/>
 <line class="e-peer" x1="494" y1="589" x2="391" y2="543"/>
-<line class="e-peer" x1="494" y1="589" x2="293" y2="242"/>
+<line class="e-peer" x1="494" y1="589" x2="751" y2="506"/>
+<line class="e-peer" x1="494" y1="589" x2="316" y2="460"/>
+<line class="e-peer" x1="494" y1="589" x2="349" y2="506"/>
 <line class="e-peer" x1="494" y1="589" x2="316" y2="190"/>
 <line class="e-peer" x1="494" y1="589" x2="784" y2="460"/>
+<line class="e-peer" x1="494" y1="589" x2="293" y2="242"/>
 <line class="e-peer" x1="440" y1="572" x2="606" y2="589"/>
-<line class="e-peer" x1="391" y1="543" x2="316" y2="460"/>
-<line class="e-peer" x1="391" y1="543" x2="751" y2="506"/>
 <line class="e-peer" x1="391" y1="543" x2="494" y2="589"/>
+<line class="e-peer" x1="391" y1="543" x2="751" y2="506"/>
+<line class="e-peer" x1="391" y1="543" x2="316" y2="460"/>
 <line class="e-peer" x1="391" y1="543" x2="349" y2="506"/>
-<line class="e-peer" x1="391" y1="543" x2="293" y2="242"/>
 <line class="e-peer" x1="391" y1="543" x2="316" y2="190"/>
 <line class="e-peer" x1="391" y1="543" x2="784" y2="460"/>
-<line class="e-peer" x1="349" y1="506" x2="316" y2="460"/>
-<line class="e-peer" x1="349" y1="506" x2="751" y2="506"/>
-<line class="e-peer" x1="349" y1="506" x2="494" y2="589"/>
+<line class="e-peer" x1="391" y1="543" x2="293" y2="242"/>
 <line class="e-peer" x1="349" y1="506" x2="391" y2="543"/>
-<line class="e-peer" x1="349" y1="506" x2="293" y2="242"/>
+<line class="e-peer" x1="349" y1="506" x2="494" y2="589"/>
+<line class="e-peer" x1="349" y1="506" x2="751" y2="506"/>
+<line class="e-peer" x1="349" y1="506" x2="316" y2="460"/>
 <line class="e-peer" x1="349" y1="506" x2="316" y2="190"/>
 <line class="e-peer" x1="349" y1="506" x2="784" y2="460"/>
+<line class="e-peer" x1="349" y1="506" x2="293" y2="242"/>
 <line class="e-peer" x1="316" y1="460" x2="751" y2="506"/>
+<line class="e-peer" x1="316" y1="460" x2="391" y2="543"/>
 <line class="e-peer" x1="316" y1="460" x2="494" y2="589"/>
 <line class="e-peer" x1="316" y1="460" x2="349" y2="506"/>
-<line class="e-peer" x1="316" y1="460" x2="391" y2="543"/>
-<line class="e-peer" x1="316" y1="460" x2="293" y2="242"/>
 <line class="e-peer" x1="316" y1="460" x2="316" y2="190"/>
 <line class="e-peer" x1="316" y1="460" x2="784" y2="460"/>
-<line class="e-peer" x1="293" y1="408" x2="281" y2="353"/>
+<line class="e-peer" x1="316" y1="460" x2="293" y2="242"/>
 <line class="e-peer" x1="293" y1="408" x2="494" y2="61"/>
-<line class="e-peer" x1="281" y1="353" x2="293" y2="408"/>
+<line class="e-peer" x1="293" y1="408" x2="281" y2="353"/>
 <line class="e-peer" x1="281" y1="353" x2="494" y2="61"/>
-<line class="e-peer" x1="281" y1="297" x2="440" y2="78"/>
+<line class="e-peer" x1="281" y1="353" x2="293" y2="408"/>
 <line class="e-peer" x1="281" y1="297" x2="784" y2="460"/>
-<line class="e-peer" x1="293" y1="242" x2="316" y2="460"/>
-<line class="e-peer" x1="293" y1="242" x2="494" y2="589"/>
+<line class="e-peer" x1="281" y1="297" x2="440" y2="78"/>
 <line class="e-peer" x1="293" y1="242" x2="751" y2="506"/>
-<line class="e-peer" x1="293" y1="242" x2="349" y2="506"/>
 <line class="e-peer" x1="293" y1="242" x2="391" y2="543"/>
+<line class="e-peer" x1="293" y1="242" x2="494" y2="589"/>
+<line class="e-peer" x1="293" y1="242" x2="316" y2="460"/>
+<line class="e-peer" x1="293" y1="242" x2="349" y2="506"/>
 <line class="e-peer" x1="293" y1="242" x2="316" y2="190"/>
 <line class="e-peer" x1="293" y1="242" x2="784" y2="460"/>
-<line class="e-peer" x1="316" y1="190" x2="316" y2="460"/>
 <line class="e-peer" x1="316" y1="190" x2="751" y2="506"/>
 <line class="e-peer" x1="316" y1="190" x2="494" y2="589"/>
-<line class="e-peer" x1="316" y1="190" x2="349" y2="506"/>
 <line class="e-peer" x1="316" y1="190" x2="391" y2="543"/>
-<line class="e-peer" x1="316" y1="190" x2="293" y2="242"/>
+<line class="e-peer" x1="316" y1="190" x2="316" y2="460"/>
+<line class="e-peer" x1="316" y1="190" x2="349" y2="506"/>
 <line class="e-peer" x1="316" y1="190" x2="784" y2="460"/>
+<line class="e-peer" x1="316" y1="190" x2="293" y2="242"/>
 <line class="e-peer" x1="349" y1="144" x2="391" y2="107"/>
 <line class="e-peer" x1="391" y1="107" x2="349" y2="144"/>
 <line class="e-peer" x1="440" y1="78" x2="281" y2="297"/>
-<line class="e-peer" x1="494" y1="61" x2="293" y2="408"/>
 <line class="e-peer" x1="494" y1="61" x2="281" y2="353"/>
+<line class="e-peer" x1="494" y1="61" x2="293" y2="408"/>
 <line class="e-down" x1="550" y1="325" x2="550" y2="55"/>
 <line class="e-down" x1="550" y1="325" x2="606" y2="61"/>
 <line class="e-down" x1="550" y1="325" x2="660" y2="78"/>
@@ -681,27 +696,27 @@ Projects
   <p class="sec-sub">Intent: <b>what is scan to bim / cost / software / checklist</b></p>
   <div class="meta-row"><span class="chip"><b>12</b> URL</span><span class="chip"><b>35.144</b> chữ</span><span class="chip"><b>8/11</b> con nối hai chiều với trụ</span><span class="chip chip-seo"><b>10</b> trang đang SEO · 47 key</span></div>
   <div class="diagram"><svg viewBox="0 0 1100 428" role="img" aria-label="Sơ đồ cụm Scan to BIM: quy trình, chi phí, phần mềm">
-<line class="e-peer" x1="550" y1="55" x2="505" y2="367"/>
 <line class="e-peer" x1="550" y1="55" x2="636" y2="80"/>
+<line class="e-peer" x1="550" y1="55" x2="505" y2="367"/>
 <line class="e-peer" x1="636" y1="80" x2="464" y2="80"/>
 <line class="e-peer" x1="636" y1="80" x2="505" y2="367"/>
 <line class="e-peer" x1="636" y1="80" x2="550" y2="55"/>
-<line class="e-peer" x1="695" y1="148" x2="464" y2="80"/>
 <line class="e-peer" x1="695" y1="148" x2="595" y2="367"/>
+<line class="e-peer" x1="695" y1="148" x2="464" y2="80"/>
 <line class="e-peer" x1="695" y1="148" x2="636" y2="80"/>
-<line class="e-peer" x1="707" y1="237" x2="505" y2="367"/>
 <line class="e-peer" x1="707" y1="237" x2="670" y2="318"/>
 <line class="e-peer" x1="707" y1="237" x2="636" y2="80"/>
+<line class="e-peer" x1="707" y1="237" x2="505" y2="367"/>
+<line class="e-peer" x1="670" y1="318" x2="595" y2="367"/>
 <line class="e-peer" x1="670" y1="318" x2="707" y2="237"/>
 <line class="e-peer" x1="670" y1="318" x2="464" y2="80"/>
-<line class="e-peer" x1="670" y1="318" x2="595" y2="367"/>
 <line class="e-peer" x1="670" y1="318" x2="636" y2="80"/>
-<line class="e-peer" x1="595" y1="367" x2="464" y2="80"/>
-<line class="e-peer" x1="595" y1="367" x2="393" y2="237"/>
 <line class="e-peer" x1="595" y1="367" x2="670" y2="318"/>
+<line class="e-peer" x1="595" y1="367" x2="393" y2="237"/>
+<line class="e-peer" x1="595" y1="367" x2="464" y2="80"/>
 <line class="e-peer" x1="595" y1="367" x2="695" y2="148"/>
-<line class="e-peer" x1="505" y1="367" x2="550" y2="55"/>
 <line class="e-peer" x1="505" y1="367" x2="464" y2="80"/>
+<line class="e-peer" x1="505" y1="367" x2="550" y2="55"/>
 <line class="e-peer" x1="430" y1="318" x2="670" y2="318"/>
 <line class="e-peer" x1="393" y1="237" x2="595" y2="367"/>
 <line class="e-peer" x1="393" y1="237" x2="695" y2="148"/>
@@ -778,40 +793,40 @@ Scan to BIM: Key Benefits, 4-Stage Process, and Applications
   <p class="sec-sub">Intent: <b>point cloud to bim / revit / 3d model / registration / formats</b></p>
   <div class="meta-row"><span class="chip"><b>13</b> URL</span><span class="chip"><b>36.856</b> chữ</span><span class="chip"><b>9/12</b> con nối hai chiều với trụ</span><span class="chip chip-seo"><b>5</b> trang đang SEO · 80 key</span></div>
   <div class="diagram"><svg viewBox="0 0 1100 446" role="img" aria-label="Sơ đồ cụm Point cloud: dữ liệu &amp; xử lý">
-<line class="e-peer" x1="550" y1="55" x2="634" y2="78"/>
 <line class="e-peer" x1="550" y1="55" x2="550" y2="391"/>
 <line class="e-peer" x1="550" y1="55" x2="405" y2="139"/>
 <line class="e-peer" x1="550" y1="55" x2="405" y2="307"/>
+<line class="e-peer" x1="550" y1="55" x2="634" y2="78"/>
 <line class="e-peer" x1="550" y1="55" x2="718" y2="223"/>
-<line class="e-peer" x1="634" y1="78" x2="550" y2="55"/>
 <line class="e-peer" x1="634" y1="78" x2="695" y2="139"/>
 <line class="e-peer" x1="634" y1="78" x2="466" y2="78"/>
-<line class="e-peer" x1="634" y1="78" x2="405" y2="139"/>
 <line class="e-peer" x1="634" y1="78" x2="634" y2="368"/>
-<line class="e-peer" x1="695" y1="139" x2="550" y2="55"/>
-<line class="e-peer" x1="695" y1="139" x2="634" y2="78"/>
+<line class="e-peer" x1="634" y1="78" x2="405" y2="139"/>
+<line class="e-peer" x1="634" y1="78" x2="550" y2="55"/>
 <line class="e-peer" x1="695" y1="139" x2="550" y2="391"/>
-<line class="e-peer" x1="695" y1="139" x2="382" y2="223"/>
-<line class="e-peer" x1="695" y1="139" x2="405" y2="307"/>
-<line class="e-peer" x1="695" y1="139" x2="718" y2="223"/>
 <line class="e-peer" x1="695" y1="139" x2="634" y2="368"/>
 <line class="e-peer" x1="695" y1="139" x2="695" y2="307"/>
-<line class="e-peer" x1="718" y1="223" x2="550" y2="55"/>
+<line class="e-peer" x1="695" y1="139" x2="405" y2="307"/>
+<line class="e-peer" x1="695" y1="139" x2="550" y2="55"/>
+<line class="e-peer" x1="695" y1="139" x2="382" y2="223"/>
+<line class="e-peer" x1="695" y1="139" x2="634" y2="78"/>
+<line class="e-peer" x1="695" y1="139" x2="718" y2="223"/>
 <line class="e-peer" x1="718" y1="223" x2="695" y2="139"/>
 <line class="e-peer" x1="718" y1="223" x2="550" y2="391"/>
-<line class="e-peer" x1="718" y1="223" x2="382" y2="223"/>
-<line class="e-peer" x1="718" y1="223" x2="405" y2="307"/>
 <line class="e-peer" x1="718" y1="223" x2="634" y2="368"/>
 <line class="e-peer" x1="718" y1="223" x2="695" y2="307"/>
+<line class="e-peer" x1="718" y1="223" x2="405" y2="307"/>
+<line class="e-peer" x1="718" y1="223" x2="550" y2="55"/>
+<line class="e-peer" x1="718" y1="223" x2="382" y2="223"/>
 <line class="e-peer" x1="695" y1="307" x2="695" y2="139"/>
 <line class="e-peer" x1="695" y1="307" x2="718" y2="223"/>
-<line class="e-peer" x1="634" y1="368" x2="634" y2="78"/>
 <line class="e-peer" x1="634" y1="368" x2="405" y2="139"/>
 <line class="e-peer" x1="634" y1="368" x2="718" y2="223"/>
+<line class="e-peer" x1="634" y1="368" x2="634" y2="78"/>
 <line class="e-peer" x1="550" y1="391" x2="634" y2="368"/>
 <line class="e-peer" x1="466" y1="368" x2="550" y2="55"/>
-<line class="e-peer" x1="466" y1="368" x2="634" y2="368"/>
 <line class="e-peer" x1="466" y1="368" x2="550" y2="391"/>
+<line class="e-peer" x1="466" y1="368" x2="634" y2="368"/>
 <line class="e-peer" x1="405" y1="307" x2="550" y2="55"/>
 <line class="e-peer" x1="405" y1="307" x2="695" y2="139"/>
 <line class="e-peer" x1="405" y1="307" x2="550" y2="391"/>
@@ -819,8 +834,8 @@ Scan to BIM: Key Benefits, 4-Stage Process, and Applications
 <line class="e-peer" x1="382" y1="223" x2="405" y2="139"/>
 <line class="e-peer" x1="382" y1="223" x2="466" y2="368"/>
 <line class="e-peer" x1="405" y1="139" x2="550" y2="55"/>
-<line class="e-peer" x1="405" y1="139" x2="634" y2="78"/>
 <line class="e-peer" x1="405" y1="139" x2="550" y2="391"/>
+<line class="e-peer" x1="405" y1="139" x2="634" y2="78"/>
 <line class="e-peer" x1="466" y1="78" x2="634" y2="78"/>
 <line class="e-both" x1="550" y1="223" x2="550" y2="55"/>
 <line class="e-both" x1="550" y1="223" x2="634" y2="78"/>
@@ -886,14 +901,198 @@ What Is Point Cloud Modeling? How Point Clouds Are Captured, Converted, and Used
   <ul class="notes"><li>Có <b>3 URL cùng nhắm “point cloud to BIM”</b>: trang dịch vụ <code>/point-cloud-to-bim-services</code>, bài <code>point-cloud-to-bim-conversion</code> và trụ <code>point-cloud-modeling</code>. Theo sheet Kq top 10, ngày 22/11 Google đã đổi URL xếp hạng key “point cloud to bim” sang <code>/blog/point-cloud-modeling/</code>. Đây là dấu hiệu 3 URL đang cạnh tranh nhau.</li><li>Không nối với trụ: <code>point-cloud-file-formats</code>, <code>revit-cannot-select-point-cloud</code>. Bài <code>point-cloud-model-vs-mesh-model</code> chỉ được trụ link xuống.</li><li><code>revit-cannot-select-point-cloud</code> chỉ có 499 chữ, ngắn nhất blog.</li></ul>
   <details><summary>Bảng URL của cụm</summary><table><thead><tr><th>URL</th><th>Vai trò</th><th>Số chữ</th><th>Liên kết với trụ</th><th>Link vào*</th><th>Key trong plan</th><th>Link ra cụm khác</th></tr></thead><tbody><tr><td><a href="https://vibimglobal.com/blog/point-cloud-modeling/" target="_blank" rel="noopener"><code>/blog/point-cloud-modeling</code></a></td><td>Trụ</td><td class="num">3.432</td><td>—</td><td class="num">17</td><td class="num seo">12</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Quét laser &amp; thiết bị, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/point-cloud-to-bim-conversion/" target="_blank" rel="noopener"><code>/blog/point-cloud-to-bim-conversion</code></a></td><td>Con</td><td class="num">4.304</td><td>Hai chiều</td><td class="num">20</td><td class="num seo">14</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Quét laser &amp; thiết bị, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/point-cloud-to-revit-model/" target="_blank" rel="noopener"><code>/blog/point-cloud-to-revit-model</code></a></td><td>Con</td><td class="num">4.527</td><td>Hai chiều</td><td class="num">54</td><td class="num seo">35</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Phần mềm Revit &amp; BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/convert-point-cloud-into-3d-model/" target="_blank" rel="noopener"><code>/blog/convert-point-cloud-into-3d-model</code></a></td><td>Con</td><td class="num">4.843</td><td>Hai chiều</td><td class="num">8</td><td class="num seo">18</td><td class="small">Dịch vụ Scan to BIM, Phần mềm Revit &amp; BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/3d-point-cloud-model/" target="_blank" rel="noopener"><code>/blog/3d-point-cloud-model</code></a></td><td>Con</td><td class="num">2.795</td><td>Hai chiều</td><td class="num">7</td><td class="num seo"></td><td class="small">Dịch vụ Scan to BIM, Quét laser &amp; thiết bị, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/point-cloud-model-vs-mesh-model/" target="_blank" rel="noopener"><code>/blog/point-cloud-model-vs-mesh-model</code></a></td><td>Con</td><td class="num">1.777</td><td>Chỉ trụ → con</td><td class="num">3</td><td class="num seo"></td><td class="small">Dịch vụ Scan to BIM, Quét laser &amp; thiết bị, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/point-cloud-file-formats/" target="_blank" rel="noopener"><code>/blog/point-cloud-file-formats</code></a></td><td>Con</td><td class="num">2.292</td><td>Không link</td><td class="num">8</td><td class="num seo"></td><td class="small">Dịch vụ Scan to BIM, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/point-cloud-registration/" target="_blank" rel="noopener"><code>/blog/point-cloud-registration</code></a></td><td>Con</td><td class="num">1.779</td><td>Hai chiều</td><td class="num">9</td><td class="num seo"></td><td class="small">Dịch vụ Scan to BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/point-cloud-segmentation/" target="_blank" rel="noopener"><code>/blog/point-cloud-segmentation</code></a></td><td>Con</td><td class="num">2.717</td><td>Hai chiều</td><td class="num">4</td><td class="num seo"></td><td class="small">Dịch vụ Scan to BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/3d-point-cloud-noise-filtering/" target="_blank" rel="noopener"><code>/blog/3d-point-cloud-noise-filtering</code></a></td><td>Con</td><td class="num">2.648</td><td>Hai chiều</td><td class="num">5</td><td class="num seo"></td><td class="small">Dịch vụ Scan to BIM, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/point-cloud-foundation-model/" target="_blank" rel="noopener"><code>/blog/point-cloud-foundation-model</code></a></td><td>Con</td><td class="num">2.831</td><td>Hai chiều</td><td class="num">3</td><td class="num seo">1</td><td class="small">Dịch vụ Scan to BIM, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/how-to-manage-and-transfer-massive-point-cloud-datasets/" target="_blank" rel="noopener"><code>/blog/how-to-manage-and-transfer-massive-point-cloud-datasets</code></a></td><td>Con</td><td class="num">2.412</td><td>Hai chiều</td><td class="num">6</td><td class="num seo"></td><td class="small">Dịch vụ Scan to BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/revit-cannot-select-point-cloud/" target="_blank" rel="noopener"><code>/blog/revit-cannot-select-point-cloud</code></a></td><td>Con</td><td class="num">499</td><td>Không link</td><td class="num">2</td><td class="num seo"></td><td class="small">Dịch vụ Scan to BIM, Phần mềm Revit &amp; BIM, Trang chủ &amp; thương hiệu</td></tr></tbody></table></details>
 </div></section>
+<section id="pcr-plan"><div class="wrap">
+  <p class="sec-tag">KẾ HOẠCH · CỤM POINT CLOUD → REVIT</p>
+  <h2 class="sec">Mô phỏng cụm cho <code>/blog/point-cloud-to-revit-model</code></h2>
+  <p class="sec-sub">Cấu trúc đã duyệt 03/12/2026: trụ là quy trình đầu–cuối, <b>8</b> bài đang có làm bài con, <b>2</b> bài mới (+1 tuỳ chọn). <b>2</b> bài khoanh đỏ đang tranh key với trụ (3d-scan-to-revit là bài con, point-cloud-to-bim-conversion là bài cùng cụm) cần tách ý định. Màu đường nối của bài đang có là <b>tình trạng link thật hôm nay</b> (crawl 03/12) — đường tím là link sẽ có khi viết bài mới. Rê chuột / chạm vào nút để xem việc cần làm.</p>
+  <div class="meta-row"><span class="chip">Bài con dùng lại: <b>8</b></span>
+  <span class="chip pc-chip-new">Bài mới: <b>2</b> + 1 tuỳ chọn</span>
+  <span class="chip chip-bad">Tách ý định: <b>2</b></span>
+  <span class="chip"><b>4</b> bài chưa nối đủ 2 chiều với trụ</span></div>
+  <div class="legend" aria-label="Chú giải mô phỏng cụm">
+    <span><i class="dot" style="background:var(--blog)"></i>Bài đang có</span>
+    <span><i class="dot" style="background:var(--plan-soft);border:2px dashed var(--plan)"></i>Bài mới</span>
+    <span><i class="dot" style="border:2px dashed var(--st-bad)"></i>Tranh key với trụ → tách ý định</span>
+    <span><i class="dot" style="border:2px dotted var(--seo)"></i>Đang SEO theo plan</span>
+    <span><i class="sw" style="border-color:var(--st-good)"></i>Hai chiều</span>
+    <span><i class="sw" style="border-color:var(--st-warn)"></i>Chỉ con → trụ</span>
+    <span><i class="sw" style="border-color:var(--brand-secondary);border-top-style:dashed"></i>Chỉ trụ → con</span>
+    <span><i class="sw" style="border-color:var(--st-bad);border-top-style:dotted"></i>Chưa link</span>
+    <span><i class="sw" style="border-color:var(--plan);border-top-style:dashed"></i>Link sẽ có (bài mới)</span>
+  </div>
+  <div class="diagram"><svg viewBox="0 0 1100 580" role="img" aria-label="Mô phỏng cụm Point cloud to Revit">
+<line class="e-none" x1="550" y1="290" x2="550" y2="75"/>
+<line class="pc-e-plan" x1="550" y1="290" x2="658" y2="104"/>
+<line class="e-both" x1="550" y1="290" x2="736" y2="182"/>
+<line class="pc-e-plan" x1="550" y1="290" x2="765" y2="290"/>
+<line class="e-both" x1="550" y1="290" x2="736" y2="397"/>
+<line class="e-both" x1="550" y1="290" x2="658" y2="476"/>
+<line class="e-up" x1="550" y1="290" x2="550" y2="505"/>
+<line class="e-down" x1="550" y1="290" x2="443" y2="476"/>
+<line class="e-both" x1="550" y1="290" x2="364" y2="398"/>
+<line class="pc-e-plan" x1="550" y1="290" x2="335" y2="290"/>
+<line class="e-up" x1="550" y1="290" x2="364" y2="182"/>
+<line class="e-both" x1="550" y1="290" x2="442" y2="104"/>
+<g class="node"><title>BÀI ĐANG CÓ · GIỮ LÀM BÀI CON
+/blog/point-cloud-registration
+What is Point Cloud Registration? A Guide for AEC Professionals
+1.779 chữ · 9 trang link vào (ngữ cảnh)
+
+Link với trụ hiện tại: thêm link 2 chiều
+Việc nội dung: Thêm đoạn “sau khi ghép xong thì đưa vào Revit thế nào” → link trụ.</title><circle class="n-blog" cx="550" cy="75" r="7"/><text class="lbl" x="550" y="45" text-anchor="middle">point-cloud-registration</text><text class="pc-role" x="550" y="61" text-anchor="middle">chuẩn bị: ghép &amp; làm sạch scan</text></g>
+<g class="node"><title>BÀI MỚI
+Autodesk ReCap Pro to Revit
+autodesk recap 1.300 · recap pro 590 (volume Mỹ/tháng)
+
+Ưu tiên 1. Nhắm đuôi dài “recap to revit”, KHÔNG viết thành review phần mềm (đo thử: lệch theme ngang lidar-vs-laser).</title><circle class="pc-new" cx="658" cy="104" r="8"/><text class="pc-lbl-new" x="672" y="105" text-anchor="start">ReCap Pro → Revit</text><text class="pc-role" x="672" y="121" text-anchor="start">autodesk recap 1.300 · recap pro 590</text></g>
+<g class="node"><title>BÀI ĐANG CÓ · GIỮ LÀM BÀI CON
+/blog/point-cloud-file-formats
+Point Cloud File Formats for Scan to BIM: The 5 Primary You Should Know
+2.292 chữ · 8 trang link vào (ngữ cảnh)
+
+Link với trụ hiện tại: đủ 2 chiều
+Việc nội dung: Mở rộng phần RCP / RCS / E57 cho Revit. Mục “File formats Revit accepts” của trụ rút gọn, link sang đây.</title><circle class="n-blog" cx="736" cy="182" r="7"/><text class="lbl" x="750" y="184" text-anchor="start">point-cloud-file-formats</text><text class="pc-role" x="750" y="200" text-anchor="start">rcp · rcs · e57 file 210 mỗi key</text></g>
+<g class="node"><title>BÀI MỚI
+Matterport to Revit
+matterport to revit 40 · CPC $14 (volume Mỹ/tháng)
+
+Ưu tiên 2. Ý định thương mại: có H2 dịch vụ + link /point-cloud-to-bim-services. Không viết kiểu giới thiệu Matterport.</title><circle class="pc-new" cx="765" cy="290" r="8"/><text class="pc-lbl-new" x="779" y="291" text-anchor="start">Matterport → Revit</text><text class="pc-role" x="779" y="307" text-anchor="start">matterport to revit 40 · CPC $14</text></g>
+<g class="node"><title>BÀI ĐANG CÓ · GIỮ LÀM BÀI CON
+/blog/how-to-manage-and-transfer-massive-point-cloud-datasets
+Best Practices for Processing and Transferring Massive Point Cloud Datasets Efficiently
+2.412 chữ · 6 trang link vào (ngữ cảnh)
+
+Link với trụ hiện tại: đủ 2 chiều
+Việc nội dung: Mục “Manage performance” của trụ rút gọn, link sang đây.</title><circle class="n-blog" cx="736" cy="397" r="7"/><text class="lbl" x="750" y="398" text-anchor="start">massive-point-cloud-datasets</text><text class="pc-role" x="750" y="414" text-anchor="start">hiệu năng, file nặng</text></g>
+<g class="node"><title>BÀI ĐANG CÓ · GIỮ LÀM BÀI CON
+/blog/revit-cannot-select-point-cloud
+Why You Cannot Select Point Cloud Files in Revit (And How to Fix It)
+499 chữ · 2 trang link vào (ngữ cảnh)
+
+Link với trụ hiện tại: đủ 2 chiều
+Việc nội dung: Mở rộng từ 499 chữ thành bài lỗi chung (not showing, unable to create instance). Chuyển H2 “Why can&#x27;t you see…” của trụ sang đây.</title><circle class="n-blog" cx="658" cy="476" r="7"/><text class="lbl" x="672" y="477" text-anchor="start">revit-cannot-select-point-cloud</text><text class="pc-role" x="672" y="493" text-anchor="start">troubleshoot: không chọn / không hiện</text></g>
+<g class="node"><title>BÀI ĐANG CÓ · GIỮ LÀM BÀI CON
+/blog/scan-to-bim-software
+15 Best Scan to BIM Software Tools From Registration to Modeling
+4.518 chữ · 12 trang link vào (ngữ cảnh)
+ĐANG SEO theo plan: 3 key — best scan to bim software, scan to bim software, scan to bim software for revit
+(sheet ghi slug cũ: /blog/best-scan-to-bim-software)
+
+Link với trụ hiện tại: trụ thêm link xuống
+Việc nội dung: Nối với H2 “Can you convert automatically?” của trụ.</title><circle class="seo-ring" cx="550" cy="505" r="12"/><circle class="n-blog" cx="550" cy="505" r="7"/><text class="lbl" x="550" y="534" text-anchor="middle">scan-to-bim-software</text><text class="pc-role" x="550" y="550" text-anchor="middle">plugin · tự động hoá</text></g>
+<g class="node"><title>BÀI ĐANG CÓ · GIỮ LÀM BÀI CON
+/blog/what-is-revit-family-creation
+What Is Revit Family Creation? Types, Process, and Best Practices
+4.311 chữ · 6 trang link vào (ngữ cảnh)
+ĐANG SEO theo plan: 10 key — family creation in revit, how to create a family in revit, how to create a revit family, family creation revit…
+
+Link với trụ hiện tại: bài thêm link lên trụ
+Việc nội dung: Thêm câu dẫn về quy trình dựng từ point cloud → link trụ.</title><circle class="seo-ring" cx="443" cy="476" r="12"/><circle class="n-blog" cx="443" cy="476" r="7"/><text class="lbl" x="424" y="477" text-anchor="end">revit-family-creation</text><text class="pc-role" x="424" y="493" text-anchor="end">chi tiết phức tạp · di sản</text></g>
+<g class="node"><title>BÀI ĐANG CÓ · GIỮ LÀM BÀI CON
+/blog/convert-point-cloud-into-3d-model
+Point Cloud to 3D Model: CloudCompare Steps, Problems, and Methods
+4.843 chữ · 8 trang link vào (ngữ cảnh)
+ĐANG SEO theo plan: 18 key — convert point cloud into 3d model, how to convert point cloud into 3d model, how to create 3d model from point cloud, point cloud to 3d model workflow…
+(sheet ghi slug cũ: /blog/lidar-point-cloud-to-3d-model)
+
+Link với trụ hiện tại: đủ 2 chiều
+Việc nội dung: Giữ link chéo; nói rõ khác biệt với Revit.</title><circle class="seo-ring" cx="364" cy="398" r="12"/><circle class="n-blog" cx="364" cy="398" r="7"/><text class="lbl" x="345" y="399" text-anchor="end">convert-point-cloud-into-3d-model</text><text class="pc-role" x="345" y="415" text-anchor="end">anh em: mô hình 3D không phải Revit</text></g>
+<g class="node"><title>BÀI MỚI · TUỲ CHỌN
+Point Cloud to CAD / AutoCAD
+point cloud to cad 40 · autocad 20 (volume Mỹ/tháng)
+
+Tuỳ chọn. Bản vẽ 2D từ scan → link /as-built-drawing.</title><circle class="pc-opt" cx="335" cy="290" r="8"/><text class="pc-lbl-new" x="321" y="291" text-anchor="end">Point cloud → CAD (tuỳ chọn)</text><text class="pc-role" x="321" y="307" text-anchor="end">point cloud to cad 40 · autocad 20</text></g>
+<g class="node"><title>TRANH KEY VỚI TRỤ → TÁCH Ý ĐỊNH
+/blog/3d-scan-to-revit-as-built-modeling
+How 3D Scan to Revit Can Solve As-Built Modeling Challenges
+3.365 chữ · 7 trang link vào (ngữ cảnh)
+ĐANG SEO theo plan: 7 key — 3d scan to revit model, 3d scan to revit, 3d laser scanning to revit, 3d laser scan to revit…
+(sheet ghi slug cũ: /blog/3d-scan-revit-solves-as-built-modeling-challenges)
+
+Link với trụ hiện tại: trụ thêm link xuống
+Việc nội dung: Tách ý định sang góc “thách thức của as-built”, bỏ ý nhắm “point cloud to revit model”.</title><circle class="seo-ring" cx="364" cy="182" r="12"/><circle class="pc-split-ring" cx="364" cy="182" r="17"/><circle class="n-blog" cx="364" cy="182" r="7"/><text class="pc-lbl-split" x="340" y="183" text-anchor="end">3d-scan-to-revit-as-built</text><text class="pc-role" x="340" y="199" text-anchor="end">tranh key “point cloud 3d scan to revit model”</text></g>
+<g class="node"><title>TRANH KEY VỚI TRỤ → TÁCH Ý ĐỊNH
+/blog/point-cloud-to-bim-conversion
+Point Cloud to BIM: Conversion Benefits, Stages, Software, and Accuracy
+4.304 chữ · 20 trang link vào (ngữ cảnh)
+ĐANG SEO theo plan: 14 key — how to convert point cloud to bim, point cloud to bim, point cloud bim, laser scanning point cloud bim…
+(sheet ghi slug cũ: /blog/point-cloud-to-bim)
+
+Link với trụ hiện tại: đủ 2 chiều
+Việc nội dung: Giữ key BIM chung; chữ “Revit” trong title/H1 nhường cho trụ.</title><circle class="seo-ring" cx="442" cy="104" r="12"/><circle class="pc-split-ring" cx="442" cy="104" r="17"/><circle class="n-blog" cx="442" cy="104" r="7"/><text class="pc-lbl-split" x="418" y="105" text-anchor="end">point-cloud-to-bim-conversion</text><text class="pc-role" x="418" y="121" text-anchor="end">tranh key “point cloud to bim revit”</text></g>
+<g class="node"><title>TRỤ · quy trình đầu–cuối
+/blog/point-cloud-to-revit-model
+Point Cloud to Revit Model: How to Import, Model, and Convert Scan Data
+4.527 chữ · 54 trang link vào (ngữ cảnh)
+ĐANG SEO theo plan: 35 key — convert point cloud to revit model, convert point cloud to 3d model revit, point cloud 3d scan to revit model, point cloud to bim revit…
+(sheet ghi slug cũ: /blog/convert-point-cloud-to-revit-model)</title><rect class="seo-ring" x="395" y="257" width="310" height="66" rx="11"/><rect class="pillar" x="400" y="262" width="300" height="56" rx="8"/><text class="pl-k" x="550" y="280" text-anchor="middle">TRỤ · QUY TRÌNH ĐẦU–CUỐI</text><text class="pl-t" x="550" y="298" text-anchor="middle">/blog/point-cloud-to-revit-model</text><text class="pc-pl-v" x="550" y="312" text-anchor="middle">cả nhóm “point cloud + revit” ≈ 600/tháng (Mỹ)</text></g>
+</svg></div>
+  <h3 class="pc-h3">Trụ → trang tiền &amp; bằng chứng dự án</h3>
+  <p class="sec-sub">30 trang dự án đã link lên trụ qua template, nhưng trụ chưa link xuống dự án nào. Thêm 4 dự án khớp 4 mục dựng mô hình trong trụ (kiến trúc, kết cấu, MEP, di sản).</p>
+  <div class="diagram"><svg viewBox="0 0 1100 362" role="img" aria-label="Link từ trụ xuống trang tiền và dự án">
+<path class="e-both" fill="none" d="M340,181 C430,181 450,32 550,32"/>
+<path class="e-none" fill="none" d="M340,181 C430,181 450,78 550,78"/>
+<path class="e-none" fill="none" d="M340,181 C430,181 450,124 550,124"/>
+<path class="e-up" fill="none" d="M340,181 C430,181 450,170 550,170"/>
+<path class="e-up" fill="none" d="M340,181 C430,181 450,216 550,216"/>
+<path class="e-up" fill="none" d="M340,181 C430,181 450,262 550,262"/>
+<path class="e-up" fill="none" d="M340,181 C430,181 450,308 550,308"/>
+<rect class="pillar" x="40" y="153" width="300" height="56" rx="8"/><text class="pl-k" x="190.0" y="175" text-anchor="middle">TRỤ</text><text class="pl-t" x="190.0" y="193" text-anchor="middle">/blog/point-cloud-to-revit-model</text>
+<g class="node"><title>/point-cloud-to-bim-services
+Scan to BIM Services: Point Cloud to BIM and Revit Conversion
+11.074 chữ · 111 trang link vào (ngữ cảnh)
+ĐANG SEO theo plan: 40 key — scan to bim services, point cloud modeling services, scan to bim services in usa, commercial point cloud modeling services…
+
+Hiện tại: đã link 2 chiều</title><rect class="n-money" x="553" y="25" width="14" height="14" rx="2"/><text class="lbl" x="576" y="33">/point-cloud-to-bim-services</text><text class="pc-role" x="576" y="48">dịch vụ chính · đã link 2 chiều</text></g>
+<g class="node"><title>/as-built-bim-modeling
+As-Built BIM Modeling Services
+6.445 chữ · 49 trang link vào (ngữ cảnh)
+ĐANG SEO theo plan: 2 key — as built bim modeling services, bim as built model
+
+Hiện tại: chưa link chiều nào</title><rect class="n-money" x="553" y="71" width="14" height="14" rx="2"/><text class="lbl" x="576" y="79">/as-built-bim-modeling</text><text class="pc-role" x="576" y="94">dịch vụ as-built · chưa link chiều nào</text></g>
+<g class="node"><title>/as-built-drawing
+As-Built Drawing Services
+6.298 chữ · 18 trang link vào (ngữ cảnh)
+
+Hiện tại: chưa link chiều nào</title><rect class="n-money" x="553" y="117" width="14" height="14" rx="2"/><text class="lbl" x="576" y="125">/as-built-drawing</text><text class="pc-role" x="576" y="140">đích của bài Point cloud → CAD · chưa link chiều nào</text></g>
+<g class="node"><title>/projects/revit-modeling-for-a-curved-commercial-building-in-europe
+Revit Modeling for a Curved Commercial Building in Europe
+1.561 chữ · 1 trang link vào (ngữ cảnh)
+
+Hiện tại: chỉ trang này → trụ (template dự án) · trụ CHƯA link xuống</title><rect class="n-money" x="553" y="163" width="14" height="14" rx="2"/><text class="lbl" x="576" y="171">/projects/revit-modeling-for-a-curved-commercial-building-in-europe</text><text class="pc-role" x="576" y="186">dự án · kiến trúc phức tạp · chỉ trang này → trụ (template dự án) · trụ CHƯA link xuống</text></g>
+<g class="node"><title>/projects/structural-revit-modeling-for-a-complex-roller-coaster-in-canada
+Structural Revit Modeling for a Complex Roller Coaster in Canada
+1.291 chữ · 4 trang link vào (ngữ cảnh)
+
+Hiện tại: chỉ trang này → trụ (template dự án) · trụ CHƯA link xuống</title><rect class="n-money" x="553" y="209" width="14" height="14" rx="2"/><text class="lbl" x="576" y="217">/projects/structural-revit-modeling-for-a-complex-roller-coaster-in-canada</text><text class="pc-role" x="576" y="232">dự án · kết cấu · chỉ trang này → trụ (template dự án) · trụ CHƯA link xuống</text></g>
+<g class="node"><title>/projects/revit-modeling-for-a-us-factory-with-dense-mep-systems
+Revit Modeling for a US Factory with Dense MEP Systems
+1.725 chữ · 14 trang link vào (ngữ cảnh)
+
+Hiện tại: chỉ trang này → trụ (template dự án) · trụ CHƯA link xuống</title><rect class="n-money" x="553" y="255" width="14" height="14" rx="2"/><text class="lbl" x="576" y="263">/projects/revit-modeling-for-a-us-factory-with-dense-mep-systems</text><text class="pc-role" x="576" y="278">dự án · MEP · chỉ trang này → trụ (template dự án) · trụ CHƯA link xuống</text></g>
+<g class="node"><title>/projects/revit-modeling-for-historical-churches-at-uk
+Revit Modeling for a Historic Church in the UK
+1.089 chữ · 12 trang link vào (ngữ cảnh)
+
+Hiện tại: chỉ trang này → trụ (template dự án) · trụ CHƯA link xuống</title><rect class="n-money" x="553" y="301" width="14" height="14" rx="2"/><text class="lbl" x="576" y="309">/projects/revit-modeling-for-historical-churches-at-uk</text><text class="pc-role" x="576" y="324">dự án · di sản · chỉ trang này → trụ (template dự án) · trụ CHƯA link xuống</text></g>
+</svg></div>
+  <h3 class="pc-h3">Thứ tự làm</h3>
+  <ol class="notes pc-steps">
+    <li><b>Gỡ nguyên nhân rớt hạng trước:</b> 301 từ slug cũ <code>convert-point-cloud-to-revit-model</code> chỉ 1 bước, sitemap có URL mới, yêu cầu index lại trong GSC; tách ý định 2 bài tranh key.</li>
+    <li><b>Rút gọn H2 trùng</b> trong trụ (định dạng file, hiệu năng, “Why can't you see…”) còn 2–3 câu + link sang bài con; sửa vai trò 8 bài con và nối đủ link 2 chiều.</li>
+    <li><b>Viết 2 bài mới:</b> ReCap Pro → Revit, rồi Matterport → Revit. Point cloud → CAD để sau.</li>
+    <li><b>Theo dõi 2–3 kỳ đo hạng</b> rồi mới tính thêm bài.</li>
+  </ol>
+  <details><summary>Bảng việc từng bài</summary><table><thead><tr><th>Bài</th><th>Vai trò</th><th>Chữ</th><th>Trụ ↔ bài (hiện tại)</th><th>Link dịch vụ</th><th>Việc nội dung</th></tr></thead><tbody><tr><td><a href="https://vibimglobal.com/blog/point-cloud-registration" target="_blank" rel="noopener"><code>point-cloud-registration</code></a></td><td>Bài con</td><td>1.779</td><td><span class="pc-st pc-st-none">thêm link 2 chiều</span></td><td>có</td><td>Thêm đoạn “sau khi ghép xong thì đưa vào Revit thế nào” → link trụ.</td></tr><tr><td><b>Autodesk ReCap Pro to Revit</b></td><td>Bài mới</td><td>—</td><td>viết mới · link 2 chiều</td><td>cần link</td><td>Ưu tiên 1. Nhắm đuôi dài “recap to revit”, KHÔNG viết thành review phần mềm (đo thử: lệch theme ngang lidar-vs-laser).</td></tr><tr><td><a href="https://vibimglobal.com/blog/point-cloud-file-formats" target="_blank" rel="noopener"><code>point-cloud-file-formats</code></a></td><td>Bài con</td><td>2.292</td><td><span class="pc-st pc-st-both">đủ 2 chiều</span></td><td>có</td><td>Mở rộng phần RCP / RCS / E57 cho Revit. Mục “File formats Revit accepts” của trụ rút gọn, link sang đây.</td></tr><tr><td><b>Matterport to Revit</b></td><td>Bài mới</td><td>—</td><td>viết mới · link 2 chiều</td><td>cần link</td><td>Ưu tiên 2. Ý định thương mại: có H2 dịch vụ + link /point-cloud-to-bim-services. Không viết kiểu giới thiệu Matterport.</td></tr><tr><td><a href="https://vibimglobal.com/blog/how-to-manage-and-transfer-massive-point-cloud-datasets" target="_blank" rel="noopener"><code>how-to-manage-and-transfer-massive-point-cloud-datasets</code></a></td><td>Bài con</td><td>2.412</td><td><span class="pc-st pc-st-both">đủ 2 chiều</span></td><td>có</td><td>Mục “Manage performance” của trụ rút gọn, link sang đây.</td></tr><tr><td><a href="https://vibimglobal.com/blog/revit-cannot-select-point-cloud" target="_blank" rel="noopener"><code>revit-cannot-select-point-cloud</code></a></td><td>Bài con</td><td>499</td><td><span class="pc-st pc-st-both">đủ 2 chiều</span></td><td>có</td><td>Mở rộng từ 499 chữ thành bài lỗi chung (not showing, unable to create instance). Chuyển H2 “Why can&#x27;t you see…” của trụ sang đây.</td></tr><tr><td><a href="https://vibimglobal.com/blog/scan-to-bim-software" target="_blank" rel="noopener"><code>scan-to-bim-software</code></a></td><td>Bài con</td><td>4.518</td><td><span class="pc-st pc-st-up">trụ thêm link xuống</span></td><td>có</td><td>Nối với H2 “Can you convert automatically?” của trụ.</td></tr><tr><td><a href="https://vibimglobal.com/blog/what-is-revit-family-creation" target="_blank" rel="noopener"><code>what-is-revit-family-creation</code></a></td><td>Bài con</td><td>4.311</td><td><span class="pc-st pc-st-down">bài thêm link lên trụ</span></td><td>có</td><td>Thêm câu dẫn về quy trình dựng từ point cloud → link trụ.</td></tr><tr><td><a href="https://vibimglobal.com/blog/convert-point-cloud-into-3d-model" target="_blank" rel="noopener"><code>convert-point-cloud-into-3d-model</code></a></td><td>Bài con</td><td>4.843</td><td><span class="pc-st pc-st-both">đủ 2 chiều</span></td><td>có</td><td>Giữ link chéo; nói rõ khác biệt với Revit.</td></tr><tr><td><b>Point Cloud to CAD / AutoCAD</b></td><td>Bài mới (tuỳ chọn)</td><td>—</td><td>viết mới · link 2 chiều</td><td>cần link</td><td>Tuỳ chọn. Bản vẽ 2D từ scan → link /as-built-drawing.</td></tr><tr><td><a href="https://vibimglobal.com/blog/3d-scan-to-revit-as-built-modeling" target="_blank" rel="noopener"><code>3d-scan-to-revit-as-built-modeling</code></a></td><td>Tách ý định</td><td>3.365</td><td><span class="pc-st pc-st-up">trụ thêm link xuống</span></td><td>có</td><td>Tách ý định sang góc “thách thức của as-built”, bỏ ý nhắm “point cloud to revit model”.</td></tr><tr><td><a href="https://vibimglobal.com/blog/point-cloud-to-bim-conversion" target="_blank" rel="noopener"><code>point-cloud-to-bim-conversion</code></a></td><td>Tách ý định</td><td>4.304</td><td><span class="pc-st pc-st-both">đủ 2 chiều</span></td><td>có</td><td>Giữ key BIM chung; chữ “Revit” trong title/H1 nhường cho trụ.</td></tr></tbody></table></details>
+</div></section>
 <section id="c-laser"><div class="wrap">
   <p class="sec-tag">CỤM 06 · BLOG</p>
   <h2 class="sec">Quét laser &amp; thiết bị</h2>
   <p class="sec-sub">Intent: <b>3d laser scanning / scanners / lidar</b></p>
   <div class="meta-row"><span class="chip"><b>4</b> URL</span><span class="chip"><b>11.848</b> chữ</span><span class="chip"><b>3/3</b> con nối hai chiều với trụ</span><span class="chip chip-drift"><b>2</b> bài xa theme (vòng đỏ chấm)</span><span class="chip chip-seo"><b>2</b> trang đang SEO · 3 key</span></div>
   <div class="diagram"><svg viewBox="0 0 1100 370" role="img" aria-label="Sơ đồ cụm Quét laser &amp; thiết bị">
-<line class="e-peer" x1="663" y1="250" x2="550" y2="55"/>
 <line class="e-peer" x1="663" y1="250" x2="437" y2="250"/>
+<line class="e-peer" x1="663" y1="250" x2="550" y2="55"/>
 <line class="e-both" x1="550" y1="185" x2="550" y2="55"/>
 <line class="e-both" x1="550" y1="185" x2="663" y2="250"/>
 <line class="e-both" x1="550" y1="185" x2="437" y2="250"/>
@@ -928,8 +1127,8 @@ So sánh 2 phương pháp thu dữ liệu nói chung, ít gắn với việc d�
   <div class="meta-row"><span class="chip"><b>4</b> URL</span><span class="chip"><b>14.539</b> chữ</span><span class="chip"><b>2/3</b> con nối hai chiều với trụ</span><span class="chip chip-drift"><b>3</b> bài xa theme (vòng đỏ chấm)</span></div>
   <div class="diagram"><svg viewBox="0 0 1100 370" role="img" aria-label="Sơ đồ cụm Bản vẽ as-built &amp; bản vẽ xây dựng">
 <line class="e-peer" x1="550" y1="55" x2="663" y2="250"/>
-<line class="e-peer" x1="663" y1="250" x2="437" y2="250"/>
 <line class="e-peer" x1="663" y1="250" x2="550" y2="55"/>
+<line class="e-peer" x1="663" y1="250" x2="437" y2="250"/>
 <line class="e-peer" x1="437" y1="250" x2="663" y2="250"/>
 <line class="e-both" x1="550" y1="185" x2="550" y2="55"/>
 <line class="e-both" x1="550" y1="185" x2="663" y2="250"/>
@@ -965,47 +1164,47 @@ As-Built Drawings (Record Drawings): Definition, Components, and How They Are Cr
   <p class="sec-sub">Intent: <b>what is bim / bim dimensions / LOD / bim vs cad</b></p>
   <div class="meta-row"><span class="chip"><b>17</b> URL</span><span class="chip"><b>42.529</b> chữ</span><span class="chip"><b>7/16</b> con nối hai chiều với trụ</span><span class="chip chip-drift"><b>2</b> bài xa theme (vòng đỏ chấm)</span><span class="chip chip-seo"><b>4</b> trang đang SEO · 24 key</span></div>
   <div class="diagram"><svg viewBox="0 0 1100 518" role="img" aria-label="Sơ đồ cụm BIM nền tảng: khái niệm, chiều, LOD">
-<line class="e-peer" x1="550" y1="55" x2="738" y2="181"/>
-<line class="e-peer" x1="550" y1="55" x2="550" y2="463"/>
-<line class="e-peer" x1="550" y1="55" x2="406" y2="115"/>
 <line class="e-peer" x1="550" y1="55" x2="362" y2="181"/>
-<line class="e-peer" x1="628" y1="71" x2="754" y2="259"/>
-<line class="e-peer" x1="628" y1="71" x2="738" y2="181"/>
+<line class="e-peer" x1="550" y1="55" x2="550" y2="463"/>
+<line class="e-peer" x1="550" y1="55" x2="738" y2="181"/>
+<line class="e-peer" x1="550" y1="55" x2="406" y2="115"/>
 <line class="e-peer" x1="628" y1="71" x2="694" y2="115"/>
-<line class="e-peer" x1="628" y1="71" x2="738" y2="337"/>
+<line class="e-peer" x1="628" y1="71" x2="754" y2="259"/>
 <line class="e-peer" x1="628" y1="71" x2="362" y2="181"/>
+<line class="e-peer" x1="628" y1="71" x2="738" y2="337"/>
+<line class="e-peer" x1="628" y1="71" x2="738" y2="181"/>
 <line class="e-peer" x1="694" y1="115" x2="628" y2="71"/>
 <line class="e-peer" x1="694" y1="115" x2="754" y2="259"/>
-<line class="e-peer" x1="694" y1="115" x2="738" y2="181"/>
-<line class="e-peer" x1="694" y1="115" x2="738" y2="337"/>
 <line class="e-peer" x1="694" y1="115" x2="550" y2="55"/>
+<line class="e-peer" x1="694" y1="115" x2="738" y2="337"/>
+<line class="e-peer" x1="694" y1="115" x2="738" y2="181"/>
 <line class="e-peer" x1="738" y1="181" x2="628" y2="71"/>
-<line class="e-peer" x1="738" y1="181" x2="754" y2="259"/>
 <line class="e-peer" x1="738" y1="181" x2="694" y2="115"/>
-<line class="e-peer" x1="738" y1="181" x2="738" y2="337"/>
+<line class="e-peer" x1="738" y1="181" x2="754" y2="259"/>
 <line class="e-peer" x1="738" y1="181" x2="362" y2="337"/>
 <line class="e-peer" x1="738" y1="181" x2="550" y2="55"/>
+<line class="e-peer" x1="738" y1="181" x2="738" y2="337"/>
 <line class="e-peer" x1="754" y1="259" x2="628" y2="71"/>
-<line class="e-peer" x1="754" y1="259" x2="738" y2="181"/>
 <line class="e-peer" x1="754" y1="259" x2="694" y2="115"/>
-<line class="e-peer" x1="754" y1="259" x2="406" y2="115"/>
 <line class="e-peer" x1="754" y1="259" x2="550" y2="55"/>
+<line class="e-peer" x1="754" y1="259" x2="738" y2="181"/>
+<line class="e-peer" x1="754" y1="259" x2="406" y2="115"/>
 <line class="e-peer" x1="738" y1="337" x2="694" y2="115"/>
-<line class="e-peer" x1="694" y1="403" x2="694" y2="115"/>
 <line class="e-peer" x1="694" y1="403" x2="738" y2="337"/>
 <line class="e-peer" x1="694" y1="403" x2="472" y2="447"/>
+<line class="e-peer" x1="694" y1="403" x2="694" y2="115"/>
 <line class="e-peer" x1="628" y1="447" x2="550" y2="463"/>
 <line class="e-peer" x1="550" y1="463" x2="472" y2="447"/>
 <line class="e-peer" x1="550" y1="463" x2="550" y2="55"/>
-<line class="e-peer" x1="472" y1="447" x2="550" y2="463"/>
 <line class="e-peer" x1="472" y1="447" x2="628" y2="71"/>
+<line class="e-peer" x1="472" y1="447" x2="550" y2="463"/>
 <line class="e-peer" x1="406" y1="403" x2="628" y2="71"/>
 <line class="e-peer" x1="406" y1="403" x2="472" y2="71"/>
 <line class="e-peer" x1="362" y1="181" x2="550" y2="55"/>
 <line class="e-peer" x1="406" y1="115" x2="738" y2="337"/>
+<line class="e-peer" x1="472" y1="71" x2="406" y2="403"/>
 <line class="e-peer" x1="472" y1="71" x2="738" y2="181"/>
 <line class="e-peer" x1="472" y1="71" x2="346" y2="259"/>
-<line class="e-peer" x1="472" y1="71" x2="406" y2="403"/>
 <line class="e-both" x1="550" y1="259" x2="550" y2="55"/>
 <line class="e-both" x1="550" y1="259" x2="628" y2="71"/>
 <line class="e-both" x1="550" y1="259" x2="694" y2="115"/>
@@ -1093,9 +1292,9 @@ Building Information Modeling (BIM): Meaning, Core Components, and Uses in Const
   <p class="sec-sub">Intent: <b>bim standards / ISO 19650 / BEP / CDE / COBie / clash detection</b></p>
   <div class="meta-row"><span class="chip"><b>10</b> URL</span><span class="chip"><b>31.190</b> chữ</span><span class="chip"><b>3/9</b> con nối hai chiều với trụ</span><span class="chip chip-drift"><b>2</b> bài xa theme (vòng đỏ chấm)</span></div>
   <div class="diagram"><svg viewBox="0 0 1100 392" role="img" aria-label="Sơ đồ cụm Chuẩn, quy trình &amp; phối hợp BIM">
-<line class="e-peer" x1="550" y1="55" x2="598" y2="328"/>
-<line class="e-peer" x1="550" y1="55" x2="689" y2="172"/>
 <line class="e-peer" x1="550" y1="55" x2="672" y2="266"/>
+<line class="e-peer" x1="550" y1="55" x2="689" y2="172"/>
+<line class="e-peer" x1="550" y1="55" x2="598" y2="328"/>
 <line class="e-peer" x1="641" y1="88" x2="689" y2="172"/>
 <line class="e-peer" x1="689" y1="172" x2="550" y2="55"/>
 <line class="e-peer" x1="689" y1="172" x2="598" y2="328"/>
@@ -1103,10 +1302,10 @@ Building Information Modeling (BIM): Meaning, Core Components, and Uses in Const
 <line class="e-peer" x1="672" y1="266" x2="550" y2="55"/>
 <line class="e-peer" x1="672" y1="266" x2="502" y2="328"/>
 <line class="e-peer" x1="598" y1="328" x2="689" y2="172"/>
-<line class="e-peer" x1="502" y1="328" x2="550" y2="55"/>
 <line class="e-peer" x1="502" y1="328" x2="689" y2="172"/>
-<line class="e-peer" x1="502" y1="328" x2="672" y2="266"/>
 <line class="e-peer" x1="502" y1="328" x2="598" y2="328"/>
+<line class="e-peer" x1="502" y1="328" x2="550" y2="55"/>
+<line class="e-peer" x1="502" y1="328" x2="672" y2="266"/>
 <line class="e-peer" x1="411" y1="172" x2="459" y2="88"/>
 <line class="e-peer" x1="459" y1="88" x2="411" y2="172"/>
 <line class="e-sub" x1="428" y1="267" x2="502" y2="328"/>
@@ -1170,8 +1369,8 @@ A Comprehensive Guide to BIM Standards
 <line class="e-peer" x1="550" y1="55" x2="663" y2="250"/>
 <line class="e-peer" x1="550" y1="55" x2="437" y2="250"/>
 <line class="e-peer" x1="663" y1="120" x2="663" y2="250"/>
-<line class="e-peer" x1="663" y1="250" x2="550" y2="315"/>
 <line class="e-peer" x1="663" y1="250" x2="663" y2="120"/>
+<line class="e-peer" x1="663" y1="250" x2="550" y2="315"/>
 <line class="e-peer" x1="550" y1="315" x2="663" y2="250"/>
 <line class="e-peer" x1="437" y1="250" x2="550" y2="55"/>
 <line class="e-both" x1="550" y1="185" x2="550" y2="55"/>
