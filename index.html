@@ -17,7 +17,7 @@
   --brand-mono:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;
   --brand-maxw:1200px;
   --st-good:#1A7F37; --st-bad:#CF222E; --st-bad-soft:rgba(207,34,46,.08); --st-warn:#BF8700;
-  --blog:#8C959F; --peer:#AFB8C1;
+  --blog:#8C959F; --peer:#AFB8C1; --seo:#D6338A; --seo-soft:rgba(214,51,138,.08);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -67,6 +67,8 @@ td.small{font-size:12px;color:var(--brand-muted)}
 .n-orphan{stroke:var(--st-bad);stroke-width:3}
 .e-both{stroke:var(--st-good);stroke-width:2} .e-up{stroke:var(--st-warn);stroke-width:2}
 .e-down{stroke:var(--brand-secondary);stroke-width:2;stroke-dasharray:6 4} .e-none{stroke:var(--st-bad);stroke-width:1.3;stroke-dasharray:2 5}
+.seo-ring{fill:none;stroke:var(--seo);stroke-width:2.6;stroke-dasharray:.5 4;stroke-linecap:round}
+.chip-seo{border-color:var(--seo);background:var(--seo-soft)} td.seo{color:var(--seo);font-weight:700} .lg-seo{color:var(--seo)}
 .e-peer{stroke:var(--peer);stroke-width:.8;opacity:.6} .e-sub{stroke:var(--brand-secondary);stroke-width:1.4;opacity:.55}
 .band{font:800 11px var(--brand-heading);letter-spacing:.16em;fill:var(--brand-muted)} .divider{stroke:var(--brand-border);stroke-dasharray:4 6}
 .ov-edge{stroke:var(--brand-muted);opacity:.3}
@@ -93,7 +95,7 @@ table.matrix{font-size:12px;min-width:860px}
   <p class="lead">Dữ liệu là toàn bộ 130 URL trong sitemap, crawl ngày 03/12/2026. Mỗi cụm có một trụ (pillar) và các trang con. Đường nối giữa các trang là link thật nằm trong thân bài.</p>
   <div class="meta-row"><span class="chip"><b>130</b> URL trong sitemap</span><span class="chip"><b>74</b> bài blog</span>
   <span class="chip"><b>12</b> trang dịch vụ</span><span class="chip"><b>30</b> dự án</span>
-  <span class="chip"><b>0</b> URL lỗi · <b>0</b> noindex</span><span class="chip">Không tính link ở menu, footer, breadcrumb, sidebar, khối bài liên quan cuối bài blog và author box</span></div>
+  <span class="chip"><b>0</b> URL lỗi · <b>0</b> noindex</span><span class="chip chip-seo"><b>34</b> trang đang SEO theo plan (vòng hồng chấm)</span><span class="chip">Không tính link ở menu, footer, breadcrumb, sidebar, khối bài liên quan cuối bài blog và author box</span></div>
 </div></header>
 
 <section id="tong"><div class="wrap">
@@ -152,6 +154,8 @@ table.matrix{font-size:12px;min-width:860px}
 <g class="node"><title>BIM theo bộ môn &amp; ứng dụng: 7 URL</title><circle class="ov-info" cx="775" cy="560" r="37"/><text class="ov-n" x="775" y="565" text-anchor="middle">7</text><text class="ov-l" x="775" y="612" text-anchor="middle">BIM theo bộ môn &amp; ứng dụng</text></g>
 </svg></div>
   <ul class="notes findings">
+    <li><b class="lg-seo">Vòng hồng chấm: 34/130 trang đang được SEO</b> theo tab “Plan audit thúc đẩy nghiệm thu” (231 key có URL Target). Phân bổ theo cụm: Point cloud: dữ liệu &amp; xử lý 80 key / 5 trang, Dịch vụ Scan to BIM 53 key / 7 trang, Scan to BIM: quy trình, chi phí, phần mềm 47 key / 10 trang, BIM nền tảng: khái niệm, chiều, LOD 24 key / 4 trang, Phần mềm Revit &amp; BIM 16 key / 3 trang, BIM theo bộ môn &amp; ứng dụng 8 key / 3 trang, Quét laser &amp; thiết bị 3 key / 2 trang. Không có trang nào trong plan: Trang chủ &amp; thương hiệu, Dự án (case study), Bản vẽ as-built &amp; bản vẽ xây dựng, Chuẩn, quy trình &amp; phối hợp BIM; trang chủ cũng không phải URL Target của key nào.</li>
+    <li>Sheet còn ghi <b>8 URL slug cũ</b> (đều đã 301 sang bài mới, sơ đồ gắn vào URL hiện tại) và URL Texas <code>/scan-to-bim-service-texas/</code> đang <b>404</b> (trang thật là <code>/scan-to-bim-services-in-texas</code>).</li>
     <li><b>Blog dồn link về trang tiền rất đều:</b> 74/74 bài link về trang chủ, 63/74 bài link sang trang dịch vụ. Nhưng <b>59 bài</b> cùng trỏ về một trang <code>/point-cloud-to-bim-services</code>, chỉ 17 bài trỏ tới trang dịch vụ con. Anchor về trang này có 23 biến thể.</li>
     <li><b>Trang dự án là nguồn link lớn nhất, nhưng theo template:</b> 30 dự án gửi 332 link sang cụm khác. Mỗi dự án có cùng 7 link cố định, nên vài bài blog trông như được link rất nhiều.</li>
     <li><b>Blog gần như không dùng dự án làm bằng chứng:</b> chỉ 1 bài link tới trang dự án, và không dự án nào link lên <code>/projects</code>.</li>
@@ -168,6 +172,7 @@ table.matrix{font-size:12px;min-width:860px}
     <span><i class="dot" style="background:var(--blog)"></i>Blog</span>
     <span><i class="dot" style="background:var(--brand-secondary)"></i>Hub phụ</span>
     <span><i class="dot" style="border:3px solid var(--st-bad)"></i>Viền đỏ = không có link vào (mồ côi)</span>
+    <span class="lg-seo"><i class="dot" style="width:16px;height:16px;border:2.5px dotted var(--seo)"></i><b>Vòng hồng chấm = trang đang SEO theo Plan audit thúc đẩy nghiệm thu</b></span>
   </div>
 </div></section>
 
@@ -184,9 +189,9 @@ table.matrix{font-size:12px;min-width:860px}
   <p class="sec-sub">Intent: <b>BIM outsourcing / Revit modeling services — thực thể ViBIM</b></p>
   <div class="meta-row"><span class="chip"><b>7</b> URL</span><span class="chip"><b>19.592</b> chữ</span><span class="chip"><b>1/6</b> con nối hai chiều với trụ</span><span class="chip chip-bad"><b>1</b> URL không có link vào</span></div>
   <div class="diagram"><svg viewBox="0 0 1100 370" role="img" aria-label="Sơ đồ cụm Trang chủ &amp; thương hiệu">
+<line class="e-peer" x1="550" y1="55" x2="550" y2="315"/>
 <line class="e-peer" x1="550" y1="55" x2="663" y2="250"/>
 <line class="e-peer" x1="550" y1="55" x2="663" y2="120"/>
-<line class="e-peer" x1="550" y1="55" x2="550" y2="315"/>
 <line class="e-peer" x1="663" y1="120" x2="663" y2="250"/>
 <line class="e-down" x1="550" y1="185" x2="550" y2="55"/>
 <line class="e-up" x1="550" y1="185" x2="663" y2="120"/>
@@ -217,116 +222,116 @@ Contact Us
 7.321 chữ · 124 trang link vào (ngữ cảnh)</title><rect class="pillar" x="475" y="163" width="150" height="44" rx="8"/><text class="pl-k" x="550" y="180" text-anchor="middle">TRỤ</text><text class="pl-t" x="550" y="197" text-anchor="middle">/</text></g>
 </svg></div>
   <ul class="notes"><li>Trang chủ là URL nhận nhiều link nhất site: <b>124 trang</b> link vào, gồm cả <b>74/74 bài blog</b>. Anchor từ blog chủ yếu là “ViBIM” (×22) và nhóm “Revit BIM modeling services / outsourcing”. Nhóm anchor này khớp H1 trang chủ “3D Revit BIM Modeling &amp; BIM Outsourcing Services”.</li><li><code>/ceo-pham-thanh</code> được 15 trang link vào, gồm trang chủ và cả 12 trang dịch vụ. Trang người đứng đầu doanh nghiệp đang được nối tốt.</li><li><code>/faq</code> không có link nào trong thân bài trỏ vào, chỉ có ở menu hoặc footer. <code>/testimonials</code> và <code>/our-team</code> chỉ được <code>/about-us</code> link tới. <code>/contact-us</code> nhận 30 link, tất cả từ trang dự án.</li></ul>
-  <details><summary>Bảng URL của cụm</summary><table><thead><tr><th>URL</th><th>Vai trò</th><th>Số chữ</th><th>Liên kết với trụ</th><th>Link vào*</th><th>Link ra cụm khác</th></tr></thead><tbody><tr><td><a href="https://vibimglobal.com/" target="_blank" rel="noopener"><code>/</code></a></td><td>Trụ</td><td class="num">7.321</td><td>—</td><td class="num">124</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Dự án (case study), Phần mềm Revit &amp; BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm</td></tr><tr><td><a href="https://vibimglobal.com/about-us/" target="_blank" rel="noopener"><code>/about-us</code></a></td><td>Con</td><td class="num">4.409</td><td>Chỉ trụ → con</td><td class="num">1</td><td class="small">Dịch vụ Scan to BIM, Dự án (case study)</td></tr><tr><td><a href="https://vibimglobal.com/our-team/" target="_blank" rel="noopener"><code>/our-team</code></a></td><td>Con</td><td class="num">1.830</td><td>Chỉ con → trụ</td><td class="num">1</td><td class="small">Dịch vụ Scan to BIM</td></tr><tr><td><a href="https://vibimglobal.com/ceo-pham-thanh/" target="_blank" rel="noopener"><code>/ceo-pham-thanh</code></a></td><td>Con</td><td class="num">2.038</td><td>Hai chiều</td><td class="num">15</td><td class="small">Dịch vụ Scan to BIM</td></tr><tr><td><a href="https://vibimglobal.com/testimonials/" target="_blank" rel="noopener"><code>/testimonials</code></a></td><td>Con</td><td class="num">2.344</td><td>Không link</td><td class="num">1</td><td class="small">—</td></tr><tr><td><a href="https://vibimglobal.com/faq/" target="_blank" rel="noopener"><code>/faq</code></a></td><td>Con</td><td class="num">1.132</td><td>Chỉ con → trụ</td><td class="num bad">0</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM</td></tr><tr><td><a href="https://vibimglobal.com/contact-us/" target="_blank" rel="noopener"><code>/contact-us</code></a></td><td>Con</td><td class="num">518</td><td>Không link</td><td class="num">30</td><td class="small">—</td></tr></tbody></table></details>
+  <details><summary>Bảng URL của cụm</summary><table><thead><tr><th>URL</th><th>Vai trò</th><th>Số chữ</th><th>Liên kết với trụ</th><th>Link vào*</th><th>Key trong plan</th><th>Link ra cụm khác</th></tr></thead><tbody><tr><td><a href="https://vibimglobal.com/" target="_blank" rel="noopener"><code>/</code></a></td><td>Trụ</td><td class="num">7.321</td><td>—</td><td class="num">124</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Dự án (case study), Phần mềm Revit &amp; BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm</td></tr><tr><td><a href="https://vibimglobal.com/about-us/" target="_blank" rel="noopener"><code>/about-us</code></a></td><td>Con</td><td class="num">4.409</td><td>Chỉ trụ → con</td><td class="num">1</td><td class="num seo"></td><td class="small">Dịch vụ Scan to BIM, Dự án (case study)</td></tr><tr><td><a href="https://vibimglobal.com/our-team/" target="_blank" rel="noopener"><code>/our-team</code></a></td><td>Con</td><td class="num">1.830</td><td>Chỉ con → trụ</td><td class="num">1</td><td class="num seo"></td><td class="small">Dịch vụ Scan to BIM</td></tr><tr><td><a href="https://vibimglobal.com/ceo-pham-thanh/" target="_blank" rel="noopener"><code>/ceo-pham-thanh</code></a></td><td>Con</td><td class="num">2.038</td><td>Hai chiều</td><td class="num">15</td><td class="num seo"></td><td class="small">Dịch vụ Scan to BIM</td></tr><tr><td><a href="https://vibimglobal.com/testimonials/" target="_blank" rel="noopener"><code>/testimonials</code></a></td><td>Con</td><td class="num">2.344</td><td>Không link</td><td class="num">1</td><td class="num seo"></td><td class="small">—</td></tr><tr><td><a href="https://vibimglobal.com/faq/" target="_blank" rel="noopener"><code>/faq</code></a></td><td>Con</td><td class="num">1.132</td><td>Chỉ con → trụ</td><td class="num bad">0</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM</td></tr><tr><td><a href="https://vibimglobal.com/contact-us/" target="_blank" rel="noopener"><code>/contact-us</code></a></td><td>Con</td><td class="num">518</td><td>Không link</td><td class="num">30</td><td class="num seo"></td><td class="small">—</td></tr></tbody></table></details>
 </div></section>
 <section id="c-svc"><div class="wrap">
   <p class="sec-tag">CỤM 02 · TIỀN</p>
   <h2 class="sec">Dịch vụ Scan to BIM</h2>
   <p class="sec-sub">Intent: <b>scan to bim services / point cloud to bim — trang dịch vụ</b></p>
-  <div class="meta-row"><span class="chip"><b>12</b> URL</span><span class="chip"><b>83.846</b> chữ</span><span class="chip"><b>11/11</b> con nối hai chiều với trụ</span></div>
+  <div class="meta-row"><span class="chip"><b>12</b> URL</span><span class="chip"><b>83.846</b> chữ</span><span class="chip"><b>11/11</b> con nối hai chiều với trụ</span><span class="chip chip-seo"><b>7</b> trang đang SEO · 53 key</span></div>
   <div class="diagram"><svg viewBox="0 0 1100 428" role="img" aria-label="Sơ đồ cụm Dịch vụ Scan to BIM">
-<line class="e-peer" x1="550" y1="55" x2="636" y2="80"/>
 <line class="e-peer" x1="550" y1="55" x2="405" y2="148"/>
-<line class="e-peer" x1="550" y1="55" x2="430" y2="318"/>
+<line class="e-peer" x1="550" y1="55" x2="505" y2="367"/>
+<line class="e-peer" x1="550" y1="55" x2="636" y2="80"/>
+<line class="e-peer" x1="550" y1="55" x2="595" y2="367"/>
+<line class="e-peer" x1="550" y1="55" x2="464" y2="80"/>
+<line class="e-peer" x1="550" y1="55" x2="695" y2="148"/>
 <line class="e-peer" x1="550" y1="55" x2="670" y2="318"/>
 <line class="e-peer" x1="550" y1="55" x2="393" y2="237"/>
-<line class="e-peer" x1="550" y1="55" x2="464" y2="80"/>
-<line class="e-peer" x1="550" y1="55" x2="595" y2="367"/>
-<line class="e-peer" x1="550" y1="55" x2="695" y2="148"/>
 <line class="e-peer" x1="550" y1="55" x2="707" y2="237"/>
-<line class="e-peer" x1="550" y1="55" x2="505" y2="367"/>
+<line class="e-peer" x1="550" y1="55" x2="430" y2="318"/>
 <line class="e-peer" x1="636" y1="80" x2="405" y2="148"/>
-<line class="e-peer" x1="636" y1="80" x2="430" y2="318"/>
-<line class="e-peer" x1="636" y1="80" x2="670" y2="318"/>
-<line class="e-peer" x1="636" y1="80" x2="464" y2="80"/>
-<line class="e-peer" x1="636" y1="80" x2="595" y2="367"/>
-<line class="e-peer" x1="636" y1="80" x2="695" y2="148"/>
 <line class="e-peer" x1="636" y1="80" x2="550" y2="55"/>
-<line class="e-peer" x1="636" y1="80" x2="707" y2="237"/>
 <line class="e-peer" x1="636" y1="80" x2="505" y2="367"/>
-<line class="e-peer" x1="695" y1="148" x2="636" y2="80"/>
+<line class="e-peer" x1="636" y1="80" x2="595" y2="367"/>
+<line class="e-peer" x1="636" y1="80" x2="464" y2="80"/>
+<line class="e-peer" x1="636" y1="80" x2="695" y2="148"/>
+<line class="e-peer" x1="636" y1="80" x2="670" y2="318"/>
+<line class="e-peer" x1="636" y1="80" x2="707" y2="237"/>
+<line class="e-peer" x1="636" y1="80" x2="430" y2="318"/>
 <line class="e-peer" x1="695" y1="148" x2="405" y2="148"/>
-<line class="e-peer" x1="695" y1="148" x2="430" y2="318"/>
+<line class="e-peer" x1="695" y1="148" x2="550" y2="55"/>
+<line class="e-peer" x1="695" y1="148" x2="505" y2="367"/>
+<line class="e-peer" x1="695" y1="148" x2="636" y2="80"/>
+<line class="e-peer" x1="695" y1="148" x2="595" y2="367"/>
+<line class="e-peer" x1="695" y1="148" x2="464" y2="80"/>
 <line class="e-peer" x1="695" y1="148" x2="670" y2="318"/>
 <line class="e-peer" x1="695" y1="148" x2="393" y2="237"/>
-<line class="e-peer" x1="695" y1="148" x2="464" y2="80"/>
-<line class="e-peer" x1="695" y1="148" x2="595" y2="367"/>
-<line class="e-peer" x1="695" y1="148" x2="550" y2="55"/>
 <line class="e-peer" x1="695" y1="148" x2="707" y2="237"/>
-<line class="e-peer" x1="695" y1="148" x2="505" y2="367"/>
-<line class="e-peer" x1="707" y1="237" x2="636" y2="80"/>
+<line class="e-peer" x1="695" y1="148" x2="430" y2="318"/>
 <line class="e-peer" x1="707" y1="237" x2="405" y2="148"/>
-<line class="e-peer" x1="707" y1="237" x2="430" y2="318"/>
-<line class="e-peer" x1="707" y1="237" x2="670" y2="318"/>
-<line class="e-peer" x1="707" y1="237" x2="464" y2="80"/>
-<line class="e-peer" x1="707" y1="237" x2="595" y2="367"/>
-<line class="e-peer" x1="707" y1="237" x2="695" y2="148"/>
 <line class="e-peer" x1="707" y1="237" x2="550" y2="55"/>
 <line class="e-peer" x1="707" y1="237" x2="505" y2="367"/>
-<line class="e-peer" x1="670" y1="318" x2="636" y2="80"/>
+<line class="e-peer" x1="707" y1="237" x2="636" y2="80"/>
+<line class="e-peer" x1="707" y1="237" x2="595" y2="367"/>
+<line class="e-peer" x1="707" y1="237" x2="464" y2="80"/>
+<line class="e-peer" x1="707" y1="237" x2="695" y2="148"/>
+<line class="e-peer" x1="707" y1="237" x2="670" y2="318"/>
+<line class="e-peer" x1="707" y1="237" x2="430" y2="318"/>
 <line class="e-peer" x1="670" y1="318" x2="405" y2="148"/>
-<line class="e-peer" x1="670" y1="318" x2="430" y2="318"/>
-<line class="e-peer" x1="670" y1="318" x2="464" y2="80"/>
-<line class="e-peer" x1="670" y1="318" x2="595" y2="367"/>
-<line class="e-peer" x1="670" y1="318" x2="695" y2="148"/>
 <line class="e-peer" x1="670" y1="318" x2="550" y2="55"/>
-<line class="e-peer" x1="670" y1="318" x2="707" y2="237"/>
 <line class="e-peer" x1="670" y1="318" x2="505" y2="367"/>
-<line class="e-peer" x1="595" y1="367" x2="636" y2="80"/>
+<line class="e-peer" x1="670" y1="318" x2="636" y2="80"/>
+<line class="e-peer" x1="670" y1="318" x2="595" y2="367"/>
+<line class="e-peer" x1="670" y1="318" x2="464" y2="80"/>
+<line class="e-peer" x1="670" y1="318" x2="695" y2="148"/>
+<line class="e-peer" x1="670" y1="318" x2="707" y2="237"/>
+<line class="e-peer" x1="670" y1="318" x2="430" y2="318"/>
 <line class="e-peer" x1="595" y1="367" x2="405" y2="148"/>
-<line class="e-peer" x1="595" y1="367" x2="430" y2="318"/>
-<line class="e-peer" x1="595" y1="367" x2="670" y2="318"/>
+<line class="e-peer" x1="595" y1="367" x2="550" y2="55"/>
+<line class="e-peer" x1="595" y1="367" x2="505" y2="367"/>
+<line class="e-peer" x1="595" y1="367" x2="636" y2="80"/>
 <line class="e-peer" x1="595" y1="367" x2="464" y2="80"/>
 <line class="e-peer" x1="595" y1="367" x2="695" y2="148"/>
-<line class="e-peer" x1="595" y1="367" x2="550" y2="55"/>
+<line class="e-peer" x1="595" y1="367" x2="670" y2="318"/>
 <line class="e-peer" x1="595" y1="367" x2="707" y2="237"/>
-<line class="e-peer" x1="595" y1="367" x2="505" y2="367"/>
-<line class="e-peer" x1="505" y1="367" x2="636" y2="80"/>
+<line class="e-peer" x1="595" y1="367" x2="430" y2="318"/>
 <line class="e-peer" x1="505" y1="367" x2="405" y2="148"/>
-<line class="e-peer" x1="505" y1="367" x2="430" y2="318"/>
-<line class="e-peer" x1="505" y1="367" x2="670" y2="318"/>
-<line class="e-peer" x1="505" y1="367" x2="464" y2="80"/>
-<line class="e-peer" x1="505" y1="367" x2="595" y2="367"/>
-<line class="e-peer" x1="505" y1="367" x2="695" y2="148"/>
 <line class="e-peer" x1="505" y1="367" x2="550" y2="55"/>
+<line class="e-peer" x1="505" y1="367" x2="636" y2="80"/>
+<line class="e-peer" x1="505" y1="367" x2="595" y2="367"/>
+<line class="e-peer" x1="505" y1="367" x2="464" y2="80"/>
+<line class="e-peer" x1="505" y1="367" x2="695" y2="148"/>
+<line class="e-peer" x1="505" y1="367" x2="670" y2="318"/>
 <line class="e-peer" x1="505" y1="367" x2="707" y2="237"/>
-<line class="e-peer" x1="430" y1="318" x2="636" y2="80"/>
+<line class="e-peer" x1="505" y1="367" x2="430" y2="318"/>
 <line class="e-peer" x1="430" y1="318" x2="405" y2="148"/>
-<line class="e-peer" x1="430" y1="318" x2="670" y2="318"/>
-<line class="e-peer" x1="430" y1="318" x2="464" y2="80"/>
-<line class="e-peer" x1="430" y1="318" x2="595" y2="367"/>
-<line class="e-peer" x1="430" y1="318" x2="695" y2="148"/>
 <line class="e-peer" x1="430" y1="318" x2="550" y2="55"/>
-<line class="e-peer" x1="430" y1="318" x2="707" y2="237"/>
 <line class="e-peer" x1="430" y1="318" x2="505" y2="367"/>
-<line class="e-peer" x1="393" y1="237" x2="636" y2="80"/>
+<line class="e-peer" x1="430" y1="318" x2="636" y2="80"/>
+<line class="e-peer" x1="430" y1="318" x2="595" y2="367"/>
+<line class="e-peer" x1="430" y1="318" x2="464" y2="80"/>
+<line class="e-peer" x1="430" y1="318" x2="695" y2="148"/>
+<line class="e-peer" x1="430" y1="318" x2="670" y2="318"/>
+<line class="e-peer" x1="430" y1="318" x2="707" y2="237"/>
 <line class="e-peer" x1="393" y1="237" x2="405" y2="148"/>
-<line class="e-peer" x1="393" y1="237" x2="430" y2="318"/>
-<line class="e-peer" x1="393" y1="237" x2="670" y2="318"/>
-<line class="e-peer" x1="393" y1="237" x2="464" y2="80"/>
-<line class="e-peer" x1="393" y1="237" x2="595" y2="367"/>
-<line class="e-peer" x1="393" y1="237" x2="695" y2="148"/>
 <line class="e-peer" x1="393" y1="237" x2="550" y2="55"/>
-<line class="e-peer" x1="393" y1="237" x2="707" y2="237"/>
 <line class="e-peer" x1="393" y1="237" x2="505" y2="367"/>
-<line class="e-peer" x1="405" y1="148" x2="636" y2="80"/>
-<line class="e-peer" x1="405" y1="148" x2="430" y2="318"/>
-<line class="e-peer" x1="405" y1="148" x2="670" y2="318"/>
-<line class="e-peer" x1="405" y1="148" x2="464" y2="80"/>
-<line class="e-peer" x1="405" y1="148" x2="595" y2="367"/>
-<line class="e-peer" x1="405" y1="148" x2="695" y2="148"/>
+<line class="e-peer" x1="393" y1="237" x2="636" y2="80"/>
+<line class="e-peer" x1="393" y1="237" x2="595" y2="367"/>
+<line class="e-peer" x1="393" y1="237" x2="464" y2="80"/>
+<line class="e-peer" x1="393" y1="237" x2="695" y2="148"/>
+<line class="e-peer" x1="393" y1="237" x2="670" y2="318"/>
+<line class="e-peer" x1="393" y1="237" x2="707" y2="237"/>
+<line class="e-peer" x1="393" y1="237" x2="430" y2="318"/>
 <line class="e-peer" x1="405" y1="148" x2="550" y2="55"/>
-<line class="e-peer" x1="405" y1="148" x2="707" y2="237"/>
 <line class="e-peer" x1="405" y1="148" x2="505" y2="367"/>
-<line class="e-peer" x1="464" y1="80" x2="636" y2="80"/>
+<line class="e-peer" x1="405" y1="148" x2="636" y2="80"/>
+<line class="e-peer" x1="405" y1="148" x2="595" y2="367"/>
+<line class="e-peer" x1="405" y1="148" x2="464" y2="80"/>
+<line class="e-peer" x1="405" y1="148" x2="695" y2="148"/>
+<line class="e-peer" x1="405" y1="148" x2="670" y2="318"/>
+<line class="e-peer" x1="405" y1="148" x2="707" y2="237"/>
+<line class="e-peer" x1="405" y1="148" x2="430" y2="318"/>
 <line class="e-peer" x1="464" y1="80" x2="405" y2="148"/>
-<line class="e-peer" x1="464" y1="80" x2="430" y2="318"/>
-<line class="e-peer" x1="464" y1="80" x2="670" y2="318"/>
+<line class="e-peer" x1="464" y1="80" x2="550" y2="55"/>
+<line class="e-peer" x1="464" y1="80" x2="505" y2="367"/>
+<line class="e-peer" x1="464" y1="80" x2="636" y2="80"/>
 <line class="e-peer" x1="464" y1="80" x2="595" y2="367"/>
 <line class="e-peer" x1="464" y1="80" x2="695" y2="148"/>
-<line class="e-peer" x1="464" y1="80" x2="550" y2="55"/>
+<line class="e-peer" x1="464" y1="80" x2="670" y2="318"/>
 <line class="e-peer" x1="464" y1="80" x2="707" y2="237"/>
-<line class="e-peer" x1="464" y1="80" x2="505" y2="367"/>
+<line class="e-peer" x1="464" y1="80" x2="430" y2="318"/>
 <line class="e-both" x1="550" y1="214" x2="550" y2="55"/>
 <line class="e-both" x1="550" y1="214" x2="636" y2="80"/>
 <line class="e-both" x1="550" y1="214" x2="695" y2="148"/>
@@ -340,10 +345,12 @@ Contact Us
 <line class="e-both" x1="550" y1="214" x2="464" y2="80"/>
 <g class="node"><title>/architectural-scan-to-bim-services
 Architectural Scan to BIM Services
-6.817 chữ · 42 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="550" cy="55" r="7"/><text class="lbl" x="550" y="41" text-anchor="middle">architectural-scan-to-bim-services</text></g>
+6.817 chữ · 42 trang link vào (ngữ cảnh)
+ĐANG SEO theo plan: 3 key — architectural scan to bim services, architectural scan to bim service, architectural point cloud to bim process</title><circle class="seo-ring" cx="550" cy="55" r="12"/><circle class="n-money" cx="550" cy="55" r="7"/><text class="lbl" x="550" y="41" text-anchor="middle">architectural-scan-to-bim-services</text></g>
 <g class="node"><title>/structural-bim-modeling
 Structural BIM Modeling from Point Cloud Services
-6.823 chữ · 42 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="636" cy="80" r="7"/><text class="lbl" x="650" y="84" text-anchor="start">structural-bim-modeling</text></g>
+6.823 chữ · 42 trang link vào (ngữ cảnh)
+ĐANG SEO theo plan: 1 key — bim structural modeling services</title><circle class="seo-ring" cx="636" cy="80" r="12"/><circle class="n-money" cx="636" cy="80" r="7"/><text class="lbl" x="650" y="84" text-anchor="start">structural-bim-modeling</text></g>
 <g class="node"><title>/mep-bim-modeling
 MEP BIM Modeling from Point Cloud Services
 6.633 chữ · 37 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="695" cy="148" r="7"/><text class="lbl" x="709" y="152" text-anchor="start">mep-bim-modeling</text></g>
@@ -352,13 +359,15 @@ Topography BIM Modeling from Point Cloud Services
 6.378 chữ · 26 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="707" cy="237" r="7"/><text class="lbl" x="721" y="241" text-anchor="start">topography-bim-modeling</text></g>
 <g class="node"><title>/as-built-bim-modeling
 As-Built BIM Modeling Services
-6.445 chữ · 49 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="670" cy="318" r="7"/><text class="lbl" x="684" y="322" text-anchor="start">as-built-bim-modeling</text></g>
+6.445 chữ · 49 trang link vào (ngữ cảnh)
+ĐANG SEO theo plan: 2 key — as built bim modeling services, bim as built model</title><circle class="seo-ring" cx="670" cy="318" r="12"/><circle class="n-money" cx="670" cy="318" r="7"/><text class="lbl" x="684" y="322" text-anchor="start">as-built-bim-modeling</text></g>
 <g class="node"><title>/as-built-drawing
 As-Built Drawing Services
 6.298 chữ · 18 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="595" cy="367" r="7"/><text class="lbl" x="609" y="371" text-anchor="start">as-built-drawing</text></g>
 <g class="node"><title>/revit-family-creation
 Revit Family Creation Services
-6.334 chữ · 29 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="505" cy="367" r="7"/><text class="lbl" x="491" y="371" text-anchor="end">revit-family-creation</text></g>
+6.334 chữ · 29 trang link vào (ngữ cảnh)
+ĐANG SEO theo plan: 1 key — outsource revit family creation</title><circle class="seo-ring" cx="505" cy="367" r="12"/><circle class="n-money" cx="505" cy="367" r="7"/><text class="lbl" x="491" y="371" text-anchor="end">revit-family-creation</text></g>
 <g class="node"><title>/bim-for-facility-management
 Scan to BIM for Facility Management Services
 6.505 chữ · 34 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="430" cy="318" r="7"/><text class="lbl" x="416" y="322" text-anchor="end">bim-for-facility-management</text></g>
@@ -367,16 +376,20 @@ BIM Collaboration Using ACC Services
 5.930 chữ · 6 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="393" cy="237" r="7"/><text class="lbl" x="379" y="241" text-anchor="end">bim-collaboration-using-acc</text></g>
 <g class="node"><title>/scan-to-bim-services-in-texas
 Scan to BIM Services in Texas
-7.310 chữ · 12 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="405" cy="148" r="7"/><text class="lbl" x="391" y="152" text-anchor="end">scan-to-bim-services-in-texas</text></g>
+7.310 chữ · 12 trang link vào (ngữ cảnh)
+ĐANG SEO theo plan: 1 key — 3d laser scan to bim houston
+(sheet ghi slug cũ: /scan-to-bim-service-texas)</title><circle class="seo-ring" cx="405" cy="148" r="12"/><circle class="n-money" cx="405" cy="148" r="7"/><text class="lbl" x="391" y="152" text-anchor="end">scan-to-bim-services-in-texas</text></g>
 <g class="node"><title>/scan-to-bim-service-washington-dc
 Scan to BIM Services in Washington, DC for Federal, Historic, and Commercial Projects
-7.299 chữ · 12 trang link vào (ngữ cảnh)</title><circle class="n-money" cx="464" cy="80" r="7"/><text class="lbl" x="450" y="84" text-anchor="end">scan-to-bim-service-washington-dc</text></g>
+7.299 chữ · 12 trang link vào (ngữ cảnh)
+ĐANG SEO theo plan: 5 key — scan to bim services washington dc, scan to bim washington dc, scan to bim service washington dc, revit bim modeling service provider washington dc…</title><circle class="seo-ring" cx="464" cy="80" r="12"/><circle class="n-money" cx="464" cy="80" r="7"/><text class="lbl" x="450" y="84" text-anchor="end">scan-to-bim-service-washington-dc</text></g>
 <g class="node"><title>/point-cloud-to-bim-services
 Scan to BIM Services: Point Cloud to BIM and Revit Conversion
-11.074 chữ · 111 trang link vào (ngữ cảnh)</title><rect class="pillar" x="432" y="192" width="235" height="44" rx="8"/><text class="pl-k" x="550" y="209" text-anchor="middle">TRỤ</text><text class="pl-t" x="550" y="226" text-anchor="middle">/point-cloud-to-bim-services</text></g>
+11.074 chữ · 111 trang link vào (ngữ cảnh)
+ĐANG SEO theo plan: 40 key — scan to bim services, point cloud modeling services, scan to bim services in usa, commercial point cloud modeling services…</title><rect class="seo-ring" x="427" y="187" width="245" height="54" rx="11"/><rect class="pillar" x="432" y="192" width="235" height="44" rx="8"/><text class="pl-k" x="550" y="209" text-anchor="middle">TRỤ</text><text class="pl-t" x="550" y="226" text-anchor="middle">/point-cloud-to-bim-services</text></g>
 </svg></div>
   <ul class="notes"><li>Đây là cụm chặt nhất site: cả 11/11 trang con link hai chiều với trụ <code>/point-cloud-to-bim-services</code>.</li><li>Blog dồn link về đây rất mạnh: <b>59/74 bài</b> link tới trụ, nhưng chỉ <b>17 bài</b> link tới trang dịch vụ con. Số bài blog link tới từng trang con: as-built-bim-modeling 6, architectural-scan-to-bim-services 3, structural-bim-modeling 3, as-built-drawing 3, mep-bim-modeling 2, topography-bim-modeling 2, revit-family-creation 1, bim-for-facility-management 1, bim-collaboration-using-acc 1, scan-to-bim-services-in-texas 0, scan-to-bim-service-washington-dc 0. Hai trang Texas và Washington DC không được bài blog nào link tới.</li><li>Anchor blog trỏ về trụ phân tán thành <b>23 biến thể</b>. Nhiều nhất là “point cloud to BIM services” (×16) và “Scan to BIM services” (×12). Ngoài ra còn các biến thể như “Scan to BIM companies in USA”, “commercial point cloud modeling services”, “Point Cloud to 3D Model services”…</li><li>3 trang dịch vụ không link sang bài blog nào: <code>as-built-bim-modeling</code>, <code>bim-for-facility-management</code>, <code>bim-collaboration-using-acc</code>. Riêng <code>/bim-for-facility-management</code> được bài <code>using-bim-for-facility-management</code> link tới, nhưng không link ngược lại bài này.</li><li>Mỗi trang dịch vụ dài 5.900–7.300 chữ (trụ 11.074 chữ), dài hơn hầu hết bài blog. Số chữ đã gồm toàn bộ khối UX Builder (slider, tab, FAQ).</li></ul>
-  <details><summary>Bảng URL của cụm</summary><table><thead><tr><th>URL</th><th>Vai trò</th><th>Số chữ</th><th>Liên kết với trụ</th><th>Link vào*</th><th>Link ra cụm khác</th></tr></thead><tbody><tr><td><a href="https://vibimglobal.com/point-cloud-to-bim-services/" target="_blank" rel="noopener"><code>/point-cloud-to-bim-services</code></a></td><td>Trụ</td><td class="num">11.074</td><td>—</td><td class="num">111</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dự án (case study), Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/architectural-scan-to-bim-services/" target="_blank" rel="noopener"><code>/architectural-scan-to-bim-services</code></a></td><td>Con</td><td class="num">6.817</td><td>Hai chiều</td><td class="num">42</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, BIM theo bộ môn &amp; ứng dụng, Dự án (case study), Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/structural-bim-modeling/" target="_blank" rel="noopener"><code>/structural-bim-modeling</code></a></td><td>Con</td><td class="num">6.823</td><td>Hai chiều</td><td class="num">42</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, BIM theo bộ môn &amp; ứng dụng, Chuẩn, quy trình &amp; phối hợp BIM, Dự án (case study), Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/mep-bim-modeling/" target="_blank" rel="noopener"><code>/mep-bim-modeling</code></a></td><td>Con</td><td class="num">6.633</td><td>Hai chiều</td><td class="num">37</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, BIM theo bộ môn &amp; ứng dụng, Chuẩn, quy trình &amp; phối hợp BIM, Dự án (case study), Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/topography-bim-modeling/" target="_blank" rel="noopener"><code>/topography-bim-modeling</code></a></td><td>Con</td><td class="num">6.378</td><td>Hai chiều</td><td class="num">26</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dự án (case study), Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/as-built-bim-modeling/" target="_blank" rel="noopener"><code>/as-built-bim-modeling</code></a></td><td>Con</td><td class="num">6.445</td><td>Hai chiều</td><td class="num">49</td><td class="small">Dự án (case study), Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/as-built-drawing/" target="_blank" rel="noopener"><code>/as-built-drawing</code></a></td><td>Con</td><td class="num">6.298</td><td>Hai chiều</td><td class="num">18</td><td class="small">Bản vẽ as-built &amp; bản vẽ xây dựng, Dự án (case study), Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/revit-family-creation/" target="_blank" rel="noopener"><code>/revit-family-creation</code></a></td><td>Con</td><td class="num">6.334</td><td>Hai chiều</td><td class="num">29</td><td class="small">Dự án (case study), Phần mềm Revit &amp; BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/bim-for-facility-management/" target="_blank" rel="noopener"><code>/bim-for-facility-management</code></a></td><td>Con</td><td class="num">6.505</td><td>Hai chiều</td><td class="num">34</td><td class="small">Dự án (case study), Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/bim-collaboration-using-acc/" target="_blank" rel="noopener"><code>/bim-collaboration-using-acc</code></a></td><td>Con</td><td class="num">5.930</td><td>Hai chiều</td><td class="num">6</td><td class="small">Dự án (case study), Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/scan-to-bim-services-in-texas/" target="_blank" rel="noopener"><code>/scan-to-bim-services-in-texas</code></a></td><td>Con</td><td class="num">7.310</td><td>Hai chiều</td><td class="num">12</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dự án (case study), Phần mềm Revit &amp; BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/scan-to-bim-service-washington-dc/" target="_blank" rel="noopener"><code>/scan-to-bim-service-washington-dc</code></a></td><td>Con</td><td class="num">7.299</td><td>Hai chiều</td><td class="num">12</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dự án (case study), Phần mềm Revit &amp; BIM, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr></tbody></table></details>
+  <details><summary>Bảng URL của cụm</summary><table><thead><tr><th>URL</th><th>Vai trò</th><th>Số chữ</th><th>Liên kết với trụ</th><th>Link vào*</th><th>Key trong plan</th><th>Link ra cụm khác</th></tr></thead><tbody><tr><td><a href="https://vibimglobal.com/point-cloud-to-bim-services/" target="_blank" rel="noopener"><code>/point-cloud-to-bim-services</code></a></td><td>Trụ</td><td class="num">11.074</td><td>—</td><td class="num">111</td><td class="num seo">40</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dự án (case study), Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/architectural-scan-to-bim-services/" target="_blank" rel="noopener"><code>/architectural-scan-to-bim-services</code></a></td><td>Con</td><td class="num">6.817</td><td>Hai chiều</td><td class="num">42</td><td class="num seo">3</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, BIM theo bộ môn &amp; ứng dụng, Dự án (case study), Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/structural-bim-modeling/" target="_blank" rel="noopener"><code>/structural-bim-modeling</code></a></td><td>Con</td><td class="num">6.823</td><td>Hai chiều</td><td class="num">42</td><td class="num seo">1</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, BIM theo bộ môn &amp; ứng dụng, Chuẩn, quy trình &amp; phối hợp BIM, Dự án (case study), Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/mep-bim-modeling/" target="_blank" rel="noopener"><code>/mep-bim-modeling</code></a></td><td>Con</td><td class="num">6.633</td><td>Hai chiều</td><td class="num">37</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, BIM theo bộ môn &amp; ứng dụng, Chuẩn, quy trình &amp; phối hợp BIM, Dự án (case study), Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/topography-bim-modeling/" target="_blank" rel="noopener"><code>/topography-bim-modeling</code></a></td><td>Con</td><td class="num">6.378</td><td>Hai chiều</td><td class="num">26</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dự án (case study), Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/as-built-bim-modeling/" target="_blank" rel="noopener"><code>/as-built-bim-modeling</code></a></td><td>Con</td><td class="num">6.445</td><td>Hai chiều</td><td class="num">49</td><td class="num seo">2</td><td class="small">Dự án (case study), Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/as-built-drawing/" target="_blank" rel="noopener"><code>/as-built-drawing</code></a></td><td>Con</td><td class="num">6.298</td><td>Hai chiều</td><td class="num">18</td><td class="num seo"></td><td class="small">Bản vẽ as-built &amp; bản vẽ xây dựng, Dự án (case study), Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/revit-family-creation/" target="_blank" rel="noopener"><code>/revit-family-creation</code></a></td><td>Con</td><td class="num">6.334</td><td>Hai chiều</td><td class="num">29</td><td class="num seo">1</td><td class="small">Dự án (case study), Phần mềm Revit &amp; BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/bim-for-facility-management/" target="_blank" rel="noopener"><code>/bim-for-facility-management</code></a></td><td>Con</td><td class="num">6.505</td><td>Hai chiều</td><td class="num">34</td><td class="num seo"></td><td class="small">Dự án (case study), Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/bim-collaboration-using-acc/" target="_blank" rel="noopener"><code>/bim-collaboration-using-acc</code></a></td><td>Con</td><td class="num">5.930</td><td>Hai chiều</td><td class="num">6</td><td class="num seo"></td><td class="small">Dự án (case study), Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/scan-to-bim-services-in-texas/" target="_blank" rel="noopener"><code>/scan-to-bim-services-in-texas</code></a></td><td>Con</td><td class="num">7.310</td><td>Hai chiều</td><td class="num">12</td><td class="num seo">1</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dự án (case study), Phần mềm Revit &amp; BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/scan-to-bim-service-washington-dc/" target="_blank" rel="noopener"><code>/scan-to-bim-service-washington-dc</code></a></td><td>Con</td><td class="num">7.299</td><td>Hai chiều</td><td class="num">12</td><td class="num seo">5</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dự án (case study), Phần mềm Revit &amp; BIM, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr></tbody></table></details>
 </div></section>
 <section id="c-proj"><div class="wrap">
   <p class="sec-tag">CỤM 03 · TIỀN</p>
@@ -387,141 +400,141 @@ Scan to BIM Services: Point Cloud to BIM and Revit Conversion
 <line class="e-peer" x1="550" y1="55" x2="316" y2="460"/>
 <line class="e-peer" x1="550" y1="55" x2="391" y2="107"/>
 <line class="e-peer" x1="550" y1="55" x2="391" y2="543"/>
-<line class="e-peer" x1="550" y1="55" x2="494" y2="61"/>
-<line class="e-peer" x1="550" y1="55" x2="293" y2="408"/>
 <line class="e-peer" x1="550" y1="55" x2="494" y2="589"/>
 <line class="e-peer" x1="550" y1="55" x2="660" y2="572"/>
-<line class="e-peer" x1="606" y1="61" x2="819" y2="353"/>
-<line class="e-peer" x1="606" y1="61" x2="751" y2="506"/>
-<line class="e-peer" x1="606" y1="61" x2="391" y2="543"/>
-<line class="e-peer" x1="606" y1="61" x2="293" y2="408"/>
-<line class="e-peer" x1="606" y1="61" x2="494" y2="589"/>
+<line class="e-peer" x1="550" y1="55" x2="293" y2="408"/>
+<line class="e-peer" x1="550" y1="55" x2="494" y2="61"/>
 <line class="e-peer" x1="606" y1="61" x2="709" y2="543"/>
+<line class="e-peer" x1="606" y1="61" x2="819" y2="353"/>
+<line class="e-peer" x1="606" y1="61" x2="391" y2="543"/>
+<line class="e-peer" x1="606" y1="61" x2="751" y2="506"/>
+<line class="e-peer" x1="606" y1="61" x2="494" y2="589"/>
 <line class="e-peer" x1="606" y1="61" x2="660" y2="572"/>
+<line class="e-peer" x1="606" y1="61" x2="293" y2="408"/>
 <line class="e-peer" x1="660" y1="78" x2="391" y2="107"/>
-<line class="e-peer" x1="660" y1="78" x2="281" y2="297"/>
 <line class="e-peer" x1="660" y1="78" x2="391" y2="543"/>
-<line class="e-peer" x1="660" y1="78" x2="293" y2="408"/>
+<line class="e-peer" x1="660" y1="78" x2="281" y2="297"/>
 <line class="e-peer" x1="660" y1="78" x2="606" y2="589"/>
 <line class="e-peer" x1="660" y1="78" x2="494" y2="589"/>
 <line class="e-peer" x1="660" y1="78" x2="660" y2="572"/>
+<line class="e-peer" x1="660" y1="78" x2="293" y2="408"/>
 <line class="e-peer" x1="709" y1="107" x2="819" y2="353"/>
 <line class="e-peer" x1="709" y1="107" x2="391" y2="107"/>
 <line class="e-peer" x1="709" y1="107" x2="391" y2="543"/>
-<line class="e-peer" x1="709" y1="107" x2="494" y2="61"/>
-<line class="e-peer" x1="709" y1="107" x2="293" y2="408"/>
 <line class="e-peer" x1="709" y1="107" x2="494" y2="589"/>
 <line class="e-peer" x1="709" y1="107" x2="660" y2="572"/>
+<line class="e-peer" x1="709" y1="107" x2="293" y2="408"/>
+<line class="e-peer" x1="709" y1="107" x2="494" y2="61"/>
+<line class="e-peer" x1="751" y1="144" x2="316" y2="190"/>
 <line class="e-peer" x1="751" y1="144" x2="316" y2="460"/>
 <line class="e-peer" x1="751" y1="144" x2="819" y2="353"/>
 <line class="e-peer" x1="751" y1="144" x2="391" y2="107"/>
 <line class="e-peer" x1="751" y1="144" x2="391" y2="543"/>
-<line class="e-peer" x1="751" y1="144" x2="316" y2="190"/>
 <line class="e-peer" x1="751" y1="144" x2="494" y2="589"/>
 <line class="e-peer" x1="751" y1="144" x2="784" y2="190"/>
-<line class="e-peer" x1="784" y1="190" x2="819" y2="353"/>
-<line class="e-peer" x1="784" y1="190" x2="751" y2="506"/>
-<line class="e-peer" x1="784" y1="190" x2="550" y2="595"/>
-<line class="e-peer" x1="784" y1="190" x2="349" y2="506"/>
-<line class="e-peer" x1="784" y1="190" x2="606" y2="589"/>
 <line class="e-peer" x1="784" y1="190" x2="709" y2="543"/>
+<line class="e-peer" x1="784" y1="190" x2="819" y2="353"/>
+<line class="e-peer" x1="784" y1="190" x2="550" y2="595"/>
+<line class="e-peer" x1="784" y1="190" x2="751" y2="506"/>
+<line class="e-peer" x1="784" y1="190" x2="606" y2="589"/>
+<line class="e-peer" x1="784" y1="190" x2="349" y2="506"/>
 <line class="e-peer" x1="784" y1="190" x2="660" y2="572"/>
-<line class="e-peer" x1="807" y1="242" x2="316" y2="460"/>
-<line class="e-peer" x1="807" y1="242" x2="751" y2="506"/>
 <line class="e-peer" x1="807" y1="242" x2="316" y2="190"/>
+<line class="e-peer" x1="807" y1="242" x2="316" y2="460"/>
 <line class="e-peer" x1="807" y1="242" x2="391" y2="543"/>
+<line class="e-peer" x1="807" y1="242" x2="751" y2="506"/>
 <line class="e-peer" x1="807" y1="242" x2="349" y2="506"/>
-<line class="e-peer" x1="807" y1="242" x2="293" y2="408"/>
 <line class="e-peer" x1="807" y1="242" x2="660" y2="572"/>
+<line class="e-peer" x1="807" y1="242" x2="293" y2="408"/>
 <line class="e-peer" x1="819" y1="297" x2="316" y2="460"/>
 <line class="e-peer" x1="819" y1="297" x2="819" y2="353"/>
-<line class="e-peer" x1="819" y1="297" x2="751" y2="506"/>
 <line class="e-peer" x1="819" y1="297" x2="391" y2="543"/>
+<line class="e-peer" x1="819" y1="297" x2="751" y2="506"/>
 <line class="e-peer" x1="819" y1="297" x2="349" y2="506"/>
-<line class="e-peer" x1="819" y1="297" x2="293" y2="408"/>
 <line class="e-peer" x1="819" y1="297" x2="660" y2="572"/>
+<line class="e-peer" x1="819" y1="297" x2="293" y2="408"/>
 <line class="e-peer" x1="819" y1="353" x2="709" y2="543"/>
-<line class="e-peer" x1="819" y1="353" x2="550" y2="595"/>
 <line class="e-peer" x1="819" y1="353" x2="660" y2="572"/>
+<line class="e-peer" x1="819" y1="353" x2="550" y2="595"/>
 <line class="e-peer" x1="807" y1="408" x2="819" y2="353"/>
 <line class="e-peer" x1="807" y1="408" x2="391" y2="107"/>
 <line class="e-peer" x1="807" y1="408" x2="391" y2="543"/>
-<line class="e-peer" x1="807" y1="408" x2="293" y2="408"/>
 <line class="e-peer" x1="807" y1="408" x2="606" y2="589"/>
 <line class="e-peer" x1="807" y1="408" x2="494" y2="589"/>
 <line class="e-peer" x1="807" y1="408" x2="660" y2="572"/>
-<line class="e-peer" x1="784" y1="460" x2="316" y2="460"/>
-<line class="e-peer" x1="784" y1="460" x2="751" y2="506"/>
-<line class="e-peer" x1="784" y1="460" x2="391" y2="543"/>
-<line class="e-peer" x1="784" y1="460" x2="293" y2="242"/>
+<line class="e-peer" x1="807" y1="408" x2="293" y2="408"/>
 <line class="e-peer" x1="784" y1="460" x2="316" y2="190"/>
+<line class="e-peer" x1="784" y1="460" x2="316" y2="460"/>
+<line class="e-peer" x1="784" y1="460" x2="391" y2="543"/>
+<line class="e-peer" x1="784" y1="460" x2="751" y2="506"/>
+<line class="e-peer" x1="784" y1="460" x2="293" y2="242"/>
 <line class="e-peer" x1="784" y1="460" x2="349" y2="506"/>
 <line class="e-peer" x1="784" y1="460" x2="494" y2="589"/>
-<line class="e-peer" x1="751" y1="506" x2="316" y2="460"/>
 <line class="e-peer" x1="751" y1="506" x2="316" y2="190"/>
-<line class="e-peer" x1="751" y1="506" x2="293" y2="242"/>
+<line class="e-peer" x1="751" y1="506" x2="316" y2="460"/>
 <line class="e-peer" x1="751" y1="506" x2="391" y2="543"/>
-<line class="e-peer" x1="751" y1="506" x2="349" y2="506"/>
 <line class="e-peer" x1="751" y1="506" x2="784" y2="460"/>
+<line class="e-peer" x1="751" y1="506" x2="293" y2="242"/>
+<line class="e-peer" x1="751" y1="506" x2="349" y2="506"/>
 <line class="e-peer" x1="751" y1="506" x2="494" y2="589"/>
-<line class="e-peer" x1="709" y1="543" x2="550" y2="595"/>
-<line class="e-peer" x1="709" y1="543" x2="819" y2="353"/>
 <line class="e-peer" x1="709" y1="543" x2="660" y2="572"/>
+<line class="e-peer" x1="709" y1="543" x2="819" y2="353"/>
+<line class="e-peer" x1="709" y1="543" x2="550" y2="595"/>
 <line class="e-peer" x1="660" y1="572" x2="709" y2="543"/>
-<line class="e-peer" x1="660" y1="572" x2="550" y2="595"/>
 <line class="e-peer" x1="660" y1="572" x2="819" y2="353"/>
+<line class="e-peer" x1="660" y1="572" x2="550" y2="595"/>
 <line class="e-peer" x1="606" y1="589" x2="440" y2="572"/>
 <line class="e-peer" x1="550" y1="595" x2="709" y2="543"/>
-<line class="e-peer" x1="550" y1="595" x2="819" y2="353"/>
 <line class="e-peer" x1="550" y1="595" x2="660" y2="572"/>
-<line class="e-peer" x1="494" y1="589" x2="316" y2="460"/>
-<line class="e-peer" x1="494" y1="589" x2="751" y2="506"/>
-<line class="e-peer" x1="494" y1="589" x2="391" y2="543"/>
-<line class="e-peer" x1="494" y1="589" x2="293" y2="242"/>
+<line class="e-peer" x1="550" y1="595" x2="819" y2="353"/>
 <line class="e-peer" x1="494" y1="589" x2="316" y2="190"/>
-<line class="e-peer" x1="494" y1="589" x2="349" y2="506"/>
+<line class="e-peer" x1="494" y1="589" x2="316" y2="460"/>
+<line class="e-peer" x1="494" y1="589" x2="391" y2="543"/>
 <line class="e-peer" x1="494" y1="589" x2="784" y2="460"/>
+<line class="e-peer" x1="494" y1="589" x2="751" y2="506"/>
+<line class="e-peer" x1="494" y1="589" x2="293" y2="242"/>
+<line class="e-peer" x1="494" y1="589" x2="349" y2="506"/>
 <line class="e-peer" x1="440" y1="572" x2="606" y2="589"/>
-<line class="e-peer" x1="391" y1="543" x2="316" y2="460"/>
-<line class="e-peer" x1="391" y1="543" x2="751" y2="506"/>
 <line class="e-peer" x1="391" y1="543" x2="316" y2="190"/>
+<line class="e-peer" x1="391" y1="543" x2="316" y2="460"/>
+<line class="e-peer" x1="391" y1="543" x2="784" y2="460"/>
+<line class="e-peer" x1="391" y1="543" x2="751" y2="506"/>
 <line class="e-peer" x1="391" y1="543" x2="293" y2="242"/>
 <line class="e-peer" x1="391" y1="543" x2="349" y2="506"/>
-<line class="e-peer" x1="391" y1="543" x2="784" y2="460"/>
 <line class="e-peer" x1="391" y1="543" x2="494" y2="589"/>
-<line class="e-peer" x1="349" y1="506" x2="316" y2="460"/>
-<line class="e-peer" x1="349" y1="506" x2="751" y2="506"/>
 <line class="e-peer" x1="349" y1="506" x2="316" y2="190"/>
-<line class="e-peer" x1="349" y1="506" x2="293" y2="242"/>
+<line class="e-peer" x1="349" y1="506" x2="316" y2="460"/>
 <line class="e-peer" x1="349" y1="506" x2="391" y2="543"/>
 <line class="e-peer" x1="349" y1="506" x2="784" y2="460"/>
+<line class="e-peer" x1="349" y1="506" x2="751" y2="506"/>
+<line class="e-peer" x1="349" y1="506" x2="293" y2="242"/>
 <line class="e-peer" x1="349" y1="506" x2="494" y2="589"/>
-<line class="e-peer" x1="316" y1="460" x2="751" y2="506"/>
 <line class="e-peer" x1="316" y1="460" x2="316" y2="190"/>
-<line class="e-peer" x1="316" y1="460" x2="293" y2="242"/>
-<line class="e-peer" x1="316" y1="460" x2="391" y2="543"/>
-<line class="e-peer" x1="316" y1="460" x2="349" y2="506"/>
 <line class="e-peer" x1="316" y1="460" x2="784" y2="460"/>
+<line class="e-peer" x1="316" y1="460" x2="391" y2="543"/>
+<line class="e-peer" x1="316" y1="460" x2="751" y2="506"/>
+<line class="e-peer" x1="316" y1="460" x2="293" y2="242"/>
+<line class="e-peer" x1="316" y1="460" x2="349" y2="506"/>
 <line class="e-peer" x1="316" y1="460" x2="494" y2="589"/>
-<line class="e-peer" x1="293" y1="408" x2="494" y2="61"/>
 <line class="e-peer" x1="293" y1="408" x2="281" y2="353"/>
-<line class="e-peer" x1="281" y1="353" x2="494" y2="61"/>
+<line class="e-peer" x1="293" y1="408" x2="494" y2="61"/>
 <line class="e-peer" x1="281" y1="353" x2="293" y2="408"/>
-<line class="e-peer" x1="281" y1="297" x2="784" y2="460"/>
+<line class="e-peer" x1="281" y1="353" x2="494" y2="61"/>
 <line class="e-peer" x1="281" y1="297" x2="440" y2="78"/>
-<line class="e-peer" x1="293" y1="242" x2="316" y2="460"/>
-<line class="e-peer" x1="293" y1="242" x2="751" y2="506"/>
+<line class="e-peer" x1="281" y1="297" x2="784" y2="460"/>
 <line class="e-peer" x1="293" y1="242" x2="316" y2="190"/>
+<line class="e-peer" x1="293" y1="242" x2="316" y2="460"/>
 <line class="e-peer" x1="293" y1="242" x2="391" y2="543"/>
-<line class="e-peer" x1="293" y1="242" x2="349" y2="506"/>
 <line class="e-peer" x1="293" y1="242" x2="784" y2="460"/>
+<line class="e-peer" x1="293" y1="242" x2="751" y2="506"/>
+<line class="e-peer" x1="293" y1="242" x2="349" y2="506"/>
 <line class="e-peer" x1="293" y1="242" x2="494" y2="589"/>
 <line class="e-peer" x1="316" y1="190" x2="316" y2="460"/>
-<line class="e-peer" x1="316" y1="190" x2="751" y2="506"/>
+<line class="e-peer" x1="316" y1="190" x2="784" y2="460"/>
 <line class="e-peer" x1="316" y1="190" x2="391" y2="543"/>
+<line class="e-peer" x1="316" y1="190" x2="751" y2="506"/>
 <line class="e-peer" x1="316" y1="190" x2="293" y2="242"/>
 <line class="e-peer" x1="316" y1="190" x2="349" y2="506"/>
-<line class="e-peer" x1="316" y1="190" x2="784" y2="460"/>
 <line class="e-peer" x1="316" y1="190" x2="494" y2="589"/>
 <line class="e-peer" x1="349" y1="144" x2="391" y2="107"/>
 <line class="e-peer" x1="391" y1="107" x2="349" y2="144"/>
@@ -653,38 +666,38 @@ Projects
 2.045 chữ · 14 trang link vào (ngữ cảnh)</title><rect class="pillar" x="475" y="303" width="150" height="44" rx="8"/><text class="pl-k" x="550" y="320" text-anchor="middle">TRỤ</text><text class="pl-t" x="550" y="337" text-anchor="middle">/projects</text></g>
 </svg></div>
   <ul class="notes"><li><code>/projects</code> link xuống cả 30 dự án. Ngược lại, <b>không dự án nào link lên <code>/projects</code></b> trong thân trang, nên toàn bộ cụm chỉ có chiều trụ → con.</li><li>Mỗi trang dự án có cùng một bộ 7 link cố định: <code>/ (trang chủ)</code>, <code>as-built-bim-modeling</code>, <code>bim-level-of-development</code>, <code>point-cloud-to-revit-model</code>, <code>what-is-scan-to-bim</code>, <code>contact-us</code>, <code>point-cloud-to-bim-services</code>. Đây là lý do 3 bài blog trong bộ này có số link vào cao nhất blog. Nếu trừ nguồn từ dự án, các bài này chỉ còn 37 / 38 / 24 link vào.</li><li>Chiều ngược lại gần như trống: chỉ <b>1 bài blog</b> (<code>what-is-scan-to-bim</code>) link tới trang dự án. Blog chưa dùng dự án làm bằng chứng kinh nghiệm.</li><li>Link chéo giữa các dự án phân bổ lệch: <code>office-building-at-uk</code> nhận 15 link từ dự án khác, trong khi 14 dự án chỉ nhận 0–2 link.</li><li>Có cặp slug gần trùng nhau: <code>revit-modeling-for-factory-in-us</code> và <code>revit-modeling-for-factory-in-the-us</code> (BRAND.md đã ghi nghi trùng dự án Mỹ).</li></ul>
-  <details><summary>Bảng URL của cụm</summary><table><thead><tr><th>URL</th><th>Vai trò</th><th>Số chữ</th><th>Liên kết với trụ</th><th>Link vào*</th><th>Link ra cụm khác</th></tr></thead><tbody><tr><td><a href="https://vibimglobal.com/projects/" target="_blank" rel="noopener"><code>/projects</code></a></td><td>Trụ</td><td class="num">2.045</td><td>—</td><td class="num">14</td><td class="small">Dịch vụ Scan to BIM</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-a-commercial-building-in-the-uk/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-a-commercial-building-in-the-uk</code></a></td><td>Con</td><td class="num">1.837</td><td>Chỉ trụ → con</td><td class="num">1</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-a-curved-commercial-building-in-europe/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-a-curved-commercial-building-in-europe</code></a></td><td>Con</td><td class="num">1.561</td><td>Chỉ trụ → con</td><td class="num">1</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-a-heritage-office-building-in-australia/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-a-heritage-office-building-in-australia</code></a></td><td>Con</td><td class="num">1.077</td><td>Chỉ trụ → con</td><td class="num">1</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-a-landmark-office-tower-in-the-uk/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-a-landmark-office-tower-in-the-uk</code></a></td><td>Con</td><td class="num">1.487</td><td>Chỉ trụ → con</td><td class="num">1</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-a-residential-building-in-europe/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-a-residential-building-in-europe</code></a></td><td>Con</td><td class="num">1.612</td><td>Chỉ trụ → con</td><td class="num">2</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-a-residential-building-in-the-us/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-a-residential-building-in-the-us</code></a></td><td>Con</td><td class="num">1.591</td><td>Chỉ trụ → con</td><td class="num">3</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-a-retail-supermarket-in-the-uk/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-a-retail-supermarket-in-the-uk</code></a></td><td>Con</td><td class="num">1.376</td><td>Chỉ trụ → con</td><td class="num">1</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-a-uk-supermarket-chain/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-a-uk-supermarket-chain</code></a></td><td>Con</td><td class="num">1.480</td><td>Chỉ trụ → con</td><td class="num">2</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-a-us-factory-with-dense-mep-systems/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-a-us-factory-with-dense-mep-systems</code></a></td><td>Con</td><td class="num">1.725</td><td>Chỉ trụ → con</td><td class="num">14</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-an-office-building-in-australia/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-an-office-building-in-australia</code></a></td><td>Con</td><td class="num">1.470</td><td>Chỉ trụ → con</td><td class="num">1</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-commercial-complexes-in-the-uk/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-commercial-complexes-in-the-uk</code></a></td><td>Con</td><td class="num">1.245</td><td>Chỉ trụ → con</td><td class="num">15</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-facility-management-at-us-supermarket/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-facility-management-at-us-supermarket</code></a></td><td>Con</td><td class="num">1.988</td><td>Chỉ trụ → con</td><td class="num">16</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-factory-in-the-us/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-factory-in-the-us</code></a></td><td>Con</td><td class="num">1.387</td><td>Chỉ trụ → con</td><td class="num">10</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-factory-in-us/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-factory-in-us</code></a></td><td>Con</td><td class="num">1.556</td><td>Chỉ trụ → con</td><td class="num">19</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-historical-churches-at-uk/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-historical-churches-at-uk</code></a></td><td>Con</td><td class="num">1.089</td><td>Chỉ trụ → con</td><td class="num">12</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-mep-systems-at-industrial-factory-in-the-united-states/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-mep-systems-at-industrial-factory-in-the-united-states</code></a></td><td>Con</td><td class="num">1.294</td><td>Chỉ trụ → con</td><td class="num">10</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-mep-systems-at-office-building-in-the-uk/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-mep-systems-at-office-building-in-the-uk</code></a></td><td>Con</td><td class="num">1.568</td><td>Chỉ trụ → con</td><td class="num">17</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-museum-project-at-australia/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-museum-project-at-australia</code></a></td><td>Con</td><td class="num">861</td><td>Chỉ trụ → con</td><td class="num">8</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-office-building-at-uk/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-office-building-at-uk</code></a></td><td>Con</td><td class="num">1.665</td><td>Chỉ trụ → con</td><td class="num">18</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-supermarket-at-us/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-supermarket-at-us</code></a></td><td>Con</td><td class="num">1.582</td><td>Chỉ trụ → con</td><td class="num">14</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-supermarket-in-the-united-kingdom/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-supermarket-in-the-united-kingdom</code></a></td><td>Con</td><td class="num">1.813</td><td>Chỉ trụ → con</td><td class="num">14</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-topographical-site-in-the-uk/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-topographical-site-in-the-uk</code></a></td><td>Con</td><td class="num">1.299</td><td>Chỉ trụ → con</td><td class="num">12</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-train-station-at-canada/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-train-station-at-canada</code></a></td><td>Con</td><td class="num">957</td><td>Chỉ trụ → con</td><td class="num">8</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-services-for-hospital-complex-at-canada/" target="_blank" rel="noopener"><code>/projects/revit-modeling-services-for-hospital-complex-at-canada</code></a></td><td>Con</td><td class="num">1.387</td><td>Chỉ trụ → con</td><td class="num">10</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-services-for-office-building-at-canada/" target="_blank" rel="noopener"><code>/projects/revit-modeling-services-for-office-building-at-canada</code></a></td><td>Con</td><td class="num">1.774</td><td>Chỉ trụ → con</td><td class="num">14</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-services-for-office-building-at-uk/" target="_blank" rel="noopener"><code>/projects/revit-modeling-services-for-office-building-at-uk</code></a></td><td>Con</td><td class="num">1.694</td><td>Chỉ trụ → con</td><td class="num">14</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-services-for-school-renovation-in-uk/" target="_blank" rel="noopener"><code>/projects/revit-modeling-services-for-school-renovation-in-uk</code></a></td><td>Con</td><td class="num">1.032</td><td>Chỉ trụ → con</td><td class="num">8</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/scan-to-bim-for-an-educational-facility-in-the-uk/" target="_blank" rel="noopener"><code>/projects/scan-to-bim-for-an-educational-facility-in-the-uk</code></a></td><td>Con</td><td class="num">1.140</td><td>Chỉ trụ → con</td><td class="num">9</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/structural-revit-modeling-for-a-complex-roller-coaster-in-canada/" target="_blank" rel="noopener"><code>/projects/structural-revit-modeling-for-a-complex-roller-coaster-in-canada</code></a></td><td>Con</td><td class="num">1.291</td><td>Chỉ trụ → con</td><td class="num">4</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/topographic-scan-to-bim-modeling-for-future-design-at-uk/" target="_blank" rel="noopener"><code>/projects/topographic-scan-to-bim-modeling-for-future-design-at-uk</code></a></td><td>Con</td><td class="num">1.272</td><td>Chỉ trụ → con</td><td class="num">7</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr></tbody></table></details>
+  <details><summary>Bảng URL của cụm</summary><table><thead><tr><th>URL</th><th>Vai trò</th><th>Số chữ</th><th>Liên kết với trụ</th><th>Link vào*</th><th>Key trong plan</th><th>Link ra cụm khác</th></tr></thead><tbody><tr><td><a href="https://vibimglobal.com/projects/" target="_blank" rel="noopener"><code>/projects</code></a></td><td>Trụ</td><td class="num">2.045</td><td>—</td><td class="num">14</td><td class="num seo"></td><td class="small">Dịch vụ Scan to BIM</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-a-commercial-building-in-the-uk/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-a-commercial-building-in-the-uk</code></a></td><td>Con</td><td class="num">1.837</td><td>Chỉ trụ → con</td><td class="num">1</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-a-curved-commercial-building-in-europe/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-a-curved-commercial-building-in-europe</code></a></td><td>Con</td><td class="num">1.561</td><td>Chỉ trụ → con</td><td class="num">1</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-a-heritage-office-building-in-australia/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-a-heritage-office-building-in-australia</code></a></td><td>Con</td><td class="num">1.077</td><td>Chỉ trụ → con</td><td class="num">1</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-a-landmark-office-tower-in-the-uk/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-a-landmark-office-tower-in-the-uk</code></a></td><td>Con</td><td class="num">1.487</td><td>Chỉ trụ → con</td><td class="num">1</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-a-residential-building-in-europe/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-a-residential-building-in-europe</code></a></td><td>Con</td><td class="num">1.612</td><td>Chỉ trụ → con</td><td class="num">2</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-a-residential-building-in-the-us/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-a-residential-building-in-the-us</code></a></td><td>Con</td><td class="num">1.591</td><td>Chỉ trụ → con</td><td class="num">3</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-a-retail-supermarket-in-the-uk/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-a-retail-supermarket-in-the-uk</code></a></td><td>Con</td><td class="num">1.376</td><td>Chỉ trụ → con</td><td class="num">1</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-a-uk-supermarket-chain/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-a-uk-supermarket-chain</code></a></td><td>Con</td><td class="num">1.480</td><td>Chỉ trụ → con</td><td class="num">2</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-a-us-factory-with-dense-mep-systems/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-a-us-factory-with-dense-mep-systems</code></a></td><td>Con</td><td class="num">1.725</td><td>Chỉ trụ → con</td><td class="num">14</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-an-office-building-in-australia/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-an-office-building-in-australia</code></a></td><td>Con</td><td class="num">1.470</td><td>Chỉ trụ → con</td><td class="num">1</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-commercial-complexes-in-the-uk/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-commercial-complexes-in-the-uk</code></a></td><td>Con</td><td class="num">1.245</td><td>Chỉ trụ → con</td><td class="num">15</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-facility-management-at-us-supermarket/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-facility-management-at-us-supermarket</code></a></td><td>Con</td><td class="num">1.988</td><td>Chỉ trụ → con</td><td class="num">16</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-factory-in-the-us/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-factory-in-the-us</code></a></td><td>Con</td><td class="num">1.387</td><td>Chỉ trụ → con</td><td class="num">10</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-factory-in-us/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-factory-in-us</code></a></td><td>Con</td><td class="num">1.556</td><td>Chỉ trụ → con</td><td class="num">19</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-historical-churches-at-uk/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-historical-churches-at-uk</code></a></td><td>Con</td><td class="num">1.089</td><td>Chỉ trụ → con</td><td class="num">12</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-mep-systems-at-industrial-factory-in-the-united-states/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-mep-systems-at-industrial-factory-in-the-united-states</code></a></td><td>Con</td><td class="num">1.294</td><td>Chỉ trụ → con</td><td class="num">10</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-mep-systems-at-office-building-in-the-uk/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-mep-systems-at-office-building-in-the-uk</code></a></td><td>Con</td><td class="num">1.568</td><td>Chỉ trụ → con</td><td class="num">17</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-museum-project-at-australia/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-museum-project-at-australia</code></a></td><td>Con</td><td class="num">861</td><td>Chỉ trụ → con</td><td class="num">8</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-office-building-at-uk/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-office-building-at-uk</code></a></td><td>Con</td><td class="num">1.665</td><td>Chỉ trụ → con</td><td class="num">18</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-supermarket-at-us/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-supermarket-at-us</code></a></td><td>Con</td><td class="num">1.582</td><td>Chỉ trụ → con</td><td class="num">14</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-supermarket-in-the-united-kingdom/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-supermarket-in-the-united-kingdom</code></a></td><td>Con</td><td class="num">1.813</td><td>Chỉ trụ → con</td><td class="num">14</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-topographical-site-in-the-uk/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-topographical-site-in-the-uk</code></a></td><td>Con</td><td class="num">1.299</td><td>Chỉ trụ → con</td><td class="num">12</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-for-train-station-at-canada/" target="_blank" rel="noopener"><code>/projects/revit-modeling-for-train-station-at-canada</code></a></td><td>Con</td><td class="num">957</td><td>Chỉ trụ → con</td><td class="num">8</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-services-for-hospital-complex-at-canada/" target="_blank" rel="noopener"><code>/projects/revit-modeling-services-for-hospital-complex-at-canada</code></a></td><td>Con</td><td class="num">1.387</td><td>Chỉ trụ → con</td><td class="num">10</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-services-for-office-building-at-canada/" target="_blank" rel="noopener"><code>/projects/revit-modeling-services-for-office-building-at-canada</code></a></td><td>Con</td><td class="num">1.774</td><td>Chỉ trụ → con</td><td class="num">14</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-services-for-office-building-at-uk/" target="_blank" rel="noopener"><code>/projects/revit-modeling-services-for-office-building-at-uk</code></a></td><td>Con</td><td class="num">1.694</td><td>Chỉ trụ → con</td><td class="num">14</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/revit-modeling-services-for-school-renovation-in-uk/" target="_blank" rel="noopener"><code>/projects/revit-modeling-services-for-school-renovation-in-uk</code></a></td><td>Con</td><td class="num">1.032</td><td>Chỉ trụ → con</td><td class="num">8</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/scan-to-bim-for-an-educational-facility-in-the-uk/" target="_blank" rel="noopener"><code>/projects/scan-to-bim-for-an-educational-facility-in-the-uk</code></a></td><td>Con</td><td class="num">1.140</td><td>Chỉ trụ → con</td><td class="num">9</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/structural-revit-modeling-for-a-complex-roller-coaster-in-canada/" target="_blank" rel="noopener"><code>/projects/structural-revit-modeling-for-a-complex-roller-coaster-in-canada</code></a></td><td>Con</td><td class="num">1.291</td><td>Chỉ trụ → con</td><td class="num">4</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/projects/topographic-scan-to-bim-modeling-for-future-design-at-uk/" target="_blank" rel="noopener"><code>/projects/topographic-scan-to-bim-modeling-for-future-design-at-uk</code></a></td><td>Con</td><td class="num">1.272</td><td>Chỉ trụ → con</td><td class="num">7</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr></tbody></table></details>
 </div></section>
 <section id="c-scan"><div class="wrap">
   <p class="sec-tag">CỤM 04 · BLOG</p>
   <h2 class="sec">Scan to BIM: quy trình, chi phí, phần mềm</h2>
   <p class="sec-sub">Intent: <b>what is scan to bim / cost / software / checklist</b></p>
-  <div class="meta-row"><span class="chip"><b>12</b> URL</span><span class="chip"><b>35.144</b> chữ</span><span class="chip"><b>8/11</b> con nối hai chiều với trụ</span></div>
+  <div class="meta-row"><span class="chip"><b>12</b> URL</span><span class="chip"><b>35.144</b> chữ</span><span class="chip"><b>8/11</b> con nối hai chiều với trụ</span><span class="chip chip-seo"><b>10</b> trang đang SEO · 47 key</span></div>
   <div class="diagram"><svg viewBox="0 0 1100 428" role="img" aria-label="Sơ đồ cụm Scan to BIM: quy trình, chi phí, phần mềm">
-<line class="e-peer" x1="550" y1="55" x2="636" y2="80"/>
 <line class="e-peer" x1="550" y1="55" x2="505" y2="367"/>
-<line class="e-peer" x1="636" y1="80" x2="464" y2="80"/>
+<line class="e-peer" x1="550" y1="55" x2="636" y2="80"/>
 <line class="e-peer" x1="636" y1="80" x2="550" y2="55"/>
 <line class="e-peer" x1="636" y1="80" x2="505" y2="367"/>
+<line class="e-peer" x1="636" y1="80" x2="464" y2="80"/>
 <line class="e-peer" x1="695" y1="148" x2="636" y2="80"/>
 <line class="e-peer" x1="695" y1="148" x2="595" y2="367"/>
 <line class="e-peer" x1="695" y1="148" x2="464" y2="80"/>
+<line class="e-peer" x1="707" y1="237" x2="505" y2="367"/>
 <line class="e-peer" x1="707" y1="237" x2="636" y2="80"/>
 <line class="e-peer" x1="707" y1="237" x2="670" y2="318"/>
-<line class="e-peer" x1="707" y1="237" x2="505" y2="367"/>
 <line class="e-peer" x1="670" y1="318" x2="707" y2="237"/>
-<line class="e-peer" x1="670" y1="318" x2="595" y2="367"/>
 <line class="e-peer" x1="670" y1="318" x2="636" y2="80"/>
+<line class="e-peer" x1="670" y1="318" x2="595" y2="367"/>
 <line class="e-peer" x1="670" y1="318" x2="464" y2="80"/>
+<line class="e-peer" x1="595" y1="367" x2="393" y2="237"/>
+<line class="e-peer" x1="595" y1="367" x2="695" y2="148"/>
 <line class="e-peer" x1="595" y1="367" x2="464" y2="80"/>
 <line class="e-peer" x1="595" y1="367" x2="670" y2="318"/>
-<line class="e-peer" x1="595" y1="367" x2="695" y2="148"/>
-<line class="e-peer" x1="595" y1="367" x2="393" y2="237"/>
-<line class="e-peer" x1="505" y1="367" x2="464" y2="80"/>
 <line class="e-peer" x1="505" y1="367" x2="550" y2="55"/>
+<line class="e-peer" x1="505" y1="367" x2="464" y2="80"/>
 <line class="e-peer" x1="430" y1="318" x2="670" y2="318"/>
-<line class="e-peer" x1="393" y1="237" x2="595" y2="367"/>
 <line class="e-peer" x1="393" y1="237" x2="695" y2="148"/>
+<line class="e-peer" x1="393" y1="237" x2="595" y2="367"/>
 <line class="e-peer" x1="405" y1="148" x2="636" y2="80"/>
 <line class="e-peer" x1="464" y1="80" x2="550" y2="55"/>
 <line class="e-both" x1="550" y1="214" x2="550" y2="55"/>
@@ -700,28 +713,39 @@ Projects
 <line class="e-up" x1="550" y1="214" x2="464" y2="80"/>
 <g class="node"><title>/blog/benefits-of-scan-to-bim
 9 Benefits of Scan to BIM: Accuracy, Cost Saving and Collaboration
-2.038 chữ · 7 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="550" cy="55" r="7"/><text class="lbl" x="550" y="41" text-anchor="middle">benefits-of-scan-to-bim</text></g>
+2.038 chữ · 7 trang link vào (ngữ cảnh)
+ĐANG SEO theo plan: 1 key — benefits of scan to bim</title><circle class="seo-ring" cx="550" cy="55" r="12"/><circle class="n-blog" cx="550" cy="55" r="7"/><text class="lbl" x="550" y="41" text-anchor="middle">benefits-of-scan-to-bim</text></g>
 <g class="node"><title>/blog/scan-to-bim-cost
 Scan to BIM Cost in 2026: Pricing Guide and Key Factors
-3.977 chữ · 22 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="636" cy="80" r="7"/><text class="lbl" x="650" y="84" text-anchor="start">scan-to-bim-cost</text></g>
+3.977 chữ · 22 trang link vào (ngữ cảnh)
+ĐANG SEO theo plan: 15 key — scan to bim cost, scan to bim price, how much does scan to bim cost, 3d scanning to bim price…</title><circle class="seo-ring" cx="636" cy="80" r="12"/><circle class="n-blog" cx="636" cy="80" r="7"/><text class="lbl" x="650" y="84" text-anchor="start">scan-to-bim-cost</text></g>
 <g class="node"><title>/blog/scan-to-bim-software
 15 Best Scan to BIM Software Tools From Registration to Modeling
-4.518 chữ · 12 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="695" cy="148" r="7"/><text class="lbl" x="709" y="152" text-anchor="start">scan-to-bim-software</text></g>
+4.518 chữ · 12 trang link vào (ngữ cảnh)
+ĐANG SEO theo plan: 3 key — best scan to bim software, scan to bim software, scan to bim software for revit
+(sheet ghi slug cũ: /blog/best-scan-to-bim-software)</title><circle class="seo-ring" cx="695" cy="148" r="12"/><circle class="n-blog" cx="695" cy="148" r="7"/><text class="lbl" x="709" y="152" text-anchor="start">scan-to-bim-software</text></g>
 <g class="node"><title>/blog/checklist-scan-to-bim
 The Complete Scan to BIM Checklist
-2.397 chữ · 4 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="707" cy="237" r="7"/><text class="lbl" x="721" y="241" text-anchor="start">checklist-scan-to-bim</text></g>
+2.397 chữ · 4 trang link vào (ngữ cảnh)
+ĐANG SEO theo plan: 2 key — checklist scan to bim, scan to bim checklist
+(sheet ghi slug cũ: /blog/scan-to-bim-checklist)</title><circle class="seo-ring" cx="707" cy="237" r="12"/><circle class="n-blog" cx="707" cy="237" r="7"/><text class="lbl" x="721" y="241" text-anchor="start">checklist-scan-to-bim</text></g>
 <g class="node"><title>/blog/scan-to-bim-quality-control
 Scan to BIM Quality Control: A Comprehensive Guide
-2.693 chữ · 5 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="670" cy="318" r="7"/><text class="lbl" x="684" y="322" text-anchor="start">scan-to-bim-quality-control</text></g>
+2.693 chữ · 5 trang link vào (ngữ cảnh)
+ĐANG SEO theo plan: 1 key — scan to bim quality control</title><circle class="seo-ring" cx="670" cy="318" r="12"/><circle class="n-blog" cx="670" cy="318" r="7"/><text class="lbl" x="684" y="322" text-anchor="start">scan-to-bim-quality-control</text></g>
 <g class="node"><title>/blog/scan-to-bim-automation
 Scan to BIM Automation Guide
-2.865 chữ · 7 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="595" cy="367" r="7"/><text class="lbl" x="609" y="371" text-anchor="start">scan-to-bim-automation</text></g>
+2.865 chữ · 7 trang link vào (ngữ cảnh)
+ĐANG SEO theo plan: 1 key — scan to bim automation</title><circle class="seo-ring" cx="595" cy="367" r="12"/><circle class="n-blog" cx="595" cy="367" r="7"/><text class="lbl" x="609" y="371" text-anchor="start">scan-to-bim-automation</text></g>
 <g class="node"><title>/blog/scan-to-bim-challenges
 Understanding the Adoption Challenges and Solutions in Scan to BIM
-2.601 chữ · 5 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="505" cy="367" r="7"/><text class="lbl" x="491" y="371" text-anchor="end">scan-to-bim-challenges</text></g>
+2.601 chữ · 5 trang link vào (ngữ cảnh)
+ĐANG SEO theo plan: 3 key — scan to bim challenges, scan to bim adoption challenges, challenges in scan to bim
+(sheet ghi slug cũ: /blog/scan-to-bim-adoption-challenges)</title><circle class="seo-ring" cx="505" cy="367" r="12"/><circle class="n-blog" cx="505" cy="367" r="7"/><text class="lbl" x="491" y="371" text-anchor="end">scan-to-bim-challenges</text></g>
 <g class="node"><title>/blog/scan-to-bim-terms
 17 Scan to BIM Terms You Need to Know
-2.287 chữ · 2 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="430" cy="318" r="7"/><text class="lbl" x="416" y="322" text-anchor="end">scan-to-bim-terms</text></g>
+2.287 chữ · 2 trang link vào (ngữ cảnh)
+ĐANG SEO theo plan: 1 key — scan to bim terms</title><circle class="seo-ring" cx="430" cy="318" r="12"/><circle class="n-blog" cx="430" cy="318" r="7"/><text class="lbl" x="416" y="322" text-anchor="end">scan-to-bim-terms</text></g>
 <g class="node"><title>/blog/trends-in-scan-to-bim
 Scan to BIM Trends: AI, Automation in 2026 and Beyond
 2.290 chữ · 3 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="393" cy="237" r="7"/><text class="lbl" x="379" y="241" text-anchor="end">trends-in-scan-to-bim</text></g>
@@ -730,45 +754,48 @@ How to choose the right LOD for your scan to BIM?
 1.906 chữ · 2 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="405" cy="148" r="7"/><text class="lbl" x="391" y="152" text-anchor="end">how-to-choose-the-lod</text></g>
 <g class="node"><title>/blog/3d-scan-to-revit-as-built-modeling
 How 3D Scan to Revit Can Solve As-Built Modeling Challenges
-3.365 chữ · 7 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="464" cy="80" r="7"/><text class="lbl" x="450" y="84" text-anchor="end">3d-scan-to-revit-as-built-modeling</text></g>
+3.365 chữ · 7 trang link vào (ngữ cảnh)
+ĐANG SEO theo plan: 7 key — 3d scan to revit model, 3d scan to revit, 3d laser scanning to revit, 3d laser scan to revit…
+(sheet ghi slug cũ: /blog/3d-scan-revit-solves-as-built-modeling-challenges)</title><circle class="seo-ring" cx="464" cy="80" r="12"/><circle class="n-blog" cx="464" cy="80" r="7"/><text class="lbl" x="450" y="84" text-anchor="end">3d-scan-to-revit-as-built-modeling</text></g>
 <g class="node"><title>/blog/what-is-scan-to-bim
 Scan to BIM: Key Benefits, 4-Stage Process, and Applications
-4.207 chữ · 67 trang link vào (ngữ cảnh)</title><rect class="pillar" x="444" y="192" width="213" height="44" rx="8"/><text class="pl-k" x="550" y="209" text-anchor="middle">TRỤ</text><text class="pl-t" x="550" y="226" text-anchor="middle">/blog/what-is-scan-to-bim</text></g>
+4.207 chữ · 67 trang link vào (ngữ cảnh)
+ĐANG SEO theo plan: 13 key — what is scan to bim, scan to bim workflow, scan to bim process, scan to bim conversion…</title><rect class="seo-ring" x="438" y="187" width="223" height="54" rx="11"/><rect class="pillar" x="444" y="192" width="213" height="44" rx="8"/><text class="pl-k" x="550" y="209" text-anchor="middle">TRỤ</text><text class="pl-t" x="550" y="226" text-anchor="middle">/blog/what-is-scan-to-bim</text></g>
 </svg></div>
   <ul class="notes"><li>8/11 bài con link hai chiều với trụ. Có 3 bài chỉ link lên mà trụ không link xuống: <code>scan-to-bim-quality-control</code>, <code>how-to-choose-the-lod</code>, <code>3d-scan-to-revit-as-built-modeling</code>.</li><li>Trụ <code>what-is-scan-to-bim</code> link ra 24 URL, nhiều nhất trong blog, và là bài blog duy nhất link tới trang dự án.</li><li><code>scan-to-bim-cost</code> (bài BoFu) được 6 trang dịch vụ link tới, nhiều nhất trong các bài blog không thuộc bộ link template của dự án.</li></ul>
-  <details><summary>Bảng URL của cụm</summary><table><thead><tr><th>URL</th><th>Vai trò</th><th>Số chữ</th><th>Liên kết với trụ</th><th>Link vào*</th><th>Link ra cụm khác</th></tr></thead><tbody><tr><td><a href="https://vibimglobal.com/blog/what-is-scan-to-bim/" target="_blank" rel="noopener"><code>/blog/what-is-scan-to-bim</code></a></td><td>Trụ</td><td class="num">4.207</td><td>—</td><td class="num">67</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Bản vẽ as-built &amp; bản vẽ xây dựng, Dịch vụ Scan to BIM, Dự án (case study), Point cloud: dữ liệu &amp; xử lý, Quét laser &amp; thiết bị, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/benefits-of-scan-to-bim/" target="_blank" rel="noopener"><code>/blog/benefits-of-scan-to-bim</code></a></td><td>Con</td><td class="num">2.038</td><td>Hai chiều</td><td class="num">7</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, BIM theo bộ môn &amp; ứng dụng, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Quét laser &amp; thiết bị, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/scan-to-bim-cost/" target="_blank" rel="noopener"><code>/blog/scan-to-bim-cost</code></a></td><td>Con</td><td class="num">3.977</td><td>Hai chiều</td><td class="num">22</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Phần mềm Revit &amp; BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/scan-to-bim-software/" target="_blank" rel="noopener"><code>/blog/scan-to-bim-software</code></a></td><td>Con</td><td class="num">4.518</td><td>Hai chiều</td><td class="num">12</td><td class="small">BIM theo bộ môn &amp; ứng dụng, Dịch vụ Scan to BIM, Phần mềm Revit &amp; BIM, Point cloud: dữ liệu &amp; xử lý, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/checklist-scan-to-bim/" target="_blank" rel="noopener"><code>/blog/checklist-scan-to-bim</code></a></td><td>Con</td><td class="num">2.397</td><td>Hai chiều</td><td class="num">4</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/scan-to-bim-quality-control/" target="_blank" rel="noopener"><code>/blog/scan-to-bim-quality-control</code></a></td><td>Con</td><td class="num">2.693</td><td>Chỉ con → trụ</td><td class="num">5</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Chuẩn, quy trình &amp; phối hợp BIM, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/scan-to-bim-automation/" target="_blank" rel="noopener"><code>/blog/scan-to-bim-automation</code></a></td><td>Con</td><td class="num">2.865</td><td>Hai chiều</td><td class="num">7</td><td class="small">Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/scan-to-bim-challenges/" target="_blank" rel="noopener"><code>/blog/scan-to-bim-challenges</code></a></td><td>Con</td><td class="num">2.601</td><td>Hai chiều</td><td class="num">5</td><td class="small">Dịch vụ Scan to BIM, Quét laser &amp; thiết bị, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/scan-to-bim-terms/" target="_blank" rel="noopener"><code>/blog/scan-to-bim-terms</code></a></td><td>Con</td><td class="num">2.287</td><td>Hai chiều</td><td class="num">2</td><td class="small">Dịch vụ Scan to BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/trends-in-scan-to-bim/" target="_blank" rel="noopener"><code>/blog/trends-in-scan-to-bim</code></a></td><td>Con</td><td class="num">2.290</td><td>Hai chiều</td><td class="num">3</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/how-to-choose-the-lod/" target="_blank" rel="noopener"><code>/blog/how-to-choose-the-lod</code></a></td><td>Con</td><td class="num">1.906</td><td>Chỉ con → trụ</td><td class="num">2</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/3d-scan-to-revit-as-built-modeling/" target="_blank" rel="noopener"><code>/blog/3d-scan-to-revit-as-built-modeling</code></a></td><td>Con</td><td class="num">3.365</td><td>Chỉ con → trụ</td><td class="num">7</td><td class="small">Dịch vụ Scan to BIM, Phần mềm Revit &amp; BIM, Point cloud: dữ liệu &amp; xử lý, Quét laser &amp; thiết bị, Trang chủ &amp; thương hiệu</td></tr></tbody></table></details>
+  <details><summary>Bảng URL của cụm</summary><table><thead><tr><th>URL</th><th>Vai trò</th><th>Số chữ</th><th>Liên kết với trụ</th><th>Link vào*</th><th>Key trong plan</th><th>Link ra cụm khác</th></tr></thead><tbody><tr><td><a href="https://vibimglobal.com/blog/what-is-scan-to-bim/" target="_blank" rel="noopener"><code>/blog/what-is-scan-to-bim</code></a></td><td>Trụ</td><td class="num">4.207</td><td>—</td><td class="num">67</td><td class="num seo">13</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Bản vẽ as-built &amp; bản vẽ xây dựng, Dịch vụ Scan to BIM, Dự án (case study), Point cloud: dữ liệu &amp; xử lý, Quét laser &amp; thiết bị, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/benefits-of-scan-to-bim/" target="_blank" rel="noopener"><code>/blog/benefits-of-scan-to-bim</code></a></td><td>Con</td><td class="num">2.038</td><td>Hai chiều</td><td class="num">7</td><td class="num seo">1</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, BIM theo bộ môn &amp; ứng dụng, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Quét laser &amp; thiết bị, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/scan-to-bim-cost/" target="_blank" rel="noopener"><code>/blog/scan-to-bim-cost</code></a></td><td>Con</td><td class="num">3.977</td><td>Hai chiều</td><td class="num">22</td><td class="num seo">15</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Phần mềm Revit &amp; BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/scan-to-bim-software/" target="_blank" rel="noopener"><code>/blog/scan-to-bim-software</code></a></td><td>Con</td><td class="num">4.518</td><td>Hai chiều</td><td class="num">12</td><td class="num seo">3</td><td class="small">BIM theo bộ môn &amp; ứng dụng, Dịch vụ Scan to BIM, Phần mềm Revit &amp; BIM, Point cloud: dữ liệu &amp; xử lý, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/checklist-scan-to-bim/" target="_blank" rel="noopener"><code>/blog/checklist-scan-to-bim</code></a></td><td>Con</td><td class="num">2.397</td><td>Hai chiều</td><td class="num">4</td><td class="num seo">2</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/scan-to-bim-quality-control/" target="_blank" rel="noopener"><code>/blog/scan-to-bim-quality-control</code></a></td><td>Con</td><td class="num">2.693</td><td>Chỉ con → trụ</td><td class="num">5</td><td class="num seo">1</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Chuẩn, quy trình &amp; phối hợp BIM, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/scan-to-bim-automation/" target="_blank" rel="noopener"><code>/blog/scan-to-bim-automation</code></a></td><td>Con</td><td class="num">2.865</td><td>Hai chiều</td><td class="num">7</td><td class="num seo">1</td><td class="small">Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/scan-to-bim-challenges/" target="_blank" rel="noopener"><code>/blog/scan-to-bim-challenges</code></a></td><td>Con</td><td class="num">2.601</td><td>Hai chiều</td><td class="num">5</td><td class="num seo">3</td><td class="small">Dịch vụ Scan to BIM, Quét laser &amp; thiết bị, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/scan-to-bim-terms/" target="_blank" rel="noopener"><code>/blog/scan-to-bim-terms</code></a></td><td>Con</td><td class="num">2.287</td><td>Hai chiều</td><td class="num">2</td><td class="num seo">1</td><td class="small">Dịch vụ Scan to BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/trends-in-scan-to-bim/" target="_blank" rel="noopener"><code>/blog/trends-in-scan-to-bim</code></a></td><td>Con</td><td class="num">2.290</td><td>Hai chiều</td><td class="num">3</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/how-to-choose-the-lod/" target="_blank" rel="noopener"><code>/blog/how-to-choose-the-lod</code></a></td><td>Con</td><td class="num">1.906</td><td>Chỉ con → trụ</td><td class="num">2</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/3d-scan-to-revit-as-built-modeling/" target="_blank" rel="noopener"><code>/blog/3d-scan-to-revit-as-built-modeling</code></a></td><td>Con</td><td class="num">3.365</td><td>Chỉ con → trụ</td><td class="num">7</td><td class="num seo">7</td><td class="small">Dịch vụ Scan to BIM, Phần mềm Revit &amp; BIM, Point cloud: dữ liệu &amp; xử lý, Quét laser &amp; thiết bị, Trang chủ &amp; thương hiệu</td></tr></tbody></table></details>
 </div></section>
 <section id="c-pc"><div class="wrap">
   <p class="sec-tag">CỤM 05 · BLOG</p>
   <h2 class="sec">Point cloud: dữ liệu &amp; xử lý</h2>
   <p class="sec-sub">Intent: <b>point cloud to bim / revit / 3d model / registration / formats</b></p>
-  <div class="meta-row"><span class="chip"><b>13</b> URL</span><span class="chip"><b>36.856</b> chữ</span><span class="chip"><b>9/12</b> con nối hai chiều với trụ</span></div>
+  <div class="meta-row"><span class="chip"><b>13</b> URL</span><span class="chip"><b>36.856</b> chữ</span><span class="chip"><b>9/12</b> con nối hai chiều với trụ</span><span class="chip chip-seo"><b>5</b> trang đang SEO · 80 key</span></div>
   <div class="diagram"><svg viewBox="0 0 1100 446" role="img" aria-label="Sơ đồ cụm Point cloud: dữ liệu &amp; xử lý">
-<line class="e-peer" x1="550" y1="55" x2="405" y2="307"/>
 <line class="e-peer" x1="550" y1="55" x2="405" y2="139"/>
-<line class="e-peer" x1="550" y1="55" x2="718" y2="223"/>
-<line class="e-peer" x1="550" y1="55" x2="550" y2="391"/>
 <line class="e-peer" x1="550" y1="55" x2="634" y2="78"/>
-<line class="e-peer" x1="634" y1="78" x2="405" y2="139"/>
-<line class="e-peer" x1="634" y1="78" x2="550" y2="55"/>
-<line class="e-peer" x1="634" y1="78" x2="695" y2="139"/>
+<line class="e-peer" x1="550" y1="55" x2="718" y2="223"/>
+<line class="e-peer" x1="550" y1="55" x2="405" y2="307"/>
+<line class="e-peer" x1="550" y1="55" x2="550" y2="391"/>
 <line class="e-peer" x1="634" y1="78" x2="634" y2="368"/>
+<line class="e-peer" x1="634" y1="78" x2="695" y2="139"/>
+<line class="e-peer" x1="634" y1="78" x2="550" y2="55"/>
+<line class="e-peer" x1="634" y1="78" x2="405" y2="139"/>
 <line class="e-peer" x1="634" y1="78" x2="466" y2="78"/>
-<line class="e-peer" x1="695" y1="139" x2="405" y2="307"/>
-<line class="e-peer" x1="695" y1="139" x2="550" y2="55"/>
-<line class="e-peer" x1="695" y1="139" x2="718" y2="223"/>
 <line class="e-peer" x1="695" y1="139" x2="634" y2="368"/>
+<line class="e-peer" x1="695" y1="139" x2="550" y2="55"/>
+<line class="e-peer" x1="695" y1="139" x2="634" y2="78"/>
+<line class="e-peer" x1="695" y1="139" x2="718" y2="223"/>
+<line class="e-peer" x1="695" y1="139" x2="405" y2="307"/>
+<line class="e-peer" x1="695" y1="139" x2="382" y2="223"/>
 <line class="e-peer" x1="695" y1="139" x2="695" y2="307"/>
 <line class="e-peer" x1="695" y1="139" x2="550" y2="391"/>
-<line class="e-peer" x1="695" y1="139" x2="634" y2="78"/>
-<line class="e-peer" x1="695" y1="139" x2="382" y2="223"/>
-<line class="e-peer" x1="718" y1="223" x2="405" y2="307"/>
-<line class="e-peer" x1="718" y1="223" x2="550" y2="55"/>
-<line class="e-peer" x1="718" y1="223" x2="695" y2="139"/>
 <line class="e-peer" x1="718" y1="223" x2="634" y2="368"/>
+<line class="e-peer" x1="718" y1="223" x2="695" y2="139"/>
+<line class="e-peer" x1="718" y1="223" x2="550" y2="55"/>
+<line class="e-peer" x1="718" y1="223" x2="405" y2="307"/>
+<line class="e-peer" x1="718" y1="223" x2="382" y2="223"/>
 <line class="e-peer" x1="718" y1="223" x2="695" y2="307"/>
 <line class="e-peer" x1="718" y1="223" x2="550" y2="391"/>
-<line class="e-peer" x1="718" y1="223" x2="382" y2="223"/>
 <line class="e-peer" x1="695" y1="307" x2="718" y2="223"/>
 <line class="e-peer" x1="695" y1="307" x2="695" y2="139"/>
 <line class="e-peer" x1="634" y1="368" x2="405" y2="139"/>
@@ -776,17 +803,17 @@ Scan to BIM: Key Benefits, 4-Stage Process, and Applications
 <line class="e-peer" x1="634" y1="368" x2="718" y2="223"/>
 <line class="e-peer" x1="550" y1="391" x2="634" y2="368"/>
 <line class="e-peer" x1="466" y1="368" x2="634" y2="368"/>
-<line class="e-peer" x1="466" y1="368" x2="550" y2="391"/>
 <line class="e-peer" x1="466" y1="368" x2="550" y2="55"/>
-<line class="e-peer" x1="405" y1="307" x2="466" y2="368"/>
-<line class="e-peer" x1="405" y1="307" x2="550" y2="391"/>
+<line class="e-peer" x1="466" y1="368" x2="550" y2="391"/>
 <line class="e-peer" x1="405" y1="307" x2="550" y2="55"/>
+<line class="e-peer" x1="405" y1="307" x2="466" y2="368"/>
 <line class="e-peer" x1="405" y1="307" x2="695" y2="139"/>
-<line class="e-peer" x1="382" y1="223" x2="466" y2="368"/>
+<line class="e-peer" x1="405" y1="307" x2="550" y2="391"/>
 <line class="e-peer" x1="382" y1="223" x2="405" y2="139"/>
-<line class="e-peer" x1="405" y1="139" x2="550" y2="391"/>
+<line class="e-peer" x1="382" y1="223" x2="466" y2="368"/>
 <line class="e-peer" x1="405" y1="139" x2="634" y2="78"/>
 <line class="e-peer" x1="405" y1="139" x2="550" y2="55"/>
+<line class="e-peer" x1="405" y1="139" x2="550" y2="391"/>
 <line class="e-peer" x1="466" y1="78" x2="634" y2="78"/>
 <line class="e-both" x1="550" y1="223" x2="550" y2="55"/>
 <line class="e-both" x1="550" y1="223" x2="634" y2="78"/>
@@ -802,13 +829,19 @@ Scan to BIM: Key Benefits, 4-Stage Process, and Applications
 <line class="e-none" x1="550" y1="223" x2="466" y2="78"/>
 <g class="node"><title>/blog/point-cloud-to-bim-conversion
 Point Cloud to BIM: Conversion Benefits, Stages, Software, and Accuracy
-4.304 chữ · 20 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="550" cy="55" r="7"/><text class="lbl" x="550" y="41" text-anchor="middle">point-cloud-to-bim-conversion</text></g>
+4.304 chữ · 20 trang link vào (ngữ cảnh)
+ĐANG SEO theo plan: 14 key — how to convert point cloud to bim, point cloud to bim, point cloud bim, laser scanning point cloud bim…
+(sheet ghi slug cũ: /blog/point-cloud-to-bim)</title><circle class="seo-ring" cx="550" cy="55" r="12"/><circle class="n-blog" cx="550" cy="55" r="7"/><text class="lbl" x="550" y="41" text-anchor="middle">point-cloud-to-bim-conversion</text></g>
 <g class="node"><title>/blog/point-cloud-to-revit-model
 Point Cloud to Revit Model: How to Import, Model, and Convert Scan Data
-4.527 chữ · 54 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="634" cy="78" r="7"/><text class="lbl" x="648" y="82" text-anchor="start">point-cloud-to-revit-model</text></g>
+4.527 chữ · 54 trang link vào (ngữ cảnh)
+ĐANG SEO theo plan: 35 key — convert point cloud to revit model, convert point cloud to 3d model revit, point cloud 3d scan to revit model, point cloud to bim revit…
+(sheet ghi slug cũ: /blog/convert-point-cloud-to-revit-model)</title><circle class="seo-ring" cx="634" cy="78" r="12"/><circle class="n-blog" cx="634" cy="78" r="7"/><text class="lbl" x="648" y="82" text-anchor="start">point-cloud-to-revit-model</text></g>
 <g class="node"><title>/blog/convert-point-cloud-into-3d-model
 Point Cloud to 3D Model: CloudCompare Steps, Problems, and Methods
-4.843 chữ · 8 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="695" cy="139" r="7"/><text class="lbl" x="709" y="143" text-anchor="start">convert-point-cloud-into-3d-model</text></g>
+4.843 chữ · 8 trang link vào (ngữ cảnh)
+ĐANG SEO theo plan: 18 key — convert point cloud into 3d model, how to convert point cloud into 3d model, how to create 3d model from point cloud, point cloud to 3d model workflow…
+(sheet ghi slug cũ: /blog/lidar-point-cloud-to-3d-model)</title><circle class="seo-ring" cx="695" cy="139" r="12"/><circle class="n-blog" cx="695" cy="139" r="7"/><text class="lbl" x="709" y="143" text-anchor="start">convert-point-cloud-into-3d-model</text></g>
 <g class="node"><title>/blog/3d-point-cloud-model
 3D Point Cloud Model: Point Data, Capture Methods, Types, and Uses
 2.795 chữ · 7 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="718" cy="223" r="7"/><text class="lbl" x="732" y="227" text-anchor="start">3d-point-cloud-model</text></g>
@@ -829,7 +862,8 @@ What is Point Cloud Segmentation? Application in Scan to BIM
 2.648 chữ · 5 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="405" cy="307" r="7"/><text class="lbl" x="391" y="311" text-anchor="end">3d-point-cloud-noise-filtering</text></g>
 <g class="node"><title>/blog/point-cloud-foundation-model
 Point Cloud Foundation Models: What Scan to BIM Professionals Should Know
-2.831 chữ · 3 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="382" cy="223" r="7"/><text class="lbl" x="368" y="227" text-anchor="end">point-cloud-foundation-model</text></g>
+2.831 chữ · 3 trang link vào (ngữ cảnh)
+ĐANG SEO theo plan: 1 key — point cloud foundation model</title><circle class="seo-ring" cx="382" cy="223" r="12"/><circle class="n-blog" cx="382" cy="223" r="7"/><text class="lbl" x="368" y="227" text-anchor="end">point-cloud-foundation-model</text></g>
 <g class="node"><title>/blog/how-to-manage-and-transfer-massive-point-cloud-datasets
 Best Practices for Processing and Transferring Massive Point Cloud Datasets Efficiently
 2.412 chữ · 6 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="405" cy="139" r="7"/><text class="lbl" x="391" y="143" text-anchor="end">massive-point-cloud-datasets</text></g>
@@ -838,25 +872,28 @@ Why You Cannot Select Point Cloud Files in Revit (And How to Fix It)
 499 chữ · 2 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="466" cy="78" r="7"/><text class="lbl" x="452" y="82" text-anchor="end">revit-cannot-select-point-cloud</text></g>
 <g class="node"><title>/blog/point-cloud-modeling
 What Is Point Cloud Modeling? How Point Clouds Are Captured, Converted, and Used
-3.432 chữ · 17 trang link vào (ngữ cảnh)</title><rect class="pillar" x="440" y="201" width="220" height="44" rx="8"/><text class="pl-k" x="550" y="218" text-anchor="middle">TRỤ</text><text class="pl-t" x="550" y="235" text-anchor="middle">/blog/point-cloud-modeling</text></g>
+3.432 chữ · 17 trang link vào (ngữ cảnh)
+ĐANG SEO theo plan: 12 key — point cloud data modeling, modeling from point cloud data, point cloud modeling, point cloud modelling…
+(sheet ghi slug cũ: /blog/point-cloud-model)</title><rect class="seo-ring" x="435" y="196" width="230" height="54" rx="11"/><rect class="pillar" x="440" y="201" width="220" height="44" rx="8"/><text class="pl-k" x="550" y="218" text-anchor="middle">TRỤ</text><text class="pl-t" x="550" y="235" text-anchor="middle">/blog/point-cloud-modeling</text></g>
 </svg></div>
   <ul class="notes"><li>Có <b>3 URL cùng nhắm “point cloud to BIM”</b>: trang dịch vụ <code>/point-cloud-to-bim-services</code>, bài <code>point-cloud-to-bim-conversion</code> và trụ <code>point-cloud-modeling</code>. Theo sheet Kq top 10, ngày 22/11 Google đã đổi URL xếp hạng key “point cloud to bim” sang <code>/blog/point-cloud-modeling/</code>. Đây là dấu hiệu 3 URL đang cạnh tranh nhau.</li><li>Không nối với trụ: <code>point-cloud-file-formats</code>, <code>revit-cannot-select-point-cloud</code>. Bài <code>point-cloud-model-vs-mesh-model</code> chỉ được trụ link xuống.</li><li><code>revit-cannot-select-point-cloud</code> chỉ có 499 chữ, ngắn nhất blog.</li></ul>
-  <details><summary>Bảng URL của cụm</summary><table><thead><tr><th>URL</th><th>Vai trò</th><th>Số chữ</th><th>Liên kết với trụ</th><th>Link vào*</th><th>Link ra cụm khác</th></tr></thead><tbody><tr><td><a href="https://vibimglobal.com/blog/point-cloud-modeling/" target="_blank" rel="noopener"><code>/blog/point-cloud-modeling</code></a></td><td>Trụ</td><td class="num">3.432</td><td>—</td><td class="num">17</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Quét laser &amp; thiết bị, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/point-cloud-to-bim-conversion/" target="_blank" rel="noopener"><code>/blog/point-cloud-to-bim-conversion</code></a></td><td>Con</td><td class="num">4.304</td><td>Hai chiều</td><td class="num">20</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Quét laser &amp; thiết bị, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/point-cloud-to-revit-model/" target="_blank" rel="noopener"><code>/blog/point-cloud-to-revit-model</code></a></td><td>Con</td><td class="num">4.527</td><td>Hai chiều</td><td class="num">54</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Phần mềm Revit &amp; BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/convert-point-cloud-into-3d-model/" target="_blank" rel="noopener"><code>/blog/convert-point-cloud-into-3d-model</code></a></td><td>Con</td><td class="num">4.843</td><td>Hai chiều</td><td class="num">8</td><td class="small">Dịch vụ Scan to BIM, Phần mềm Revit &amp; BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/3d-point-cloud-model/" target="_blank" rel="noopener"><code>/blog/3d-point-cloud-model</code></a></td><td>Con</td><td class="num">2.795</td><td>Hai chiều</td><td class="num">7</td><td class="small">Dịch vụ Scan to BIM, Quét laser &amp; thiết bị, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/point-cloud-model-vs-mesh-model/" target="_blank" rel="noopener"><code>/blog/point-cloud-model-vs-mesh-model</code></a></td><td>Con</td><td class="num">1.777</td><td>Chỉ trụ → con</td><td class="num">3</td><td class="small">Dịch vụ Scan to BIM, Quét laser &amp; thiết bị, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/point-cloud-file-formats/" target="_blank" rel="noopener"><code>/blog/point-cloud-file-formats</code></a></td><td>Con</td><td class="num">2.292</td><td>Không link</td><td class="num">8</td><td class="small">Dịch vụ Scan to BIM, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/point-cloud-registration/" target="_blank" rel="noopener"><code>/blog/point-cloud-registration</code></a></td><td>Con</td><td class="num">1.779</td><td>Hai chiều</td><td class="num">9</td><td class="small">Dịch vụ Scan to BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/point-cloud-segmentation/" target="_blank" rel="noopener"><code>/blog/point-cloud-segmentation</code></a></td><td>Con</td><td class="num">2.717</td><td>Hai chiều</td><td class="num">4</td><td class="small">Dịch vụ Scan to BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/3d-point-cloud-noise-filtering/" target="_blank" rel="noopener"><code>/blog/3d-point-cloud-noise-filtering</code></a></td><td>Con</td><td class="num">2.648</td><td>Hai chiều</td><td class="num">5</td><td class="small">Dịch vụ Scan to BIM, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/point-cloud-foundation-model/" target="_blank" rel="noopener"><code>/blog/point-cloud-foundation-model</code></a></td><td>Con</td><td class="num">2.831</td><td>Hai chiều</td><td class="num">3</td><td class="small">Dịch vụ Scan to BIM, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/how-to-manage-and-transfer-massive-point-cloud-datasets/" target="_blank" rel="noopener"><code>/blog/how-to-manage-and-transfer-massive-point-cloud-datasets</code></a></td><td>Con</td><td class="num">2.412</td><td>Hai chiều</td><td class="num">6</td><td class="small">Dịch vụ Scan to BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/revit-cannot-select-point-cloud/" target="_blank" rel="noopener"><code>/blog/revit-cannot-select-point-cloud</code></a></td><td>Con</td><td class="num">499</td><td>Không link</td><td class="num">2</td><td class="small">Dịch vụ Scan to BIM, Phần mềm Revit &amp; BIM, Trang chủ &amp; thương hiệu</td></tr></tbody></table></details>
+  <details><summary>Bảng URL của cụm</summary><table><thead><tr><th>URL</th><th>Vai trò</th><th>Số chữ</th><th>Liên kết với trụ</th><th>Link vào*</th><th>Key trong plan</th><th>Link ra cụm khác</th></tr></thead><tbody><tr><td><a href="https://vibimglobal.com/blog/point-cloud-modeling/" target="_blank" rel="noopener"><code>/blog/point-cloud-modeling</code></a></td><td>Trụ</td><td class="num">3.432</td><td>—</td><td class="num">17</td><td class="num seo">12</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Quét laser &amp; thiết bị, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/point-cloud-to-bim-conversion/" target="_blank" rel="noopener"><code>/blog/point-cloud-to-bim-conversion</code></a></td><td>Con</td><td class="num">4.304</td><td>Hai chiều</td><td class="num">20</td><td class="num seo">14</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Quét laser &amp; thiết bị, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/point-cloud-to-revit-model/" target="_blank" rel="noopener"><code>/blog/point-cloud-to-revit-model</code></a></td><td>Con</td><td class="num">4.527</td><td>Hai chiều</td><td class="num">54</td><td class="num seo">35</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Phần mềm Revit &amp; BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/convert-point-cloud-into-3d-model/" target="_blank" rel="noopener"><code>/blog/convert-point-cloud-into-3d-model</code></a></td><td>Con</td><td class="num">4.843</td><td>Hai chiều</td><td class="num">8</td><td class="num seo">18</td><td class="small">Dịch vụ Scan to BIM, Phần mềm Revit &amp; BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/3d-point-cloud-model/" target="_blank" rel="noopener"><code>/blog/3d-point-cloud-model</code></a></td><td>Con</td><td class="num">2.795</td><td>Hai chiều</td><td class="num">7</td><td class="num seo"></td><td class="small">Dịch vụ Scan to BIM, Quét laser &amp; thiết bị, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/point-cloud-model-vs-mesh-model/" target="_blank" rel="noopener"><code>/blog/point-cloud-model-vs-mesh-model</code></a></td><td>Con</td><td class="num">1.777</td><td>Chỉ trụ → con</td><td class="num">3</td><td class="num seo"></td><td class="small">Dịch vụ Scan to BIM, Quét laser &amp; thiết bị, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/point-cloud-file-formats/" target="_blank" rel="noopener"><code>/blog/point-cloud-file-formats</code></a></td><td>Con</td><td class="num">2.292</td><td>Không link</td><td class="num">8</td><td class="num seo"></td><td class="small">Dịch vụ Scan to BIM, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/point-cloud-registration/" target="_blank" rel="noopener"><code>/blog/point-cloud-registration</code></a></td><td>Con</td><td class="num">1.779</td><td>Hai chiều</td><td class="num">9</td><td class="num seo"></td><td class="small">Dịch vụ Scan to BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/point-cloud-segmentation/" target="_blank" rel="noopener"><code>/blog/point-cloud-segmentation</code></a></td><td>Con</td><td class="num">2.717</td><td>Hai chiều</td><td class="num">4</td><td class="num seo"></td><td class="small">Dịch vụ Scan to BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/3d-point-cloud-noise-filtering/" target="_blank" rel="noopener"><code>/blog/3d-point-cloud-noise-filtering</code></a></td><td>Con</td><td class="num">2.648</td><td>Hai chiều</td><td class="num">5</td><td class="num seo"></td><td class="small">Dịch vụ Scan to BIM, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/point-cloud-foundation-model/" target="_blank" rel="noopener"><code>/blog/point-cloud-foundation-model</code></a></td><td>Con</td><td class="num">2.831</td><td>Hai chiều</td><td class="num">3</td><td class="num seo">1</td><td class="small">Dịch vụ Scan to BIM, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/how-to-manage-and-transfer-massive-point-cloud-datasets/" target="_blank" rel="noopener"><code>/blog/how-to-manage-and-transfer-massive-point-cloud-datasets</code></a></td><td>Con</td><td class="num">2.412</td><td>Hai chiều</td><td class="num">6</td><td class="num seo"></td><td class="small">Dịch vụ Scan to BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/revit-cannot-select-point-cloud/" target="_blank" rel="noopener"><code>/blog/revit-cannot-select-point-cloud</code></a></td><td>Con</td><td class="num">499</td><td>Không link</td><td class="num">2</td><td class="num seo"></td><td class="small">Dịch vụ Scan to BIM, Phần mềm Revit &amp; BIM, Trang chủ &amp; thương hiệu</td></tr></tbody></table></details>
 </div></section>
 <section id="c-laser"><div class="wrap">
   <p class="sec-tag">CỤM 06 · BLOG</p>
   <h2 class="sec">Quét laser &amp; thiết bị</h2>
   <p class="sec-sub">Intent: <b>3d laser scanning / scanners / lidar</b></p>
-  <div class="meta-row"><span class="chip"><b>4</b> URL</span><span class="chip"><b>11.848</b> chữ</span><span class="chip"><b>3/3</b> con nối hai chiều với trụ</span></div>
+  <div class="meta-row"><span class="chip"><b>4</b> URL</span><span class="chip"><b>11.848</b> chữ</span><span class="chip"><b>3/3</b> con nối hai chiều với trụ</span><span class="chip chip-seo"><b>2</b> trang đang SEO · 3 key</span></div>
   <div class="diagram"><svg viewBox="0 0 1100 370" role="img" aria-label="Sơ đồ cụm Quét laser &amp; thiết bị">
-<line class="e-peer" x1="663" y1="250" x2="437" y2="250"/>
 <line class="e-peer" x1="663" y1="250" x2="550" y2="55"/>
+<line class="e-peer" x1="663" y1="250" x2="437" y2="250"/>
 <line class="e-both" x1="550" y1="185" x2="550" y2="55"/>
 <line class="e-both" x1="550" y1="185" x2="663" y2="250"/>
 <line class="e-both" x1="550" y1="185" x2="437" y2="250"/>
 <g class="node"><title>/blog/3d-laser-scanners
 3D Laser Scanners for BIM: 10 Point Cloud Scanners by Type, Specs, and LOD
-2.695 chữ · 4 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="550" cy="55" r="7"/><text class="lbl" x="550" y="41" text-anchor="middle">3d-laser-scanners</text></g>
+2.695 chữ · 4 trang link vào (ngữ cảnh)
+ĐANG SEO theo plan: 1 key — 3d laser scan to bim</title><circle class="seo-ring" cx="550" cy="55" r="12"/><circle class="n-blog" cx="550" cy="55" r="7"/><text class="lbl" x="550" y="41" text-anchor="middle">3d-laser-scanners</text></g>
 <g class="node"><title>/blog/lidar-vs-laser
 LiDAR vs Laser: How Do a Measurement Method and a Light Source Actually Differ?
 2.851 chữ · 1 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="663" cy="250" r="7"/><text class="lbl" x="677" y="254" text-anchor="start">lidar-vs-laser</text></g>
@@ -865,10 +902,11 @@ LiDAR vs Photogrammetry: What is the difference?
 3.123 chữ · 4 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="437" cy="250" r="7"/><text class="lbl" x="423" y="254" text-anchor="end">lidar-vs-photogrammetry</text></g>
 <g class="node"><title>/blog/3d-laser-scanning
 3D Laser Scanning: What It Is, Uses, and How to Scan Buildings for BIM
-3.179 chữ · 9 trang link vào (ngữ cảnh)</title><rect class="pillar" x="451" y="163" width="198" height="44" rx="8"/><text class="pl-k" x="550" y="180" text-anchor="middle">TRỤ</text><text class="pl-t" x="550" y="197" text-anchor="middle">/blog/3d-laser-scanning</text></g>
+3.179 chữ · 9 trang link vào (ngữ cảnh)
+ĐANG SEO theo plan: 2 key — 3d laser scanning point cloud models, laser scanning point cloud modeling</title><rect class="seo-ring" x="446" y="158" width="208" height="54" rx="11"/><rect class="pillar" x="451" y="163" width="198" height="44" rx="8"/><text class="pl-k" x="550" y="180" text-anchor="middle">TRỤ</text><text class="pl-t" x="550" y="197" text-anchor="middle">/blog/3d-laser-scanning</text></g>
 </svg></div>
   <ul class="notes"><li>Cụm nhỏ nhưng kín: 3/3 bài link hai chiều với trụ <code>3d-laser-scanning</code>.</li><li><code>lidar-vs-laser</code> chỉ có 1 link vào. Khi đo siteRadius ngày 30/11, <code>lidar-vs-laser</code> và <code>lidar-vs-photogrammetry</code> nằm trong nhóm trang xa tâm site nhất.</li></ul>
-  <details><summary>Bảng URL của cụm</summary><table><thead><tr><th>URL</th><th>Vai trò</th><th>Số chữ</th><th>Liên kết với trụ</th><th>Link vào*</th><th>Link ra cụm khác</th></tr></thead><tbody><tr><td><a href="https://vibimglobal.com/blog/3d-laser-scanning/" target="_blank" rel="noopener"><code>/blog/3d-laser-scanning</code></a></td><td>Trụ</td><td class="num">3.179</td><td>—</td><td class="num">9</td><td class="small">Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/3d-laser-scanners/" target="_blank" rel="noopener"><code>/blog/3d-laser-scanners</code></a></td><td>Con</td><td class="num">2.695</td><td>Hai chiều</td><td class="num">4</td><td class="small">Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/lidar-vs-laser/" target="_blank" rel="noopener"><code>/blog/lidar-vs-laser</code></a></td><td>Con</td><td class="num">2.851</td><td>Hai chiều</td><td class="num">1</td><td class="small">Dịch vụ Scan to BIM, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/lidar-vs-photogrammetry/" target="_blank" rel="noopener"><code>/blog/lidar-vs-photogrammetry</code></a></td><td>Con</td><td class="num">3.123</td><td>Hai chiều</td><td class="num">4</td><td class="small">Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Trang chủ &amp; thương hiệu</td></tr></tbody></table></details>
+  <details><summary>Bảng URL của cụm</summary><table><thead><tr><th>URL</th><th>Vai trò</th><th>Số chữ</th><th>Liên kết với trụ</th><th>Link vào*</th><th>Key trong plan</th><th>Link ra cụm khác</th></tr></thead><tbody><tr><td><a href="https://vibimglobal.com/blog/3d-laser-scanning/" target="_blank" rel="noopener"><code>/blog/3d-laser-scanning</code></a></td><td>Trụ</td><td class="num">3.179</td><td>—</td><td class="num">9</td><td class="num seo">2</td><td class="small">Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/3d-laser-scanners/" target="_blank" rel="noopener"><code>/blog/3d-laser-scanners</code></a></td><td>Con</td><td class="num">2.695</td><td>Hai chiều</td><td class="num">4</td><td class="num seo">1</td><td class="small">Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/lidar-vs-laser/" target="_blank" rel="noopener"><code>/blog/lidar-vs-laser</code></a></td><td>Con</td><td class="num">2.851</td><td>Hai chiều</td><td class="num">1</td><td class="num seo"></td><td class="small">Dịch vụ Scan to BIM, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/lidar-vs-photogrammetry/" target="_blank" rel="noopener"><code>/blog/lidar-vs-photogrammetry</code></a></td><td>Con</td><td class="num">3.123</td><td>Hai chiều</td><td class="num">4</td><td class="num seo"></td><td class="small">Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Trang chủ &amp; thương hiệu</td></tr></tbody></table></details>
 </div></section>
 <section id="c-draw"><div class="wrap">
   <p class="sec-tag">CỤM 07 · BLOG</p>
@@ -897,54 +935,54 @@ As-Built Drawings (Record Drawings): Definition, Components, and How They Are Cr
 3.956 chữ · 5 trang link vào (ngữ cảnh)</title><rect class="pillar" x="414" y="163" width="272" height="44" rx="8"/><text class="pl-k" x="550" y="180" text-anchor="middle">TRỤ</text><text class="pl-t" x="550" y="197" text-anchor="middle">/blog/what-are-as-builts-drawings</text></g>
 </svg></div>
   <ul class="notes"><li><code>what-is-sd-dd-cd-means</code> không link qua lại với trụ, và chỉ có 1 link vào.</li><li><code>types-of-construction-drawings</code> (6.812 chữ) là bài dài nhất blog và cũng thuộc nhóm xa tâm site nhất (đo 30/11). Đổi lại, bài này link tới 3 trang dịch vụ: trụ, as-built BIM modeling và as-built drawing.</li><li>Cả cụm là cầu nối tự nhiên tới 2 dịch vụ as-built. <code>what-are-as-builts-drawings</code> ↔ <code>/as-built-drawing</code> đã link hai chiều.</li></ul>
-  <details><summary>Bảng URL của cụm</summary><table><thead><tr><th>URL</th><th>Vai trò</th><th>Số chữ</th><th>Liên kết với trụ</th><th>Link vào*</th><th>Link ra cụm khác</th></tr></thead><tbody><tr><td><a href="https://vibimglobal.com/blog/what-are-as-builts-drawings/" target="_blank" rel="noopener"><code>/blog/what-are-as-builts-drawings</code></a></td><td>Trụ</td><td class="num">3.956</td><td>—</td><td class="num">5</td><td class="small">Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/difference-between-as-built-and-shop-drawings/" target="_blank" rel="noopener"><code>/blog/difference-between-as-built-and-shop-drawings</code></a></td><td>Con</td><td class="num">1.709</td><td>Hai chiều</td><td class="num">2</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Chuẩn, quy trình &amp; phối hợp BIM, Dịch vụ Scan to BIM, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/types-of-construction-drawings/" target="_blank" rel="noopener"><code>/blog/types-of-construction-drawings</code></a></td><td>Con</td><td class="num">6.812</td><td>Hai chiều</td><td class="num">4</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, BIM theo bộ môn &amp; ứng dụng, Dịch vụ Scan to BIM, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/what-is-sd-dd-cd-means/" target="_blank" rel="noopener"><code>/blog/what-is-sd-dd-cd-means</code></a></td><td>Con</td><td class="num">2.062</td><td>Không link</td><td class="num">1</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Chuẩn, quy trình &amp; phối hợp BIM, Dịch vụ Scan to BIM, Trang chủ &amp; thương hiệu</td></tr></tbody></table></details>
+  <details><summary>Bảng URL của cụm</summary><table><thead><tr><th>URL</th><th>Vai trò</th><th>Số chữ</th><th>Liên kết với trụ</th><th>Link vào*</th><th>Key trong plan</th><th>Link ra cụm khác</th></tr></thead><tbody><tr><td><a href="https://vibimglobal.com/blog/what-are-as-builts-drawings/" target="_blank" rel="noopener"><code>/blog/what-are-as-builts-drawings</code></a></td><td>Trụ</td><td class="num">3.956</td><td>—</td><td class="num">5</td><td class="num seo"></td><td class="small">Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/difference-between-as-built-and-shop-drawings/" target="_blank" rel="noopener"><code>/blog/difference-between-as-built-and-shop-drawings</code></a></td><td>Con</td><td class="num">1.709</td><td>Hai chiều</td><td class="num">2</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Chuẩn, quy trình &amp; phối hợp BIM, Dịch vụ Scan to BIM, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/types-of-construction-drawings/" target="_blank" rel="noopener"><code>/blog/types-of-construction-drawings</code></a></td><td>Con</td><td class="num">6.812</td><td>Hai chiều</td><td class="num">4</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, BIM theo bộ môn &amp; ứng dụng, Dịch vụ Scan to BIM, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/what-is-sd-dd-cd-means/" target="_blank" rel="noopener"><code>/blog/what-is-sd-dd-cd-means</code></a></td><td>Con</td><td class="num">2.062</td><td>Không link</td><td class="num">1</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Chuẩn, quy trình &amp; phối hợp BIM, Dịch vụ Scan to BIM, Trang chủ &amp; thương hiệu</td></tr></tbody></table></details>
 </div></section>
 <section id="c-bim"><div class="wrap">
   <p class="sec-tag">CỤM 08 · BLOG</p>
   <h2 class="sec">BIM nền tảng: khái niệm, chiều, LOD</h2>
   <p class="sec-sub">Intent: <b>what is bim / bim dimensions / LOD / bim vs cad</b></p>
-  <div class="meta-row"><span class="chip"><b>17</b> URL</span><span class="chip"><b>42.529</b> chữ</span><span class="chip"><b>7/16</b> con nối hai chiều với trụ</span></div>
+  <div class="meta-row"><span class="chip"><b>17</b> URL</span><span class="chip"><b>42.529</b> chữ</span><span class="chip"><b>7/16</b> con nối hai chiều với trụ</span><span class="chip chip-seo"><b>4</b> trang đang SEO · 24 key</span></div>
   <div class="diagram"><svg viewBox="0 0 1100 518" role="img" aria-label="Sơ đồ cụm BIM nền tảng: khái niệm, chiều, LOD">
 <line class="e-peer" x1="550" y1="55" x2="406" y2="115"/>
+<line class="e-peer" x1="550" y1="55" x2="738" y2="181"/>
 <line class="e-peer" x1="550" y1="55" x2="362" y2="181"/>
 <line class="e-peer" x1="550" y1="55" x2="550" y2="463"/>
-<line class="e-peer" x1="550" y1="55" x2="738" y2="181"/>
-<line class="e-peer" x1="628" y1="71" x2="694" y2="115"/>
-<line class="e-peer" x1="628" y1="71" x2="362" y2="181"/>
 <line class="e-peer" x1="628" y1="71" x2="738" y2="337"/>
-<line class="e-peer" x1="628" y1="71" x2="738" y2="181"/>
 <line class="e-peer" x1="628" y1="71" x2="754" y2="259"/>
-<line class="e-peer" x1="694" y1="115" x2="738" y2="337"/>
-<line class="e-peer" x1="694" y1="115" x2="738" y2="181"/>
+<line class="e-peer" x1="628" y1="71" x2="362" y2="181"/>
+<line class="e-peer" x1="628" y1="71" x2="694" y2="115"/>
+<line class="e-peer" x1="628" y1="71" x2="738" y2="181"/>
 <line class="e-peer" x1="694" y1="115" x2="754" y2="259"/>
 <line class="e-peer" x1="694" y1="115" x2="628" y2="71"/>
+<line class="e-peer" x1="694" y1="115" x2="738" y2="337"/>
+<line class="e-peer" x1="694" y1="115" x2="738" y2="181"/>
 <line class="e-peer" x1="694" y1="115" x2="550" y2="55"/>
-<line class="e-peer" x1="738" y1="181" x2="694" y2="115"/>
 <line class="e-peer" x1="738" y1="181" x2="738" y2="337"/>
-<line class="e-peer" x1="738" y1="181" x2="362" y2="337"/>
-<line class="e-peer" x1="738" y1="181" x2="754" y2="259"/>
 <line class="e-peer" x1="738" y1="181" x2="628" y2="71"/>
+<line class="e-peer" x1="738" y1="181" x2="754" y2="259"/>
+<line class="e-peer" x1="738" y1="181" x2="694" y2="115"/>
+<line class="e-peer" x1="738" y1="181" x2="362" y2="337"/>
 <line class="e-peer" x1="738" y1="181" x2="550" y2="55"/>
+<line class="e-peer" x1="754" y1="259" x2="628" y2="71"/>
 <line class="e-peer" x1="754" y1="259" x2="694" y2="115"/>
 <line class="e-peer" x1="754" y1="259" x2="738" y2="181"/>
-<line class="e-peer" x1="754" y1="259" x2="628" y2="71"/>
 <line class="e-peer" x1="754" y1="259" x2="406" y2="115"/>
 <line class="e-peer" x1="754" y1="259" x2="550" y2="55"/>
 <line class="e-peer" x1="738" y1="337" x2="694" y2="115"/>
+<line class="e-peer" x1="694" y1="403" x2="472" y2="447"/>
 <line class="e-peer" x1="694" y1="403" x2="738" y2="337"/>
 <line class="e-peer" x1="694" y1="403" x2="694" y2="115"/>
-<line class="e-peer" x1="694" y1="403" x2="472" y2="447"/>
 <line class="e-peer" x1="628" y1="447" x2="550" y2="463"/>
-<line class="e-peer" x1="550" y1="463" x2="550" y2="55"/>
 <line class="e-peer" x1="550" y1="463" x2="472" y2="447"/>
-<line class="e-peer" x1="472" y1="447" x2="550" y2="463"/>
+<line class="e-peer" x1="550" y1="463" x2="550" y2="55"/>
 <line class="e-peer" x1="472" y1="447" x2="628" y2="71"/>
+<line class="e-peer" x1="472" y1="447" x2="550" y2="463"/>
 <line class="e-peer" x1="406" y1="403" x2="472" y2="71"/>
 <line class="e-peer" x1="406" y1="403" x2="628" y2="71"/>
 <line class="e-peer" x1="362" y1="181" x2="550" y2="55"/>
 <line class="e-peer" x1="406" y1="115" x2="738" y2="337"/>
-<line class="e-peer" x1="472" y1="71" x2="346" y2="259"/>
 <line class="e-peer" x1="472" y1="71" x2="406" y2="403"/>
+<line class="e-peer" x1="472" y1="71" x2="346" y2="259"/>
 <line class="e-peer" x1="472" y1="71" x2="738" y2="181"/>
 <line class="e-both" x1="550" y1="259" x2="550" y2="55"/>
 <line class="e-both" x1="550" y1="259" x2="628" y2="71"/>
@@ -964,10 +1002,12 @@ As-Built Drawings (Record Drawings): Definition, Components, and How They Are Cr
 <line class="e-both" x1="550" y1="259" x2="472" y2="71"/>
 <g class="node"><title>/blog/benefits-of-bim
 9 Benefits of Building Information Modeling (BIM): Design, Construction, and Operation
-2.696 chữ · 10 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="550" cy="55" r="7"/><text class="lbl" x="550" y="41" text-anchor="middle">benefits-of-bim</text></g>
+2.696 chữ · 10 trang link vào (ngữ cảnh)
+ĐANG SEO theo plan: 3 key — benefits of building information modeling, benefits of bim modeling, advantages of bim</title><circle class="seo-ring" cx="550" cy="55" r="12"/><circle class="n-blog" cx="550" cy="55" r="7"/><text class="lbl" x="550" y="41" text-anchor="middle">benefits-of-bim</text></g>
 <g class="node"><title>/blog/what-is-3d-bim-model
 3D BIM Explained: Definition, Benefits and Workflow for Construction
-3.364 chữ · 11 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="628" cy="71" r="7"/><text class="lbl" x="642" y="75" text-anchor="start">what-is-3d-bim-model</text></g>
+3.364 chữ · 11 trang link vào (ngữ cảnh)
+ĐANG SEO theo plan: 2 key — 3d bim modeling, 3d bim model</title><circle class="seo-ring" cx="628" cy="71" r="12"/><circle class="n-blog" cx="628" cy="71" r="7"/><text class="lbl" x="642" y="75" text-anchor="start">what-is-3d-bim-model</text></g>
 <g class="node"><title>/blog/bim-dimensions
 BIM Dimensions: Meaning, Benefits, and Uses of 3D, 4D, 5D, 6D, 7D and Beyond
 2.871 chữ · 6 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="694" cy="115" r="7"/><text class="lbl" x="708" y="119" text-anchor="start">bim-dimensions</text></g>
@@ -979,7 +1019,8 @@ What Is 5D BIM? The Complete Guide to Cost Management in Construction
 2.623 chữ · 5 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="754" cy="259" r="7"/><text class="lbl" x="768" y="263" text-anchor="start">what-is-5d-bim</text></g>
 <g class="node"><title>/blog/bim-level-of-development
 BIM Level of Development (LOD) 100, 200, 300, 350, 400, 500
-3.554 chữ · 68 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="738" cy="337" r="7"/><text class="lbl" x="752" y="341" text-anchor="start">bim-level-of-development</text></g>
+3.554 chữ · 68 trang link vào (ngữ cảnh)
+ĐANG SEO theo plan: 18 key — bim level of development, difference between lod 300 and 350, what is bim lod, what does lod mean in construction…</title><circle class="seo-ring" cx="738" cy="337" r="12"/><circle class="n-blog" cx="738" cy="337" r="7"/><text class="lbl" x="752" y="341" text-anchor="start">bim-level-of-development</text></g>
 <g class="node"><title>/blog/levels-of-bim-maturity
 BIM Maturity Levels Explained: Level 0, 1, 2, 3
 1.913 chữ · 6 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="694" cy="403" r="7"/><text class="lbl" x="708" y="407" text-anchor="start">levels-of-bim-maturity</text></g>
@@ -1012,10 +1053,11 @@ What Is Digital Construction? A Comprehensive Guide
 4.521 chữ · 3 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="472" cy="71" r="7"/><text class="lbl" x="458" y="75" text-anchor="end">what-is-digital-construction</text></g>
 <g class="node"><title>/blog/what-is-bim
 Building Information Modeling (BIM): Meaning, Core Components, and Uses in Construction
-2.469 chữ · 31 trang link vào (ngữ cảnh)</title><rect class="pillar" x="473" y="237" width="154" height="44" rx="8"/><text class="pl-k" x="550" y="254" text-anchor="middle">TRỤ</text><text class="pl-t" x="550" y="271" text-anchor="middle">/blog/what-is-bim</text></g>
+2.469 chữ · 31 trang link vào (ngữ cảnh)
+ĐANG SEO theo plan: 1 key — bim meaning in construction</title><rect class="seo-ring" x="468" y="232" width="164" height="54" rx="11"/><rect class="pillar" x="473" y="237" width="154" height="44" rx="8"/><text class="pl-k" x="550" y="254" text-anchor="middle">TRỤ</text><text class="pl-t" x="550" y="271" text-anchor="middle">/blog/what-is-bim</text></g>
 </svg></div>
   <ul class="notes"><li>Cụm blog đông nhất (17 URL), nhưng chỉ 7/16 bài con link hai chiều với trụ <code>what-is-bim</code>.</li><li>Không nối với trụ: <code>bim-and-vr</code>, <code>bim-analytics</code>, <code>bim-and-sustainability</code>. Đây cũng là nhóm ít link vào nhất (2–3 link). Có 5 bài chỉ link lên trụ: <code>what-is-4d-bim</code>, <code>what-is-5d-bim</code>, <code>levels-of-bim-maturity</code>, <code>digital-twin-vs-bim</code>, <code>mistakes-in-bim-implementation</code>.</li><li><code>bim-level-of-development</code> nhận 68 link vào, nhiều nhất blog, nhưng 30 link trong số đó đến từ template dự án.</li></ul>
-  <details><summary>Bảng URL của cụm</summary><table><thead><tr><th>URL</th><th>Vai trò</th><th>Số chữ</th><th>Liên kết với trụ</th><th>Link vào*</th><th>Link ra cụm khác</th></tr></thead><tbody><tr><td><a href="https://vibimglobal.com/blog/what-is-bim/" target="_blank" rel="noopener"><code>/blog/what-is-bim</code></a></td><td>Trụ</td><td class="num">2.469</td><td>—</td><td class="num">31</td><td class="small">BIM theo bộ môn &amp; ứng dụng, Chuẩn, quy trình &amp; phối hợp BIM, Dịch vụ Scan to BIM, Phần mềm Revit &amp; BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/benefits-of-bim/" target="_blank" rel="noopener"><code>/blog/benefits-of-bim</code></a></td><td>Con</td><td class="num">2.696</td><td>Hai chiều</td><td class="num">10</td><td class="small">BIM theo bộ môn &amp; ứng dụng, Chuẩn, quy trình &amp; phối hợp BIM, Dịch vụ Scan to BIM, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/what-is-3d-bim-model/" target="_blank" rel="noopener"><code>/blog/what-is-3d-bim-model</code></a></td><td>Con</td><td class="num">3.364</td><td>Hai chiều</td><td class="num">11</td><td class="small">Dịch vụ Scan to BIM, Phần mềm Revit &amp; BIM, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/bim-dimensions/" target="_blank" rel="noopener"><code>/blog/bim-dimensions</code></a></td><td>Con</td><td class="num">2.871</td><td>Hai chiều</td><td class="num">6</td><td class="small">BIM theo bộ môn &amp; ứng dụng, Chuẩn, quy trình &amp; phối hợp BIM, Dịch vụ Scan to BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/what-is-4d-bim/" target="_blank" rel="noopener"><code>/blog/what-is-4d-bim</code></a></td><td>Con</td><td class="num">2.943</td><td>Chỉ con → trụ</td><td class="num">9</td><td class="small">Chuẩn, quy trình &amp; phối hợp BIM, Dịch vụ Scan to BIM, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/what-is-5d-bim/" target="_blank" rel="noopener"><code>/blog/what-is-5d-bim</code></a></td><td>Con</td><td class="num">2.623</td><td>Chỉ con → trụ</td><td class="num">5</td><td class="small">BIM theo bộ môn &amp; ứng dụng, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/bim-level-of-development/" target="_blank" rel="noopener"><code>/blog/bim-level-of-development</code></a></td><td>Con</td><td class="num">3.554</td><td>Hai chiều</td><td class="num">68</td><td class="small">Chuẩn, quy trình &amp; phối hợp BIM, Dịch vụ Scan to BIM, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/levels-of-bim-maturity/" target="_blank" rel="noopener"><code>/blog/levels-of-bim-maturity</code></a></td><td>Con</td><td class="num">1.913</td><td>Chỉ con → trụ</td><td class="num">6</td><td class="small">Chuẩn, quy trình &amp; phối hợp BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/what-is-a-bim-file/" target="_blank" rel="noopener"><code>/blog/what-is-a-bim-file</code></a></td><td>Con</td><td class="num">2.413</td><td>Hai chiều</td><td class="num">4</td><td class="small">Chuẩn, quy trình &amp; phối hợp BIM, Dịch vụ Scan to BIM, Phần mềm Revit &amp; BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/bim-vs-cad/" target="_blank" rel="noopener"><code>/blog/bim-vs-cad</code></a></td><td>Con</td><td class="num">1.437</td><td>Hai chiều</td><td class="num">5</td><td class="small">Point cloud: dữ liệu &amp; xử lý, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/cad-to-bim-conversion/" target="_blank" rel="noopener"><code>/blog/cad-to-bim-conversion</code></a></td><td>Con</td><td class="num">2.177</td><td>Chỉ trụ → con</td><td class="num">3</td><td class="small">Dịch vụ Scan to BIM, Phần mềm Revit &amp; BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/digital-twin-vs-bim/" target="_blank" rel="noopener"><code>/blog/digital-twin-vs-bim</code></a></td><td>Con</td><td class="num">2.138</td><td>Chỉ con → trụ</td><td class="num">4</td><td class="small">BIM theo bộ môn &amp; ứng dụng, Dịch vụ Scan to BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/bim-and-vr/" target="_blank" rel="noopener"><code>/blog/bim-and-vr</code></a></td><td>Con</td><td class="num">2.153</td><td>Không link</td><td class="num">2</td><td class="small">BIM theo bộ môn &amp; ứng dụng, Chuẩn, quy trình &amp; phối hợp BIM, Phần mềm Revit &amp; BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/bim-analytics/" target="_blank" rel="noopener"><code>/blog/bim-analytics</code></a></td><td>Con</td><td class="num">1.839</td><td>Không link</td><td class="num">3</td><td class="small">BIM theo bộ môn &amp; ứng dụng, Chuẩn, quy trình &amp; phối hợp BIM, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/bim-and-sustainability/" target="_blank" rel="noopener"><code>/blog/bim-and-sustainability</code></a></td><td>Con</td><td class="num">1.571</td><td>Không link</td><td class="num">2</td><td class="small">BIM theo bộ môn &amp; ứng dụng, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/mistakes-in-bim-implementation/" target="_blank" rel="noopener"><code>/blog/mistakes-in-bim-implementation</code></a></td><td>Con</td><td class="num">1.847</td><td>Chỉ con → trụ</td><td class="num">4</td><td class="small">Dịch vụ Scan to BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/what-is-digital-construction/" target="_blank" rel="noopener"><code>/blog/what-is-digital-construction</code></a></td><td>Con</td><td class="num">4.521</td><td>Hai chiều</td><td class="num">3</td><td class="small">Dịch vụ Scan to BIM, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr></tbody></table></details>
+  <details><summary>Bảng URL của cụm</summary><table><thead><tr><th>URL</th><th>Vai trò</th><th>Số chữ</th><th>Liên kết với trụ</th><th>Link vào*</th><th>Key trong plan</th><th>Link ra cụm khác</th></tr></thead><tbody><tr><td><a href="https://vibimglobal.com/blog/what-is-bim/" target="_blank" rel="noopener"><code>/blog/what-is-bim</code></a></td><td>Trụ</td><td class="num">2.469</td><td>—</td><td class="num">31</td><td class="num seo">1</td><td class="small">BIM theo bộ môn &amp; ứng dụng, Chuẩn, quy trình &amp; phối hợp BIM, Dịch vụ Scan to BIM, Phần mềm Revit &amp; BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/benefits-of-bim/" target="_blank" rel="noopener"><code>/blog/benefits-of-bim</code></a></td><td>Con</td><td class="num">2.696</td><td>Hai chiều</td><td class="num">10</td><td class="num seo">3</td><td class="small">BIM theo bộ môn &amp; ứng dụng, Chuẩn, quy trình &amp; phối hợp BIM, Dịch vụ Scan to BIM, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/what-is-3d-bim-model/" target="_blank" rel="noopener"><code>/blog/what-is-3d-bim-model</code></a></td><td>Con</td><td class="num">3.364</td><td>Hai chiều</td><td class="num">11</td><td class="num seo">2</td><td class="small">Dịch vụ Scan to BIM, Phần mềm Revit &amp; BIM, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/bim-dimensions/" target="_blank" rel="noopener"><code>/blog/bim-dimensions</code></a></td><td>Con</td><td class="num">2.871</td><td>Hai chiều</td><td class="num">6</td><td class="num seo"></td><td class="small">BIM theo bộ môn &amp; ứng dụng, Chuẩn, quy trình &amp; phối hợp BIM, Dịch vụ Scan to BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/what-is-4d-bim/" target="_blank" rel="noopener"><code>/blog/what-is-4d-bim</code></a></td><td>Con</td><td class="num">2.943</td><td>Chỉ con → trụ</td><td class="num">9</td><td class="num seo"></td><td class="small">Chuẩn, quy trình &amp; phối hợp BIM, Dịch vụ Scan to BIM, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/what-is-5d-bim/" target="_blank" rel="noopener"><code>/blog/what-is-5d-bim</code></a></td><td>Con</td><td class="num">2.623</td><td>Chỉ con → trụ</td><td class="num">5</td><td class="num seo"></td><td class="small">BIM theo bộ môn &amp; ứng dụng, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/bim-level-of-development/" target="_blank" rel="noopener"><code>/blog/bim-level-of-development</code></a></td><td>Con</td><td class="num">3.554</td><td>Hai chiều</td><td class="num">68</td><td class="num seo">18</td><td class="small">Chuẩn, quy trình &amp; phối hợp BIM, Dịch vụ Scan to BIM, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/levels-of-bim-maturity/" target="_blank" rel="noopener"><code>/blog/levels-of-bim-maturity</code></a></td><td>Con</td><td class="num">1.913</td><td>Chỉ con → trụ</td><td class="num">6</td><td class="num seo"></td><td class="small">Chuẩn, quy trình &amp; phối hợp BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/what-is-a-bim-file/" target="_blank" rel="noopener"><code>/blog/what-is-a-bim-file</code></a></td><td>Con</td><td class="num">2.413</td><td>Hai chiều</td><td class="num">4</td><td class="num seo"></td><td class="small">Chuẩn, quy trình &amp; phối hợp BIM, Dịch vụ Scan to BIM, Phần mềm Revit &amp; BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/bim-vs-cad/" target="_blank" rel="noopener"><code>/blog/bim-vs-cad</code></a></td><td>Con</td><td class="num">1.437</td><td>Hai chiều</td><td class="num">5</td><td class="num seo"></td><td class="small">Point cloud: dữ liệu &amp; xử lý, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/cad-to-bim-conversion/" target="_blank" rel="noopener"><code>/blog/cad-to-bim-conversion</code></a></td><td>Con</td><td class="num">2.177</td><td>Chỉ trụ → con</td><td class="num">3</td><td class="num seo"></td><td class="small">Dịch vụ Scan to BIM, Phần mềm Revit &amp; BIM, Point cloud: dữ liệu &amp; xử lý, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/digital-twin-vs-bim/" target="_blank" rel="noopener"><code>/blog/digital-twin-vs-bim</code></a></td><td>Con</td><td class="num">2.138</td><td>Chỉ con → trụ</td><td class="num">4</td><td class="num seo"></td><td class="small">BIM theo bộ môn &amp; ứng dụng, Dịch vụ Scan to BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/bim-and-vr/" target="_blank" rel="noopener"><code>/blog/bim-and-vr</code></a></td><td>Con</td><td class="num">2.153</td><td>Không link</td><td class="num">2</td><td class="num seo"></td><td class="small">BIM theo bộ môn &amp; ứng dụng, Chuẩn, quy trình &amp; phối hợp BIM, Phần mềm Revit &amp; BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/bim-analytics/" target="_blank" rel="noopener"><code>/blog/bim-analytics</code></a></td><td>Con</td><td class="num">1.839</td><td>Không link</td><td class="num">3</td><td class="num seo"></td><td class="small">BIM theo bộ môn &amp; ứng dụng, Chuẩn, quy trình &amp; phối hợp BIM, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/bim-and-sustainability/" target="_blank" rel="noopener"><code>/blog/bim-and-sustainability</code></a></td><td>Con</td><td class="num">1.571</td><td>Không link</td><td class="num">2</td><td class="num seo"></td><td class="small">BIM theo bộ môn &amp; ứng dụng, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/mistakes-in-bim-implementation/" target="_blank" rel="noopener"><code>/blog/mistakes-in-bim-implementation</code></a></td><td>Con</td><td class="num">1.847</td><td>Chỉ con → trụ</td><td class="num">4</td><td class="num seo"></td><td class="small">Dịch vụ Scan to BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/what-is-digital-construction/" target="_blank" rel="noopener"><code>/blog/what-is-digital-construction</code></a></td><td>Con</td><td class="num">4.521</td><td>Hai chiều</td><td class="num">3</td><td class="num seo"></td><td class="small">Dịch vụ Scan to BIM, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr></tbody></table></details>
 </div></section>
 <section id="c-std"><div class="wrap">
   <p class="sec-tag">CỤM 09 · BLOG</p>
@@ -1028,14 +1070,14 @@ Building Information Modeling (BIM): Meaning, Core Components, and Uses in Const
 <line class="e-peer" x1="550" y1="55" x2="672" y2="266"/>
 <line class="e-peer" x1="641" y1="88" x2="689" y2="172"/>
 <line class="e-peer" x1="689" y1="172" x2="598" y2="328"/>
-<line class="e-peer" x1="689" y1="172" x2="672" y2="266"/>
 <line class="e-peer" x1="689" y1="172" x2="550" y2="55"/>
-<line class="e-peer" x1="672" y1="266" x2="502" y2="328"/>
+<line class="e-peer" x1="689" y1="172" x2="672" y2="266"/>
 <line class="e-peer" x1="672" y1="266" x2="550" y2="55"/>
+<line class="e-peer" x1="672" y1="266" x2="502" y2="328"/>
 <line class="e-peer" x1="598" y1="328" x2="689" y2="172"/>
+<line class="e-peer" x1="502" y1="328" x2="598" y2="328"/>
 <line class="e-peer" x1="502" y1="328" x2="689" y2="172"/>
 <line class="e-peer" x1="502" y1="328" x2="672" y2="266"/>
-<line class="e-peer" x1="502" y1="328" x2="598" y2="328"/>
 <line class="e-peer" x1="502" y1="328" x2="550" y2="55"/>
 <line class="e-peer" x1="411" y1="172" x2="459" y2="88"/>
 <line class="e-peer" x1="459" y1="88" x2="411" y2="172"/>
@@ -1083,13 +1125,13 @@ A Comprehensive Guide to BIM Standards
 2.332 chữ · 9 trang link vào (ngữ cảnh)</title><rect class="pillar" x="466" y="174" width="169" height="44" rx="8"/><text class="pl-k" x="550" y="191" text-anchor="middle">TRỤ</text><text class="pl-t" x="550" y="208" text-anchor="middle">/blog/bim-standards</text></g>
 </svg></div>
   <ul class="notes"><li>Cụm lỏng nhất với trụ: chỉ 3/9 bài con link hai chiều với <code>bim-standards</code>.</li><li>Thực tế cụm đã tách làm hai nhánh. <code>what-is-bim-coordination</code> (hub phụ, nút xanh) được clash detection, Navisworks clash và CDE link tới. Trụ chỉ link xuống bài này, còn bài này không link lên trụ. Nhánh còn lại (ISO 19650, BEP, COBie, openBIM) bám trụ tốt hơn.</li><li>Cụm gửi 23 link sang cụm BIM nền tảng, nhiều hơn mọi cụm khác.</li></ul>
-  <details><summary>Bảng URL của cụm</summary><table><thead><tr><th>URL</th><th>Vai trò</th><th>Số chữ</th><th>Liên kết với trụ</th><th>Link vào*</th><th>Link ra cụm khác</th></tr></thead><tbody><tr><td><a href="https://vibimglobal.com/blog/bim-standards/" target="_blank" rel="noopener"><code>/blog/bim-standards</code></a></td><td>Trụ</td><td class="num">2.332</td><td>—</td><td class="num">9</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/what-is-bim-iso-19650/" target="_blank" rel="noopener"><code>/blog/what-is-bim-iso-19650</code></a></td><td>Con</td><td class="num">2.761</td><td>Hai chiều</td><td class="num">5</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/what-is-openbim/" target="_blank" rel="noopener"><code>/blog/what-is-openbim</code></a></td><td>Con</td><td class="num">1.430</td><td>Chỉ con → trụ</td><td class="num">1</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Phần mềm Revit &amp; BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/bim-execution-plan/" target="_blank" rel="noopener"><code>/blog/bim-execution-plan</code></a></td><td>Con</td><td class="num">2.318</td><td>Hai chiều</td><td class="num">10</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/what-is-cde-in-construction/" target="_blank" rel="noopener"><code>/blog/what-is-cde-in-construction</code></a></td><td>Con</td><td class="num">4.141</td><td>Không link</td><td class="num">5</td><td class="small">Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/cobie-in-bim/" target="_blank" rel="noopener"><code>/blog/cobie-in-bim</code></a></td><td>Con</td><td class="num">2.823</td><td>Hai chiều</td><td class="num">6</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, BIM theo bộ môn &amp; ứng dụng, Dịch vụ Scan to BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/bim-data-management/" target="_blank" rel="noopener"><code>/blog/bim-data-management</code></a></td><td>Con</td><td class="num">4.110</td><td>Chỉ con → trụ</td><td class="num">3</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Phần mềm Revit &amp; BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/what-is-bim-coordination/" target="_blank" rel="noopener"><code>/blog/what-is-bim-coordination</code></a></td><td>Hub phụ</td><td class="num">4.130</td><td>Chỉ trụ → con</td><td class="num">8</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, BIM theo bộ môn &amp; ứng dụng, Dịch vụ Scan to BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/what-is-clash-detection-in-bim/" target="_blank" rel="noopener"><code>/blog/what-is-clash-detection-in-bim</code></a></td><td>Con</td><td class="num">3.108</td><td>Không link</td><td class="num">5</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, BIM theo bộ môn &amp; ứng dụng, Bản vẽ as-built &amp; bản vẽ xây dựng, Dịch vụ Scan to BIM, Phần mềm Revit &amp; BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/navisworks-clash-detection/" target="_blank" rel="noopener"><code>/blog/navisworks-clash-detection</code></a></td><td>Con</td><td class="num">4.037</td><td>Không link</td><td class="num">6</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, BIM theo bộ môn &amp; ứng dụng, Phần mềm Revit &amp; BIM, Trang chủ &amp; thương hiệu</td></tr></tbody></table></details>
+  <details><summary>Bảng URL của cụm</summary><table><thead><tr><th>URL</th><th>Vai trò</th><th>Số chữ</th><th>Liên kết với trụ</th><th>Link vào*</th><th>Key trong plan</th><th>Link ra cụm khác</th></tr></thead><tbody><tr><td><a href="https://vibimglobal.com/blog/bim-standards/" target="_blank" rel="noopener"><code>/blog/bim-standards</code></a></td><td>Trụ</td><td class="num">2.332</td><td>—</td><td class="num">9</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/what-is-bim-iso-19650/" target="_blank" rel="noopener"><code>/blog/what-is-bim-iso-19650</code></a></td><td>Con</td><td class="num">2.761</td><td>Hai chiều</td><td class="num">5</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/what-is-openbim/" target="_blank" rel="noopener"><code>/blog/what-is-openbim</code></a></td><td>Con</td><td class="num">1.430</td><td>Chỉ con → trụ</td><td class="num">1</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Phần mềm Revit &amp; BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/bim-execution-plan/" target="_blank" rel="noopener"><code>/blog/bim-execution-plan</code></a></td><td>Con</td><td class="num">2.318</td><td>Hai chiều</td><td class="num">10</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/what-is-cde-in-construction/" target="_blank" rel="noopener"><code>/blog/what-is-cde-in-construction</code></a></td><td>Con</td><td class="num">4.141</td><td>Không link</td><td class="num">5</td><td class="num seo"></td><td class="small">Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/cobie-in-bim/" target="_blank" rel="noopener"><code>/blog/cobie-in-bim</code></a></td><td>Con</td><td class="num">2.823</td><td>Hai chiều</td><td class="num">6</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, BIM theo bộ môn &amp; ứng dụng, Dịch vụ Scan to BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/bim-data-management/" target="_blank" rel="noopener"><code>/blog/bim-data-management</code></a></td><td>Con</td><td class="num">4.110</td><td>Chỉ con → trụ</td><td class="num">3</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Phần mềm Revit &amp; BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/what-is-bim-coordination/" target="_blank" rel="noopener"><code>/blog/what-is-bim-coordination</code></a></td><td>Hub phụ</td><td class="num">4.130</td><td>Chỉ trụ → con</td><td class="num">8</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, BIM theo bộ môn &amp; ứng dụng, Dịch vụ Scan to BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/what-is-clash-detection-in-bim/" target="_blank" rel="noopener"><code>/blog/what-is-clash-detection-in-bim</code></a></td><td>Con</td><td class="num">3.108</td><td>Không link</td><td class="num">5</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, BIM theo bộ môn &amp; ứng dụng, Bản vẽ as-built &amp; bản vẽ xây dựng, Dịch vụ Scan to BIM, Phần mềm Revit &amp; BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/navisworks-clash-detection/" target="_blank" rel="noopener"><code>/blog/navisworks-clash-detection</code></a></td><td>Con</td><td class="num">4.037</td><td>Không link</td><td class="num">6</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, BIM theo bộ môn &amp; ứng dụng, Phần mềm Revit &amp; BIM, Trang chủ &amp; thương hiệu</td></tr></tbody></table></details>
 </div></section>
 <section id="c-sw"><div class="wrap">
   <p class="sec-tag">CỤM 10 · BLOG</p>
   <h2 class="sec">Phần mềm Revit &amp; BIM</h2>
   <p class="sec-sub">Intent: <b>what is revit / best bim software / navisworks / revit family</b></p>
-  <div class="meta-row"><span class="chip"><b>7</b> URL</span><span class="chip"><b>21.698</b> chữ</span><span class="chip"><b>3/6</b> con nối hai chiều với trụ</span></div>
+  <div class="meta-row"><span class="chip"><b>7</b> URL</span><span class="chip"><b>21.698</b> chữ</span><span class="chip"><b>3/6</b> con nối hai chiều với trụ</span><span class="chip chip-seo"><b>3</b> trang đang SEO · 16 key</span></div>
   <div class="diagram"><svg viewBox="0 0 1100 370" role="img" aria-label="Sơ đồ cụm Phần mềm Revit &amp; BIM">
 <line class="e-peer" x1="550" y1="55" x2="663" y2="250"/>
 <line class="e-peer" x1="550" y1="55" x2="437" y2="250"/>
@@ -1118,22 +1160,25 @@ What is Navisworks Software? A Comprehensive Guide for AEC Professionals
 1.876 chữ · 4 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="550" cy="315" r="7"/><text class="lbl" x="550" y="337" text-anchor="middle">what-is-navisworks-software</text></g>
 <g class="node"><title>/blog/what-is-revit-family-creation
 What Is Revit Family Creation? Types, Process, and Best Practices
-4.311 chữ · 6 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="437" cy="250" r="7"/><text class="lbl" x="423" y="254" text-anchor="end">what-is-revit-family-creation</text></g>
+4.311 chữ · 6 trang link vào (ngữ cảnh)
+ĐANG SEO theo plan: 10 key — family creation in revit, how to create a family in revit, how to create a revit family, family creation revit…</title><circle class="seo-ring" cx="437" cy="250" r="12"/><circle class="n-blog" cx="437" cy="250" r="7"/><text class="lbl" x="423" y="254" text-anchor="end">what-is-revit-family-creation</text></g>
 <g class="node"><title>/blog/how-to-outsource-revit-modeling
 How to Outsource Revit BIM Modeling: Your Comprehensive Guide to Choosing the Right Partne
-3.377 chữ · 5 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="437" cy="120" r="7"/><text class="lbl" x="423" y="124" text-anchor="end">how-to-outsource-revit-modeling</text></g>
+3.377 chữ · 5 trang link vào (ngữ cảnh)
+ĐANG SEO theo plan: 5 key — how to outsource revit modeling, revit bim outsourcing services, revit modeling outsourcing, revit model outsourcing…</title><circle class="seo-ring" cx="437" cy="120" r="12"/><circle class="n-blog" cx="437" cy="120" r="7"/><text class="lbl" x="423" y="124" text-anchor="end">how-to-outsource-revit-modeling</text></g>
 <g class="node"><title>/blog/what-is-revit-software
 What Is Revit Software? Revit Modeling, File Formats, and Professional Uses
-3.306 chữ · 15 trang link vào (ngữ cảnh)</title><rect class="pillar" x="432" y="163" width="235" height="44" rx="8"/><text class="pl-k" x="550" y="180" text-anchor="middle">TRỤ</text><text class="pl-t" x="550" y="197" text-anchor="middle">/blog/what-is-revit-software</text></g>
+3.306 chữ · 15 trang link vào (ngữ cảnh)
+ĐANG SEO theo plan: 1 key — revit 3d modeling</title><rect class="seo-ring" x="427" y="158" width="245" height="54" rx="11"/><rect class="pillar" x="432" y="163" width="235" height="44" rx="8"/><text class="pl-k" x="550" y="180" text-anchor="middle">TRỤ</text><text class="pl-t" x="550" y="197" text-anchor="middle">/blog/what-is-revit-software</text></g>
 </svg></div>
   <ul class="notes"><li><code>best-bim-software</code> nhận 17 link vào, nhiều nhất cụm. Bài này link lên trụ, nhưng trụ không link xuống.</li><li><code>how-to-outsource-revit-modeling</code> là bài duy nhất của cụm có ý định thuê dịch vụ. Bài chỉ link ra 4 URL; trang Texas và Washington DC có link tới bài này.</li><li><code>what-is-revit-family-creation</code> ↔ trang dịch vụ <code>/revit-family-creation</code> đã link hai chiều.</li></ul>
-  <details><summary>Bảng URL của cụm</summary><table><thead><tr><th>URL</th><th>Vai trò</th><th>Số chữ</th><th>Liên kết với trụ</th><th>Link vào*</th><th>Link ra cụm khác</th></tr></thead><tbody><tr><td><a href="https://vibimglobal.com/blog/what-is-revit-software/" target="_blank" rel="noopener"><code>/blog/what-is-revit-software</code></a></td><td>Trụ</td><td class="num">3.306</td><td>—</td><td class="num">15</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/advantages-of-revit-software/" target="_blank" rel="noopener"><code>/blog/advantages-of-revit-software</code></a></td><td>Con</td><td class="num">1.737</td><td>Hai chiều</td><td class="num">2</td><td class="small">Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/revit-vs-archicad/" target="_blank" rel="noopener"><code>/blog/revit-vs-archicad</code></a></td><td>Con</td><td class="num">2.506</td><td>Hai chiều</td><td class="num">3</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, BIM theo bộ môn &amp; ứng dụng, Dịch vụ Scan to BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/best-bim-software/" target="_blank" rel="noopener"><code>/blog/best-bim-software</code></a></td><td>Con</td><td class="num">4.585</td><td>Chỉ con → trụ</td><td class="num">17</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Chuẩn, quy trình &amp; phối hợp BIM, Dịch vụ Scan to BIM, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/what-is-navisworks-software/" target="_blank" rel="noopener"><code>/blog/what-is-navisworks-software</code></a></td><td>Con</td><td class="num">1.876</td><td>Chỉ con → trụ</td><td class="num">4</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Chuẩn, quy trình &amp; phối hợp BIM, Dịch vụ Scan to BIM, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/what-is-revit-family-creation/" target="_blank" rel="noopener"><code>/blog/what-is-revit-family-creation</code></a></td><td>Con</td><td class="num">4.311</td><td>Hai chiều</td><td class="num">6</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/how-to-outsource-revit-modeling/" target="_blank" rel="noopener"><code>/blog/how-to-outsource-revit-modeling</code></a></td><td>Con</td><td class="num">3.377</td><td>Chỉ trụ → con</td><td class="num">5</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr></tbody></table></details>
+  <details><summary>Bảng URL của cụm</summary><table><thead><tr><th>URL</th><th>Vai trò</th><th>Số chữ</th><th>Liên kết với trụ</th><th>Link vào*</th><th>Key trong plan</th><th>Link ra cụm khác</th></tr></thead><tbody><tr><td><a href="https://vibimglobal.com/blog/what-is-revit-software/" target="_blank" rel="noopener"><code>/blog/what-is-revit-software</code></a></td><td>Trụ</td><td class="num">3.306</td><td>—</td><td class="num">15</td><td class="num seo">1</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/advantages-of-revit-software/" target="_blank" rel="noopener"><code>/blog/advantages-of-revit-software</code></a></td><td>Con</td><td class="num">1.737</td><td>Hai chiều</td><td class="num">2</td><td class="num seo"></td><td class="small">Dịch vụ Scan to BIM, Point cloud: dữ liệu &amp; xử lý, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/revit-vs-archicad/" target="_blank" rel="noopener"><code>/blog/revit-vs-archicad</code></a></td><td>Con</td><td class="num">2.506</td><td>Hai chiều</td><td class="num">3</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, BIM theo bộ môn &amp; ứng dụng, Dịch vụ Scan to BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/best-bim-software/" target="_blank" rel="noopener"><code>/blog/best-bim-software</code></a></td><td>Con</td><td class="num">4.585</td><td>Chỉ con → trụ</td><td class="num">17</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Chuẩn, quy trình &amp; phối hợp BIM, Dịch vụ Scan to BIM, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/what-is-navisworks-software/" target="_blank" rel="noopener"><code>/blog/what-is-navisworks-software</code></a></td><td>Con</td><td class="num">1.876</td><td>Chỉ con → trụ</td><td class="num">4</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Chuẩn, quy trình &amp; phối hợp BIM, Dịch vụ Scan to BIM, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/what-is-revit-family-creation/" target="_blank" rel="noopener"><code>/blog/what-is-revit-family-creation</code></a></td><td>Con</td><td class="num">4.311</td><td>Hai chiều</td><td class="num">6</td><td class="num seo">10</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/how-to-outsource-revit-modeling/" target="_blank" rel="noopener"><code>/blog/how-to-outsource-revit-modeling</code></a></td><td>Con</td><td class="num">3.377</td><td>Chỉ trụ → con</td><td class="num">5</td><td class="num seo">5</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr></tbody></table></details>
 </div></section>
 <section id="c-disc"><div class="wrap">
   <p class="sec-tag">CỤM 11 · BLOG</p>
   <h2 class="sec">BIM theo bộ môn &amp; ứng dụng</h2>
   <p class="sec-sub">Intent: <b>bim for architects / structural / mep / civil / QS / facility management</b></p>
-  <div class="meta-row"><span class="chip"><b>7</b> URL</span><span class="chip"><b>22.809</b> chữ</span></div>
+  <div class="meta-row"><span class="chip"><b>7</b> URL</span><span class="chip"><b>22.809</b> chữ</span><span class="chip chip-seo"><b>3</b> trang đang SEO · 8 key</span></div>
   <div class="diagram"><svg viewBox="0 0 1100 370" role="img" aria-label="Sơ đồ cụm BIM theo bộ môn &amp; ứng dụng">
 <line class="e-peer" x1="677" y1="214" x2="448" y2="104"/>
 <line class="e-peer" x1="606" y1="302" x2="652" y2="104"/>
@@ -1141,10 +1186,12 @@ What Is Revit Software? Revit Modeling, File Formats, and Professional Uses
 <line class="e-peer" x1="423" y1="214" x2="494" y2="302"/>
 <g class="node"><title>/blog/bim-for-architects
 BIM for Architects: Workflow, Benefits, and Model Validation
-4.738 chữ · 6 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="550" cy="55" r="7"/><text class="lbl" x="550" y="41" text-anchor="middle">bim-for-architects</text></g>
+4.738 chữ · 6 trang link vào (ngữ cảnh)
+ĐANG SEO theo plan: 2 key — bim benefits for architects, bim for architects</title><circle class="seo-ring" cx="550" cy="55" r="12"/><circle class="n-blog" cx="550" cy="55" r="7"/><text class="lbl" x="550" y="41" text-anchor="middle">bim-for-architects</text></g>
 <g class="node"><title>/blog/bim-for-structural
 BIM for Structural Engineering: The Complete Guide to Digital Structural Design
-3.291 chữ · 5 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="652" cy="104" r="7"/><text class="lbl" x="666" y="108" text-anchor="start">bim-for-structural</text></g>
+3.291 chữ · 5 trang link vào (ngữ cảnh)
+ĐANG SEO theo plan: 1 key — bim for structural</title><circle class="seo-ring" cx="652" cy="104" r="12"/><circle class="n-blog" cx="652" cy="104" r="7"/><text class="lbl" x="666" y="108" text-anchor="start">bim-for-structural</text></g>
 <g class="node"><title>/blog/bim-for-mep
 What is BIM for MEP? How does BIM enhance MEP design and coordination?
 2.697 chữ · 4 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="677" cy="214" r="7"/><text class="lbl" x="691" y="218" text-anchor="start">bim-for-mep</text></g>
@@ -1159,11 +1206,12 @@ What Is a Quantity Take off in Construction?
 3.961 chữ · 4 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="423" cy="214" r="7"/><text class="lbl" x="409" y="218" text-anchor="end">what-is-quantity-take-off</text></g>
 <g class="node"><title>/blog/using-bim-for-facility-management
 Using BIM for Facility Management: Benefits, Process, and Software
-3.244 chữ · 13 trang link vào (ngữ cảnh)</title><circle class="n-blog" cx="448" cy="104" r="7"/><text class="lbl" x="434" y="108" text-anchor="end">using-bim-for-facility-management</text></g>
+3.244 chữ · 13 trang link vào (ngữ cảnh)
+ĐANG SEO theo plan: 5 key — how to use bim for facility management, using bim in facilities management, facility management using bim, facilities management using bim…</title><circle class="seo-ring" cx="448" cy="104" r="12"/><circle class="n-blog" cx="448" cy="104" r="7"/><text class="lbl" x="434" y="108" text-anchor="end">using-bim-for-facility-management</text></g>
 <rect class="pillar-none" x="470" y="165" width="160" height="40" rx="8"/><text class="pl-t dim" x="550" y="190" text-anchor="middle">(chưa có trụ)</text>
 </svg></div>
   <ul class="notes"><li>Cụm không có trụ, và 7 bài gần như không link lẫn nhau (chỉ 3 cặp).</li><li>Mỗi bài có một trang dịch vụ tương ứng: <code>bim-for-architects</code> ↔ architectural, <code>bim-for-structural</code> ↔ structural và <code>bim-for-mep</code> ↔ MEP đã link hai chiều. Riêng <code>using-bim-for-facility-management</code> → FM chỉ có một chiều. Đây là cụm đang làm cầu nối blog → dịch vụ con tốt nhất.</li><li>Cụm gửi 20 link sang cụm BIM nền tảng.</li></ul>
-  <details><summary>Bảng URL của cụm</summary><table><thead><tr><th>URL</th><th>Vai trò</th><th>Số chữ</th><th>Liên kết với trụ</th><th>Link vào*</th><th>Link ra cụm khác</th></tr></thead><tbody><tr><td><a href="https://vibimglobal.com/blog/bim-for-architects/" target="_blank" rel="noopener"><code>/blog/bim-for-architects</code></a></td><td>Con</td><td class="num">4.738</td><td>—</td><td class="num">6</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Phần mềm Revit &amp; BIM, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/bim-for-structural/" target="_blank" rel="noopener"><code>/blog/bim-for-structural</code></a></td><td>Con</td><td class="num">3.291</td><td>—</td><td class="num">5</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Phần mềm Revit &amp; BIM, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/bim-for-mep/" target="_blank" rel="noopener"><code>/blog/bim-for-mep</code></a></td><td>Con</td><td class="num">2.697</td><td>—</td><td class="num">4</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Chuẩn, quy trình &amp; phối hợp BIM, Dịch vụ Scan to BIM, Phần mềm Revit &amp; BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/bim-in-civil-engineering/" target="_blank" rel="noopener"><code>/blog/bim-in-civil-engineering</code></a></td><td>Con</td><td class="num">2.518</td><td>—</td><td class="num">2</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Chuẩn, quy trình &amp; phối hợp BIM, Dịch vụ Scan to BIM, Phần mềm Revit &amp; BIM, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/benefits-of-bim-for-quantity-surveyors/" target="_blank" rel="noopener"><code>/blog/benefits-of-bim-for-quantity-surveyors</code></a></td><td>Con</td><td class="num">2.360</td><td>—</td><td class="num">3</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Chuẩn, quy trình &amp; phối hợp BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/what-is-quantity-take-off/" target="_blank" rel="noopener"><code>/blog/what-is-quantity-take-off</code></a></td><td>Con</td><td class="num">3.961</td><td>—</td><td class="num">4</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Phần mềm Revit &amp; BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/using-bim-for-facility-management/" target="_blank" rel="noopener"><code>/blog/using-bim-for-facility-management</code></a></td><td>Con</td><td class="num">3.244</td><td>—</td><td class="num">13</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Bản vẽ as-built &amp; bản vẽ xây dựng, Chuẩn, quy trình &amp; phối hợp BIM, Dịch vụ Scan to BIM, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr></tbody></table></details>
+  <details><summary>Bảng URL của cụm</summary><table><thead><tr><th>URL</th><th>Vai trò</th><th>Số chữ</th><th>Liên kết với trụ</th><th>Link vào*</th><th>Key trong plan</th><th>Link ra cụm khác</th></tr></thead><tbody><tr><td><a href="https://vibimglobal.com/blog/bim-for-architects/" target="_blank" rel="noopener"><code>/blog/bim-for-architects</code></a></td><td>Con</td><td class="num">4.738</td><td>—</td><td class="num">6</td><td class="num seo">2</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Phần mềm Revit &amp; BIM, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/bim-for-structural/" target="_blank" rel="noopener"><code>/blog/bim-for-structural</code></a></td><td>Con</td><td class="num">3.291</td><td>—</td><td class="num">5</td><td class="num seo">1</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Phần mềm Revit &amp; BIM, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/bim-for-mep/" target="_blank" rel="noopener"><code>/blog/bim-for-mep</code></a></td><td>Con</td><td class="num">2.697</td><td>—</td><td class="num">4</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Chuẩn, quy trình &amp; phối hợp BIM, Dịch vụ Scan to BIM, Phần mềm Revit &amp; BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/bim-in-civil-engineering/" target="_blank" rel="noopener"><code>/blog/bim-in-civil-engineering</code></a></td><td>Con</td><td class="num">2.518</td><td>—</td><td class="num">2</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Chuẩn, quy trình &amp; phối hợp BIM, Dịch vụ Scan to BIM, Phần mềm Revit &amp; BIM, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/benefits-of-bim-for-quantity-surveyors/" target="_blank" rel="noopener"><code>/blog/benefits-of-bim-for-quantity-surveyors</code></a></td><td>Con</td><td class="num">2.360</td><td>—</td><td class="num">3</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Chuẩn, quy trình &amp; phối hợp BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/what-is-quantity-take-off/" target="_blank" rel="noopener"><code>/blog/what-is-quantity-take-off</code></a></td><td>Con</td><td class="num">3.961</td><td>—</td><td class="num">4</td><td class="num seo"></td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Dịch vụ Scan to BIM, Phần mềm Revit &amp; BIM, Trang chủ &amp; thương hiệu</td></tr><tr><td><a href="https://vibimglobal.com/blog/using-bim-for-facility-management/" target="_blank" rel="noopener"><code>/blog/using-bim-for-facility-management</code></a></td><td>Con</td><td class="num">3.244</td><td>—</td><td class="num">13</td><td class="num seo">5</td><td class="small">BIM nền tảng: khái niệm, chiều, LOD, Bản vẽ as-built &amp; bản vẽ xây dựng, Chuẩn, quy trình &amp; phối hợp BIM, Dịch vụ Scan to BIM, Scan to BIM: quy trình, chi phí, phần mềm, Trang chủ &amp; thương hiệu</td></tr></tbody></table></details>
 </div></section>
 <section><div class="wrap">
   <p class="sec-tag">GHI CHÚ</p>
